@@ -1,0 +1,327 @@
+{
+  "wave": "wave54",
+  "title": "Salience And Attention, DS-491 To DS-500",
+  "tasks": [
+    {
+      "id": "DS-491",
+      "title": "salience_score schema",
+      "task_file": "deepseek_tasks/DS-491-salience-score-schema.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/salience_score_schema.py",
+        "tests/test_ai_native_salience_score_schema.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/salience_score_schema.py",
+        "tests/test_ai_native_salience_score_schema.py"
+      ]
+    },
+    {
+      "id": "DS-492",
+      "title": "salience scoring engine",
+      "task_file": "deepseek_tasks/DS-492-salience-scoring-engine.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/market_risk.py",
+        "src/agent_environment_lab/ai_native/mcpfs_goals.py",
+        "src/agent_environment_lab/ai_native/salience_scoring_engine.py",
+        "tests/test_ai_native_salience_scoring_engine.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/salience_scoring_engine.py",
+        "tests/test_ai_native_salience_scoring_engine.py"
+      ]
+    },
+    {
+      "id": "DS-493",
+      "title": "attention scheduler integration",
+      "task_file": "deepseek_tasks/DS-493-attention-scheduler-integration.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/salience_score_schema.py",
+        "tests/test_ai_native_salience_score_schema.py",
+        "src/agent_environment_lab/ai_native/salience_scoring_engine.py",
+        "tests/test_ai_native_salience_scoring_engine.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler_integration.py",
+        "tests/test_ai_native_attention_scheduler_integration.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/attention_scheduler_integration.py",
+        "tests/test_ai_native_attention_scheduler_integration.py"
+      ]
+    },
+    {
+      "id": "DS-494",
+      "title": "salience-driven imagination pruning",
+      "task_file": "deepseek_tasks/DS-494-salience-driven-imagination-pruning.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/salience_score_schema.py",
+        "tests/test_ai_native_salience_score_schema.py",
+        "src/agent_environment_lab/ai_native/salience_scoring_engine.py",
+        "tests/test_ai_native_salience_scoring_engine.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler_integration.py",
+        "tests/test_ai_native_attention_scheduler_integration.py",
+        "src/agent_environment_lab/ai_native/salience_driven_imagination_pruning.py",
+        "tests/test_ai_native_salience_driven_imagination_pruning.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/salience_driven_imagination_pruning.py",
+        "tests/test_ai_native_salience_driven_imagination_pruning.py"
+      ]
+    },
+    {
+      "id": "DS-495",
+      "title": "salience-driven memory query",
+      "task_file": "deepseek_tasks/DS-495-salience-driven-memory-query.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/salience_driven_memory_query.py",
+        "tests/test_ai_native_salience_driven_memory_query.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/salience_driven_memory_query.py",
+        "tests/test_ai_native_salience_driven_memory_query.py"
+      ]
+    },
+    {
+      "id": "DS-496",
+      "title": "salience capability gating",
+      "task_file": "deepseek_tasks/DS-496-salience-capability-gating.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/salience_score_schema.py",
+        "tests/test_ai_native_salience_score_schema.py",
+        "src/agent_environment_lab/ai_native/salience_scoring_engine.py",
+        "tests/test_ai_native_salience_scoring_engine.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler_integration.py",
+        "tests/test_ai_native_attention_scheduler_integration.py",
+        "src/agent_environment_lab/ai_native/salience_driven_imagination_pruning.py",
+        "tests/test_ai_native_salience_driven_imagination_pruning.py",
+        "src/agent_environment_lab/ai_native/salience_driven_memory_query.py",
+        "tests/test_ai_native_salience_driven_memory_query.py",
+        "src/agent_environment_lab/ai_native/salience_capability_gating.py",
+        "tests/test_ai_native_salience_capability_gating.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/salience_capability_gating.py",
+        "tests/test_ai_native_salience_capability_gating.py"
+      ]
+    },
+    {
+      "id": "DS-497",
+      "title": "salience policy adjustment",
+      "task_file": "deepseek_tasks/DS-497-salience-policy-adjustment.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/salience_policy_adjustment.py",
+        "tests/test_ai_native_salience_policy_adjustment.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/salience_policy_adjustment.py",
+        "tests/test_ai_native_salience_policy_adjustment.py"
+      ]
+    },
+    {
+      "id": "DS-498",
+      "title": "salience explainability",
+      "task_file": "deepseek_tasks/DS-498-salience-explainability.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/salience_explainability.py",
+        "tests/test_ai_native_salience_explainability.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/salience_explainability.py",
+        "tests/test_ai_native_salience_explainability.py"
+      ]
+    },
+    {
+      "id": "DS-499",
+      "title": "salience mcpfs integration",
+      "task_file": "deepseek_tasks/DS-499-salience-mcpfs-integration.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/salience_score_schema.py",
+        "tests/test_ai_native_salience_score_schema.py",
+        "src/agent_environment_lab/ai_native/salience_scoring_engine.py",
+        "tests/test_ai_native_salience_scoring_engine.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler_integration.py",
+        "tests/test_ai_native_attention_scheduler_integration.py",
+        "src/agent_environment_lab/ai_native/salience_driven_imagination_pruning.py",
+        "tests/test_ai_native_salience_driven_imagination_pruning.py",
+        "src/agent_environment_lab/ai_native/salience_driven_memory_query.py",
+        "tests/test_ai_native_salience_driven_memory_query.py",
+        "src/agent_environment_lab/ai_native/salience_capability_gating.py",
+        "tests/test_ai_native_salience_capability_gating.py",
+        "src/agent_environment_lab/ai_native/salience_policy_adjustment.py",
+        "tests/test_ai_native_salience_policy_adjustment.py",
+        "src/agent_environment_lab/ai_native/salience_explainability.py",
+        "tests/test_ai_native_salience_explainability.py",
+        "src/agent_environment_lab/ai_native/salience_mcpfs_integration.py",
+        "tests/test_ai_native_salience_mcpfs_integration.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/salience_mcpfs_integration.py",
+        "tests/test_ai_native_salience_mcpfs_integration.py"
+      ]
+    },
+    {
+      "id": "DS-500",
+      "title": "WAVE_54 Ralph review",
+      "task_file": "deepseek_tasks/DS-500-wave-54-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/salience_score_schema.py",
+        "tests/test_ai_native_salience_score_schema.py",
+        "src/agent_environment_lab/ai_native/salience_scoring_engine.py",
+        "tests/test_ai_native_salience_scoring_engine.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler_integration.py",
+        "tests/test_ai_native_attention_scheduler_integration.py",
+        "src/agent_environment_lab/ai_native/salience_driven_imagination_pruning.py",
+        "tests/test_ai_native_salience_driven_imagination_pruning.py",
+        "src/agent_environment_lab/ai_native/salience_driven_memory_query.py",
+        "tests/test_ai_native_salience_driven_memory_query.py",
+        "src/agent_environment_lab/ai_native/salience_capability_gating.py",
+        "tests/test_ai_native_salience_capability_gating.py",
+        "src/agent_environment_lab/ai_native/salience_policy_adjustment.py",
+        "tests/test_ai_native_salience_policy_adjustment.py",
+        "src/agent_environment_lab/ai_native/salience_explainability.py",
+        "tests/test_ai_native_salience_explainability.py",
+        "src/agent_environment_lab/ai_native/salience_mcpfs_integration.py",
+        "tests/test_ai_native_salience_mcpfs_integration.py",
+        "tests/test_ai_native_wave54_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_54_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave54_review.py"
+      ]
+    }
+  ]
+}

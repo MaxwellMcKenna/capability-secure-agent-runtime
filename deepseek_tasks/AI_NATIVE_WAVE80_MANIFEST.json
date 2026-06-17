@@ -1,0 +1,311 @@
+{
+  "wave": "wave80",
+  "title": "Cross-Jurisdictional Compliance Pack, DS-751 To DS-760",
+  "tasks": [
+    {
+      "id": "DS-751",
+      "title": "compliance pack schema",
+      "task_file": "deepseek_tasks/DS-751-compliance-pack-schema.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/compliance_pack_schema.py",
+        "tests/test_ai_native_compliance_pack_schema.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/compliance_pack_schema.py",
+        "tests/test_ai_native_compliance_pack_schema.py"
+      ]
+    },
+    {
+      "id": "DS-752",
+      "title": "GDPR pack",
+      "task_file": "deepseek_tasks/DS-752-gdpr-pack.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/gdpr_pack.py",
+        "tests/test_ai_native_gdpr_pack.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/gdpr_pack.py",
+        "tests/test_ai_native_gdpr_pack.py"
+      ]
+    },
+    {
+      "id": "DS-753",
+      "title": "CCPA pack",
+      "task_file": "deepseek_tasks/DS-753-ccpa-pack.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/ccpa_pack.py",
+        "tests/test_ai_native_ccpa_pack.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/ccpa_pack.py",
+        "tests/test_ai_native_ccpa_pack.py"
+      ]
+    },
+    {
+      "id": "DS-754",
+      "title": "SOC 2 pack",
+      "task_file": "deepseek_tasks/DS-754-soc-2-pack.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/soc_2_pack.py",
+        "tests/test_ai_native_soc_2_pack.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/soc_2_pack.py",
+        "tests/test_ai_native_soc_2_pack.py"
+      ]
+    },
+    {
+      "id": "DS-755",
+      "title": "HIPAA-adjacent pack",
+      "task_file": "deepseek_tasks/DS-755-hipaa-adjacent-pack.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/hipaa_adjacent_pack.py",
+        "tests/test_ai_native_hipaa_adjacent_pack.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/hipaa_adjacent_pack.py",
+        "tests/test_ai_native_hipaa_adjacent_pack.py"
+      ]
+    },
+    {
+      "id": "DS-756",
+      "title": "pack composition",
+      "task_file": "deepseek_tasks/DS-756-pack-composition.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/pack_composition.py",
+        "tests/test_ai_native_pack_composition.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/pack_composition.py",
+        "tests/test_ai_native_pack_composition.py"
+      ]
+    },
+    {
+      "id": "DS-757",
+      "title": "pack conformance audit",
+      "task_file": "deepseek_tasks/DS-757-pack-conformance-audit.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/compliance_pack_schema.py",
+        "tests/test_ai_native_compliance_pack_schema.py",
+        "src/agent_environment_lab/ai_native/gdpr_pack.py",
+        "tests/test_ai_native_gdpr_pack.py",
+        "src/agent_environment_lab/ai_native/ccpa_pack.py",
+        "tests/test_ai_native_ccpa_pack.py",
+        "src/agent_environment_lab/ai_native/soc_2_pack.py",
+        "tests/test_ai_native_soc_2_pack.py",
+        "src/agent_environment_lab/ai_native/hipaa_adjacent_pack.py",
+        "tests/test_ai_native_hipaa_adjacent_pack.py",
+        "src/agent_environment_lab/ai_native/pack_composition.py",
+        "tests/test_ai_native_pack_composition.py",
+        "src/agent_environment_lab/ai_native/pack_conformance_audit.py",
+        "tests/test_ai_native_pack_conformance_audit.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/pack_conformance_audit.py",
+        "tests/test_ai_native_pack_conformance_audit.py"
+      ]
+    },
+    {
+      "id": "DS-758",
+      "title": "pack documentation",
+      "task_file": "deepseek_tasks/DS-758-pack-documentation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/compliance_pack_schema.py",
+        "tests/test_ai_native_compliance_pack_schema.py",
+        "src/agent_environment_lab/ai_native/gdpr_pack.py",
+        "tests/test_ai_native_gdpr_pack.py",
+        "src/agent_environment_lab/ai_native/ccpa_pack.py",
+        "tests/test_ai_native_ccpa_pack.py",
+        "src/agent_environment_lab/ai_native/soc_2_pack.py",
+        "tests/test_ai_native_soc_2_pack.py",
+        "src/agent_environment_lab/ai_native/hipaa_adjacent_pack.py",
+        "tests/test_ai_native_hipaa_adjacent_pack.py",
+        "src/agent_environment_lab/ai_native/pack_composition.py",
+        "tests/test_ai_native_pack_composition.py",
+        "src/agent_environment_lab/ai_native/pack_conformance_audit.py",
+        "tests/test_ai_native_pack_conformance_audit.py",
+        "tests/test_compliance_packs_docs.py"
+      ],
+      "output_files": [
+        "docs/COMPLIANCE_PACKS.md",
+        "tests/test_compliance_packs_docs.py"
+      ]
+    },
+    {
+      "id": "DS-759",
+      "title": "pack release",
+      "task_file": "deepseek_tasks/DS-759-pack-release.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/pack_release.py",
+        "tests/test_ai_native_pack_release.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/pack_release.py",
+        "tests/test_ai_native_pack_release.py"
+      ]
+    },
+    {
+      "id": "DS-760",
+      "title": "WAVE_80 Ralph review",
+      "task_file": "deepseek_tasks/DS-760-wave-80-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/compliance_pack_schema.py",
+        "tests/test_ai_native_compliance_pack_schema.py",
+        "src/agent_environment_lab/ai_native/gdpr_pack.py",
+        "tests/test_ai_native_gdpr_pack.py",
+        "src/agent_environment_lab/ai_native/ccpa_pack.py",
+        "tests/test_ai_native_ccpa_pack.py",
+        "src/agent_environment_lab/ai_native/soc_2_pack.py",
+        "tests/test_ai_native_soc_2_pack.py",
+        "src/agent_environment_lab/ai_native/hipaa_adjacent_pack.py",
+        "tests/test_ai_native_hipaa_adjacent_pack.py",
+        "src/agent_environment_lab/ai_native/pack_composition.py",
+        "tests/test_ai_native_pack_composition.py",
+        "src/agent_environment_lab/ai_native/pack_conformance_audit.py",
+        "tests/test_ai_native_pack_conformance_audit.py",
+        "tests/test_compliance_packs_docs.py",
+        "src/agent_environment_lab/ai_native/pack_release.py",
+        "tests/test_ai_native_pack_release.py",
+        "tests/test_ai_native_wave80_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_80_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave80_review.py"
+      ]
+    }
+  ]
+}

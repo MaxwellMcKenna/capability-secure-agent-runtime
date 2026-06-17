@@ -1,0 +1,307 @@
+{
+  "wave": "wave77",
+  "title": "Multi-Tenant Trust Domain Model, DS-721 To DS-730",
+  "tasks": [
+    {
+      "id": "DS-721",
+      "title": "tenant schema",
+      "task_file": "deepseek_tasks/DS-721-tenant-schema.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/tenant_schema.py",
+        "tests/test_ai_native_tenant_schema.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/tenant_schema.py",
+        "tests/test_ai_native_tenant_schema.py"
+      ]
+    },
+    {
+      "id": "DS-722",
+      "title": "cryptographic isolation",
+      "task_file": "deepseek_tasks/DS-722-cryptographic-isolation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "src/agent_environment_lab/_vendored_ed25519.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/signed_identity.py",
+        "src/agent_environment_lab/ai_native/cryptographic_isolation.py",
+        "tests/test_ai_native_cryptographic_isolation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cryptographic_isolation.py",
+        "tests/test_ai_native_cryptographic_isolation.py"
+      ]
+    },
+    {
+      "id": "DS-723",
+      "title": "jurisdictional metadata",
+      "task_file": "deepseek_tasks/DS-723-jurisdictional-metadata.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/mcpfs_meta.py",
+        "src/agent_environment_lab/ai_native/jurisdictional_metadata.py",
+        "tests/test_ai_native_jurisdictional_metadata.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/jurisdictional_metadata.py",
+        "tests/test_ai_native_jurisdictional_metadata.py"
+      ]
+    },
+    {
+      "id": "DS-724",
+      "title": "tenant audit export",
+      "task_file": "deepseek_tasks/DS-724-tenant-audit-export.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/tenant_audit_export.py",
+        "tests/test_ai_native_tenant_audit_export.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/tenant_audit_export.py",
+        "tests/test_ai_native_tenant_audit_export.py"
+      ]
+    },
+    {
+      "id": "DS-725",
+      "title": "cross-tenant policy",
+      "task_file": "deepseek_tasks/DS-725-cross-tenant-policy.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/cross_tenant_policy.py",
+        "tests/test_ai_native_cross_tenant_policy.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cross_tenant_policy.py",
+        "tests/test_ai_native_cross_tenant_policy.py"
+      ]
+    },
+    {
+      "id": "DS-726",
+      "title": "tenant onboarding",
+      "task_file": "deepseek_tasks/DS-726-tenant-onboarding.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/tenant_onboarding.py",
+        "tests/test_ai_native_tenant_onboarding.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/tenant_onboarding.py",
+        "tests/test_ai_native_tenant_onboarding.py"
+      ]
+    },
+    {
+      "id": "DS-727",
+      "title": "tenant resource isolation",
+      "task_file": "deepseek_tasks/DS-727-tenant-resource-isolation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/tenant_resource_isolation.py",
+        "tests/test_ai_native_tenant_resource_isolation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/tenant_resource_isolation.py",
+        "tests/test_ai_native_tenant_resource_isolation.py"
+      ]
+    },
+    {
+      "id": "DS-728",
+      "title": "tenant migration",
+      "task_file": "deepseek_tasks/DS-728-tenant-migration.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "src/agent_environment_lab/ai_native/tenant_migration.py",
+        "tests/test_ai_native_tenant_migration.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/tenant_migration.py",
+        "tests/test_ai_native_tenant_migration.py"
+      ]
+    },
+    {
+      "id": "DS-729",
+      "title": "tenant conformance",
+      "task_file": "deepseek_tasks/DS-729-tenant-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/tenant_schema.py",
+        "tests/test_ai_native_tenant_schema.py",
+        "src/agent_environment_lab/ai_native/cryptographic_isolation.py",
+        "tests/test_ai_native_cryptographic_isolation.py",
+        "src/agent_environment_lab/ai_native/jurisdictional_metadata.py",
+        "tests/test_ai_native_jurisdictional_metadata.py",
+        "src/agent_environment_lab/ai_native/tenant_audit_export.py",
+        "tests/test_ai_native_tenant_audit_export.py",
+        "src/agent_environment_lab/ai_native/cross_tenant_policy.py",
+        "tests/test_ai_native_cross_tenant_policy.py",
+        "src/agent_environment_lab/ai_native/tenant_onboarding.py",
+        "tests/test_ai_native_tenant_onboarding.py",
+        "src/agent_environment_lab/ai_native/tenant_resource_isolation.py",
+        "tests/test_ai_native_tenant_resource_isolation.py",
+        "src/agent_environment_lab/ai_native/tenant_migration.py",
+        "tests/test_ai_native_tenant_migration.py",
+        "src/agent_environment_lab/ai_native/tenant_conformance.py",
+        "tests/test_ai_native_tenant_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/tenant_conformance.py",
+        "tests/test_ai_native_tenant_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-730",
+      "title": "WAVE_77 Ralph review",
+      "task_file": "deepseek_tasks/DS-730-wave-77-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "src/agent_environment_lab/ai_native/tenant_schema.py",
+        "tests/test_ai_native_tenant_schema.py",
+        "src/agent_environment_lab/ai_native/cryptographic_isolation.py",
+        "tests/test_ai_native_cryptographic_isolation.py",
+        "src/agent_environment_lab/ai_native/jurisdictional_metadata.py",
+        "tests/test_ai_native_jurisdictional_metadata.py",
+        "src/agent_environment_lab/ai_native/tenant_audit_export.py",
+        "tests/test_ai_native_tenant_audit_export.py",
+        "src/agent_environment_lab/ai_native/cross_tenant_policy.py",
+        "tests/test_ai_native_cross_tenant_policy.py",
+        "src/agent_environment_lab/ai_native/tenant_onboarding.py",
+        "tests/test_ai_native_tenant_onboarding.py",
+        "src/agent_environment_lab/ai_native/tenant_resource_isolation.py",
+        "tests/test_ai_native_tenant_resource_isolation.py",
+        "src/agent_environment_lab/ai_native/tenant_migration.py",
+        "tests/test_ai_native_tenant_migration.py",
+        "src/agent_environment_lab/ai_native/tenant_conformance.py",
+        "tests/test_ai_native_tenant_conformance.py",
+        "tests/test_ai_native_wave77_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_77_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave77_review.py"
+      ]
+    }
+  ]
+}

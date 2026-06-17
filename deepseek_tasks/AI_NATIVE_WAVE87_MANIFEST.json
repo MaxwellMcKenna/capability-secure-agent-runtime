@@ -1,0 +1,264 @@
+{
+  "wave": "wave87",
+  "title": "Capability Verification Hardware Spec, DS-821 To DS-830",
+  "tasks": [
+    {
+      "id": "DS-821",
+      "title": "hardware spec draft",
+      "task_file": "deepseek_tasks/DS-821-hardware-spec-draft.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "tests/test_hardware_capability_asic_spec_docs.py"
+      ],
+      "output_files": [
+        "docs/hardware/CAPABILITY_VERIFICATION_ASIC_SPEC.md",
+        "tests/test_hardware_capability_asic_spec_docs.py"
+      ]
+    },
+    {
+      "id": "DS-822",
+      "title": "FPGA reference design",
+      "task_file": "deepseek_tasks/DS-822-fpga-reference-design.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/fpga_reference_design.py",
+        "tests/test_ai_native_fpga_reference_design.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/fpga_reference_design.py",
+        "tests/test_ai_native_fpga_reference_design.py"
+      ]
+    },
+    {
+      "id": "DS-823",
+      "title": "signature verification benchmarks",
+      "task_file": "deepseek_tasks/DS-823-signature-verification-benchmarks.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/signature_verification_benchmarks.py",
+        "tests/test_ai_native_signature_verification_benchmarks.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/signature_verification_benchmarks.py",
+        "tests/test_ai_native_signature_verification_benchmarks.py"
+      ]
+    },
+    {
+      "id": "DS-824",
+      "title": "caveat evaluation circuits",
+      "task_file": "deepseek_tasks/DS-824-caveat-evaluation-circuits.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "tests/test_hardware_capability_asic_spec_docs.py",
+        "src/agent_environment_lab/ai_native/fpga_reference_design.py",
+        "tests/test_ai_native_fpga_reference_design.py",
+        "src/agent_environment_lab/ai_native/signature_verification_benchmarks.py",
+        "tests/test_ai_native_signature_verification_benchmarks.py",
+        "src/agent_environment_lab/ai_native/caveat_evaluation_circuits.py",
+        "tests/test_ai_native_caveat_evaluation_circuits.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/caveat_evaluation_circuits.py",
+        "tests/test_ai_native_caveat_evaluation_circuits.py"
+      ]
+    },
+    {
+      "id": "DS-825",
+      "title": "hardware-software interface",
+      "task_file": "deepseek_tasks/DS-825-hardware-software-interface.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/hardware_software_interface.py",
+        "tests/test_ai_native_hardware_software_interface.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/hardware_software_interface.py",
+        "tests/test_ai_native_hardware_software_interface.py"
+      ]
+    },
+    {
+      "id": "DS-826",
+      "title": "hardware spec conformance",
+      "task_file": "deepseek_tasks/DS-826-hardware-spec-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "tests/test_hardware_capability_asic_spec_docs.py",
+        "src/agent_environment_lab/ai_native/fpga_reference_design.py",
+        "tests/test_ai_native_fpga_reference_design.py",
+        "src/agent_environment_lab/ai_native/signature_verification_benchmarks.py",
+        "tests/test_ai_native_signature_verification_benchmarks.py",
+        "src/agent_environment_lab/ai_native/caveat_evaluation_circuits.py",
+        "tests/test_ai_native_caveat_evaluation_circuits.py",
+        "src/agent_environment_lab/ai_native/hardware_software_interface.py",
+        "tests/test_ai_native_hardware_software_interface.py",
+        "src/agent_environment_lab/ai_native/hardware_spec_conformance.py",
+        "tests/test_ai_native_hardware_spec_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/hardware_spec_conformance.py",
+        "tests/test_ai_native_hardware_spec_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-827",
+      "title": "hardware vendor outreach",
+      "task_file": "deepseek_tasks/DS-827-hardware-vendor-outreach.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/hardware_vendor_outreach.py",
+        "tests/test_ai_native_hardware_vendor_outreach.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/hardware_vendor_outreach.py",
+        "tests/test_ai_native_hardware_vendor_outreach.py"
+      ]
+    },
+    {
+      "id": "DS-828",
+      "title": "university partnership",
+      "task_file": "deepseek_tasks/DS-828-university-partnership.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/university_partnership.py",
+        "tests/test_ai_native_university_partnership.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/university_partnership.py",
+        "tests/test_ai_native_university_partnership.py"
+      ]
+    },
+    {
+      "id": "DS-829",
+      "title": "hardware docs",
+      "task_file": "deepseek_tasks/DS-829-hardware-docs.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "tests/test_hardware_capability_asic_spec_docs.py",
+        "src/agent_environment_lab/ai_native/fpga_reference_design.py",
+        "tests/test_ai_native_fpga_reference_design.py",
+        "src/agent_environment_lab/ai_native/signature_verification_benchmarks.py",
+        "tests/test_ai_native_signature_verification_benchmarks.py",
+        "src/agent_environment_lab/ai_native/caveat_evaluation_circuits.py",
+        "tests/test_ai_native_caveat_evaluation_circuits.py",
+        "src/agent_environment_lab/ai_native/hardware_software_interface.py",
+        "tests/test_ai_native_hardware_software_interface.py",
+        "src/agent_environment_lab/ai_native/hardware_spec_conformance.py",
+        "tests/test_ai_native_hardware_spec_conformance.py",
+        "src/agent_environment_lab/ai_native/hardware_vendor_outreach.py",
+        "tests/test_ai_native_hardware_vendor_outreach.py",
+        "src/agent_environment_lab/ai_native/university_partnership.py",
+        "tests/test_ai_native_university_partnership.py",
+        "tests/test_hardware_index_docs.py"
+      ],
+      "output_files": [
+        "docs/hardware/INDEX.md",
+        "tests/test_hardware_index_docs.py"
+      ]
+    },
+    {
+      "id": "DS-830",
+      "title": "WAVE_87 Ralph review",
+      "task_file": "deepseek_tasks/DS-830-wave-87-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "tests/test_hardware_capability_asic_spec_docs.py",
+        "src/agent_environment_lab/ai_native/fpga_reference_design.py",
+        "tests/test_ai_native_fpga_reference_design.py",
+        "src/agent_environment_lab/ai_native/signature_verification_benchmarks.py",
+        "tests/test_ai_native_signature_verification_benchmarks.py",
+        "src/agent_environment_lab/ai_native/caveat_evaluation_circuits.py",
+        "tests/test_ai_native_caveat_evaluation_circuits.py",
+        "src/agent_environment_lab/ai_native/hardware_software_interface.py",
+        "tests/test_ai_native_hardware_software_interface.py",
+        "src/agent_environment_lab/ai_native/hardware_spec_conformance.py",
+        "tests/test_ai_native_hardware_spec_conformance.py",
+        "src/agent_environment_lab/ai_native/hardware_vendor_outreach.py",
+        "tests/test_ai_native_hardware_vendor_outreach.py",
+        "src/agent_environment_lab/ai_native/university_partnership.py",
+        "tests/test_ai_native_university_partnership.py",
+        "tests/test_hardware_index_docs.py",
+        "tests/test_ai_native_wave87_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_87_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave87_review.py"
+      ]
+    }
+  ]
+}

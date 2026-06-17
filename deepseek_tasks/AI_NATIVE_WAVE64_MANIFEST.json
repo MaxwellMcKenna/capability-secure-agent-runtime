@@ -1,0 +1,328 @@
+{
+  "wave": "wave64",
+  "title": "SEP Iteration And Standards-Body Engagement, DS-591 To DS-600",
+  "tasks": [
+    {
+      "id": "DS-591",
+      "title": "SEP_OCAP v0.2",
+      "task_file": "deepseek_tasks/DS-591-sep-ocap-v0-2.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/sep_ocap_v0_2.py",
+        "tests/test_ai_native_sep_ocap_v0_2.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/sep_ocap_v0_2.py",
+        "tests/test_ai_native_sep_ocap_v0_2.py"
+      ]
+    },
+    {
+      "id": "DS-592",
+      "title": "SEP intent envelope",
+      "task_file": "deepseek_tasks/DS-592-sep-intent-envelope.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/sep_ocap_v0_2.py",
+        "tests/test_ai_native_sep_ocap_v0_2.py",
+        "src/agent_environment_lab/ai_native/sep_intent_envelope.py",
+        "tests/test_ai_native_sep_intent_envelope.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/sep_intent_envelope.py",
+        "tests/test_ai_native_sep_intent_envelope.py"
+      ]
+    },
+    {
+      "id": "DS-593",
+      "title": "SEP capsule format",
+      "task_file": "deepseek_tasks/DS-593-sep-capsule-format.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/state_capsule.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/encrypted_capsule_sync.py",
+        "src/agent_environment_lab/ai_native/sep_ocap_v0_2.py",
+        "tests/test_ai_native_sep_ocap_v0_2.py",
+        "src/agent_environment_lab/ai_native/sep_intent_envelope.py",
+        "tests/test_ai_native_sep_intent_envelope.py",
+        "src/agent_environment_lab/ai_native/sep_capsule_format.py",
+        "tests/test_ai_native_sep_capsule_format.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/sep_capsule_format.py",
+        "tests/test_ai_native_sep_capsule_format.py"
+      ]
+    },
+    {
+      "id": "DS-594",
+      "title": "SEP proof envelope",
+      "task_file": "deepseek_tasks/DS-594-sep-proof-envelope.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/sep_ocap_v0_2.py",
+        "tests/test_ai_native_sep_ocap_v0_2.py",
+        "src/agent_environment_lab/ai_native/sep_intent_envelope.py",
+        "tests/test_ai_native_sep_intent_envelope.py",
+        "src/agent_environment_lab/ai_native/sep_capsule_format.py",
+        "tests/test_ai_native_sep_capsule_format.py",
+        "src/agent_environment_lab/ai_native/sep_proof_envelope.py",
+        "tests/test_ai_native_sep_proof_envelope.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/sep_proof_envelope.py",
+        "tests/test_ai_native_sep_proof_envelope.py"
+      ]
+    },
+    {
+      "id": "DS-595",
+      "title": "reference implementations",
+      "task_file": "deepseek_tasks/DS-595-reference-implementations.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_implementations.py",
+        "tests/test_ai_native_reference_implementations.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/reference_implementations.py",
+        "tests/test_ai_native_reference_implementations.py"
+      ]
+    },
+    {
+      "id": "DS-596",
+      "title": "SEP conformance vectors",
+      "task_file": "deepseek_tasks/DS-596-sep-conformance-vectors.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/sep_ocap_v0_2.py",
+        "tests/test_ai_native_sep_ocap_v0_2.py",
+        "src/agent_environment_lab/ai_native/sep_intent_envelope.py",
+        "tests/test_ai_native_sep_intent_envelope.py",
+        "src/agent_environment_lab/ai_native/sep_capsule_format.py",
+        "tests/test_ai_native_sep_capsule_format.py",
+        "src/agent_environment_lab/ai_native/sep_proof_envelope.py",
+        "tests/test_ai_native_sep_proof_envelope.py",
+        "src/agent_environment_lab/ai_native/reference_implementations.py",
+        "tests/test_ai_native_reference_implementations.py",
+        "src/agent_environment_lab/ai_native/sep_conformance_vectors.py",
+        "tests/test_ai_native_sep_conformance_vectors.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/sep_conformance_vectors.py",
+        "tests/test_ai_native_sep_conformance_vectors.py"
+      ]
+    },
+    {
+      "id": "DS-597",
+      "title": "SEP cross-impl matrix",
+      "task_file": "deepseek_tasks/DS-597-sep-cross-impl-matrix.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/sep_ocap_v0_2.py",
+        "tests/test_ai_native_sep_ocap_v0_2.py",
+        "src/agent_environment_lab/ai_native/sep_intent_envelope.py",
+        "tests/test_ai_native_sep_intent_envelope.py",
+        "src/agent_environment_lab/ai_native/sep_capsule_format.py",
+        "tests/test_ai_native_sep_capsule_format.py",
+        "src/agent_environment_lab/ai_native/sep_proof_envelope.py",
+        "tests/test_ai_native_sep_proof_envelope.py",
+        "src/agent_environment_lab/ai_native/reference_implementations.py",
+        "tests/test_ai_native_reference_implementations.py",
+        "src/agent_environment_lab/ai_native/sep_conformance_vectors.py",
+        "tests/test_ai_native_sep_conformance_vectors.py",
+        "src/agent_environment_lab/ai_native/sep_cross_impl_matrix.py",
+        "tests/test_ai_native_sep_cross_impl_matrix.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/sep_cross_impl_matrix.py",
+        "tests/test_ai_native_sep_cross_impl_matrix.py"
+      ]
+    },
+    {
+      "id": "DS-598",
+      "title": "standards engagement docs",
+      "task_file": "deepseek_tasks/DS-598-standards-engagement-docs.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/sep_ocap_v0_2.py",
+        "tests/test_ai_native_sep_ocap_v0_2.py",
+        "src/agent_environment_lab/ai_native/sep_intent_envelope.py",
+        "tests/test_ai_native_sep_intent_envelope.py",
+        "src/agent_environment_lab/ai_native/sep_capsule_format.py",
+        "tests/test_ai_native_sep_capsule_format.py",
+        "src/agent_environment_lab/ai_native/sep_proof_envelope.py",
+        "tests/test_ai_native_sep_proof_envelope.py",
+        "src/agent_environment_lab/ai_native/reference_implementations.py",
+        "tests/test_ai_native_reference_implementations.py",
+        "src/agent_environment_lab/ai_native/sep_conformance_vectors.py",
+        "tests/test_ai_native_sep_conformance_vectors.py",
+        "src/agent_environment_lab/ai_native/sep_cross_impl_matrix.py",
+        "tests/test_ai_native_sep_cross_impl_matrix.py",
+        "src/agent_environment_lab/ai_native/standards_engagement_docs.py",
+        "tests/test_ai_native_standards_engagement_docs.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/standards_engagement_docs.py",
+        "tests/test_ai_native_standards_engagement_docs.py"
+      ]
+    },
+    {
+      "id": "DS-599",
+      "title": "SEP submission to neutral body",
+      "task_file": "deepseek_tasks/DS-599-sep-submission-to-neutral-body.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/sep_ocap_v0_2.py",
+        "tests/test_ai_native_sep_ocap_v0_2.py",
+        "src/agent_environment_lab/ai_native/sep_intent_envelope.py",
+        "tests/test_ai_native_sep_intent_envelope.py",
+        "src/agent_environment_lab/ai_native/sep_capsule_format.py",
+        "tests/test_ai_native_sep_capsule_format.py",
+        "src/agent_environment_lab/ai_native/sep_proof_envelope.py",
+        "tests/test_ai_native_sep_proof_envelope.py",
+        "src/agent_environment_lab/ai_native/reference_implementations.py",
+        "tests/test_ai_native_reference_implementations.py",
+        "src/agent_environment_lab/ai_native/sep_conformance_vectors.py",
+        "tests/test_ai_native_sep_conformance_vectors.py",
+        "src/agent_environment_lab/ai_native/sep_cross_impl_matrix.py",
+        "tests/test_ai_native_sep_cross_impl_matrix.py",
+        "src/agent_environment_lab/ai_native/standards_engagement_docs.py",
+        "tests/test_ai_native_standards_engagement_docs.py",
+        "src/agent_environment_lab/ai_native/sep_submission_to_neutral_body.py",
+        "tests/test_ai_native_sep_submission_to_neutral_body.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/sep_submission_to_neutral_body.py",
+        "tests/test_ai_native_sep_submission_to_neutral_body.py"
+      ]
+    },
+    {
+      "id": "DS-600",
+      "title": "WAVE_64 Ralph review",
+      "task_file": "deepseek_tasks/DS-600-wave-64-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/sep_ocap_v0_2.py",
+        "tests/test_ai_native_sep_ocap_v0_2.py",
+        "src/agent_environment_lab/ai_native/sep_intent_envelope.py",
+        "tests/test_ai_native_sep_intent_envelope.py",
+        "src/agent_environment_lab/ai_native/sep_capsule_format.py",
+        "tests/test_ai_native_sep_capsule_format.py",
+        "src/agent_environment_lab/ai_native/sep_proof_envelope.py",
+        "tests/test_ai_native_sep_proof_envelope.py",
+        "src/agent_environment_lab/ai_native/reference_implementations.py",
+        "tests/test_ai_native_reference_implementations.py",
+        "src/agent_environment_lab/ai_native/sep_conformance_vectors.py",
+        "tests/test_ai_native_sep_conformance_vectors.py",
+        "src/agent_environment_lab/ai_native/sep_cross_impl_matrix.py",
+        "tests/test_ai_native_sep_cross_impl_matrix.py",
+        "src/agent_environment_lab/ai_native/standards_engagement_docs.py",
+        "tests/test_ai_native_standards_engagement_docs.py",
+        "src/agent_environment_lab/ai_native/sep_submission_to_neutral_body.py",
+        "tests/test_ai_native_sep_submission_to_neutral_body.py",
+        "tests/test_ai_native_wave64_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_64_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave64_review.py"
+      ]
+    }
+  ]
+}

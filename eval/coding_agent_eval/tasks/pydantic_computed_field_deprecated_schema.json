@@ -1,0 +1,12 @@
+{
+  "task_id": "pydantic_computed_field_deprecated_schema",
+  "repo_url": "https://github.com/pydantic/pydantic.git",
+  "base_commit": "v2.10.6",
+  "prompt": "When a computed_field is declared with deprecated=True, include deprecated: true for that property in serialization JSON schema. Add a focused test named test_computed_field_deprecated_in_serialization_schema that defines a model with a deprecated computed field and asserts model_json_schema(mode='serialization') marks it as deprecated. Keep validation-mode schema behavior unchanged.",
+  "success_criteria": [
+    "python3 -m pytest tests/test_computed_fields.py -k test_computed_field_deprecated_in_serialization_schema"
+  ],
+  "max_diff_lines": 90,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

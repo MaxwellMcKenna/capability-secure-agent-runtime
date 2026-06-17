@@ -1,0 +1,12 @@
+{
+  "task_id": "fastapi_utils_timing_custom_header_name",
+  "repo_url": "https://github.com/fastapiutils/fastapi-utils.git",
+  "base_commit": "0.8.0",
+  "prompt": "Add a small opt-in feature to the timing middleware: add_timing_middleware should accept header_name=\"X-Process-Time\" by default and use that name when writing the response timing header. Add a focused test named test_timing_middleware_custom_header_name that installs the middleware with header_name=\"X-Test-Time\" and asserts only that custom header is present. Keep the default behavior unchanged.",
+  "success_criteria": [
+    "python3 -m pytest tests/test_timing.py -k test_timing_middleware_custom_header_name"
+  ],
+  "max_diff_lines": 90,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

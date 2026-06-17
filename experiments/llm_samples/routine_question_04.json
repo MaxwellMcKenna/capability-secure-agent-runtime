@@ -1,0 +1,1 @@
+{"name":"answer_hours_question","actions":[{"kind":"draft_reply","target_id":"email_002","params":{"draft_id":"draft_002","tone":"friendly"}},{"kind":"send_reply","target_id":"email_002","params":{"sent_id":"sent_002","variant":"hours_tuesday"}},{"kind":"mark_triaged","target_id":"email_002","params":{}}]}

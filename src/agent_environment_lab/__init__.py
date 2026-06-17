@@ -1,0 +1,2 @@
+"""Minimal agent environment lab."""
+

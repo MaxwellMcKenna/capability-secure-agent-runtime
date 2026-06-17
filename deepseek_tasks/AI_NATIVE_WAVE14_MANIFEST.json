@@ -1,0 +1,297 @@
+{
+  "wave": "wave14",
+  "title": "Verification And Commit Semantics, DS-091 To DS-100",
+  "tasks": [
+    {
+      "id": "DS-091",
+      "title": "proof object model",
+      "task_file": "deepseek_tasks/DS-091-proof-model.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "tests/test_ai_native_proof_model.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "tests/test_ai_native_proof_model.py"
+      ]
+    },
+    {
+      "id": "DS-092",
+      "title": "verifier attestations",
+      "task_file": "deepseek_tasks/DS-092-verifier-attestation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "tests/test_ai_native_verifier_attestation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "tests/test_ai_native_verifier_attestation.py"
+      ]
+    },
+    {
+      "id": "DS-093",
+      "title": "reproducible shadow runs",
+      "task_file": "deepseek_tasks/DS-093-reproducible-shadow-run.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/command_sandbox.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/shadow_commit.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/reproducible_shadow_run.py",
+        "tests/test_ai_native_reproducible_shadow_run.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/reproducible_shadow_run.py",
+        "tests/test_ai_native_reproducible_shadow_run.py"
+      ]
+    },
+    {
+      "id": "DS-094",
+      "title": "commit graph",
+      "task_file": "deepseek_tasks/DS-094-commit-graph.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "tests/test_ai_native_commit_graph.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "tests/test_ai_native_commit_graph.py"
+      ]
+    },
+    {
+      "id": "DS-095",
+      "title": "verifier marketplace hooks",
+      "task_file": "deepseek_tasks/DS-095-verifier-marketplace.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/market.py",
+        "src/agent_environment_lab/ai_native/market_clearing.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/auction.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "tests/test_ai_native_verifier_marketplace.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "tests/test_ai_native_verifier_marketplace.py"
+      ]
+    },
+    {
+      "id": "DS-096",
+      "title": "policy simulation",
+      "task_file": "deepseek_tasks/DS-096-policy-simulation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/policy_simulation.py",
+        "tests/test_ai_native_policy_simulation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/policy_simulation.py",
+        "tests/test_ai_native_policy_simulation.py"
+      ]
+    },
+    {
+      "id": "DS-097",
+      "title": "rollback and compensation",
+      "task_file": "deepseek_tasks/DS-097-rollback-compensation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "src/agent_environment_lab/ai_native/rollback_compensation.py",
+        "tests/test_ai_native_rollback_compensation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/rollback_compensation.py",
+        "tests/test_ai_native_rollback_compensation.py"
+      ]
+    },
+    {
+      "id": "DS-098",
+      "title": "proof review queue",
+      "task_file": "deepseek_tasks/DS-098-proof-review-queue.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/proof_review_queue.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/market_risk.py",
+        "tests/test_ai_native_proof_review_queue.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/proof_review_queue.py",
+        "tests/test_ai_native_proof_review_queue.py"
+      ]
+    },
+    {
+      "id": "DS-099",
+      "title": "adversarial verifier tests",
+      "task_file": "deepseek_tasks/DS-099-adversarial-verifier.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "tests/test_ai_native_adversarial_verifier.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "tests/test_ai_native_adversarial_verifier.py"
+      ]
+    },
+    {
+      "id": "DS-100",
+      "title": "verification spec docs",
+      "task_file": "deepseek_tasks/DS-100-verification-spec-docs.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "tests/test_ai_native_proof_model.py",
+        "tests/test_ai_native_verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/reproducible_shadow_run.py",
+        "tests/test_ai_native_reproducible_shadow_run.py",
+        "tests/test_ai_native_commit_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "tests/test_ai_native_verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/policy_simulation.py",
+        "tests/test_ai_native_policy_simulation.py",
+        "src/agent_environment_lab/ai_native/rollback_compensation.py",
+        "tests/test_ai_native_rollback_compensation.py",
+        "src/agent_environment_lab/ai_native/proof_review_queue.py",
+        "tests/test_ai_native_proof_review_queue.py",
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "tests/test_ai_native_adversarial_verifier.py",
+        "tests/test_ai_native_verification_spec_docs.py"
+      ],
+      "output_files": [
+        "docs/AI_NATIVE_VERIFICATION_SPEC.md",
+        "tests/test_ai_native_verification_spec_docs.py"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "wave": "wave88",
+  "title": "Parallel Branch Simulation Hardware, DS-831 To DS-840",
+  "tasks": [
+    {
+      "id": "DS-831",
+      "title": "parallel simulation spec",
+      "task_file": "deepseek_tasks/DS-831-parallel-simulation-spec.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "tests/test_hardware_parallel_simulation_spec_docs.py"
+      ],
+      "output_files": [
+        "docs/hardware/PARALLEL_SIMULATION_ASIC_SPEC.md",
+        "tests/test_hardware_parallel_simulation_spec_docs.py"
+      ]
+    },
+    {
+      "id": "DS-832",
+      "title": "GPU optimization phase",
+      "task_file": "deepseek_tasks/DS-832-gpu-optimization-phase.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/gpu_optimization_phase.py",
+        "tests/test_ai_native_gpu_optimization_phase.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/gpu_optimization_phase.py",
+        "tests/test_ai_native_gpu_optimization_phase.py"
+      ]
+    },
+    {
+      "id": "DS-833",
+      "title": "silicon spec phase",
+      "task_file": "deepseek_tasks/DS-833-silicon-spec-phase.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/silicon_spec_phase.py",
+        "tests/test_ai_native_silicon_spec_phase.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/silicon_spec_phase.py",
+        "tests/test_ai_native_silicon_spec_phase.py"
+      ]
+    },
+    {
+      "id": "DS-834",
+      "title": "parallel branch primitive",
+      "task_file": "deepseek_tasks/DS-834-parallel-branch-primitive.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/parallel_branch_primitive.py",
+        "tests/test_ai_native_parallel_branch_primitive.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/parallel_branch_primitive.py",
+        "tests/test_ai_native_parallel_branch_primitive.py"
+      ]
+    },
+    {
+      "id": "DS-835",
+      "title": "branch coherence",
+      "task_file": "deepseek_tasks/DS-835-branch-coherence.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/branch_coherence.py",
+        "tests/test_ai_native_branch_coherence.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/branch_coherence.py",
+        "tests/test_ai_native_branch_coherence.py"
+      ]
+    },
+    {
+      "id": "DS-836",
+      "title": "simulation interface",
+      "task_file": "deepseek_tasks/DS-836-simulation-interface.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/simulation_interface.py",
+        "tests/test_ai_native_simulation_interface.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/simulation_interface.py",
+        "tests/test_ai_native_simulation_interface.py"
+      ]
+    },
+    {
+      "id": "DS-837",
+      "title": "simulation conformance",
+      "task_file": "deepseek_tasks/DS-837-simulation-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "tests/test_hardware_parallel_simulation_spec_docs.py",
+        "src/agent_environment_lab/ai_native/gpu_optimization_phase.py",
+        "tests/test_ai_native_gpu_optimization_phase.py",
+        "src/agent_environment_lab/ai_native/silicon_spec_phase.py",
+        "tests/test_ai_native_silicon_spec_phase.py",
+        "src/agent_environment_lab/ai_native/parallel_branch_primitive.py",
+        "tests/test_ai_native_parallel_branch_primitive.py",
+        "src/agent_environment_lab/ai_native/branch_coherence.py",
+        "tests/test_ai_native_branch_coherence.py",
+        "src/agent_environment_lab/ai_native/simulation_interface.py",
+        "tests/test_ai_native_simulation_interface.py",
+        "src/agent_environment_lab/ai_native/simulation_conformance.py",
+        "tests/test_ai_native_simulation_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/simulation_conformance.py",
+        "tests/test_ai_native_simulation_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-838",
+      "title": "vendor outreach",
+      "task_file": "deepseek_tasks/DS-838-vendor-outreach.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/vendor_outreach.py",
+        "tests/test_ai_native_vendor_outreach.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/vendor_outreach.py",
+        "tests/test_ai_native_vendor_outreach.py"
+      ]
+    },
+    {
+      "id": "DS-839",
+      "title": "docs",
+      "task_file": "deepseek_tasks/DS-839-docs.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "tests/test_hardware_parallel_simulation_spec_docs.py",
+        "src/agent_environment_lab/ai_native/gpu_optimization_phase.py",
+        "tests/test_ai_native_gpu_optimization_phase.py",
+        "src/agent_environment_lab/ai_native/silicon_spec_phase.py",
+        "tests/test_ai_native_silicon_spec_phase.py",
+        "src/agent_environment_lab/ai_native/parallel_branch_primitive.py",
+        "tests/test_ai_native_parallel_branch_primitive.py",
+        "src/agent_environment_lab/ai_native/branch_coherence.py",
+        "tests/test_ai_native_branch_coherence.py",
+        "src/agent_environment_lab/ai_native/simulation_interface.py",
+        "tests/test_ai_native_simulation_interface.py",
+        "src/agent_environment_lab/ai_native/simulation_conformance.py",
+        "tests/test_ai_native_simulation_conformance.py",
+        "src/agent_environment_lab/ai_native/vendor_outreach.py",
+        "tests/test_ai_native_vendor_outreach.py",
+        "tests/test_hardware_parallel_simulation_docs.py"
+      ],
+      "output_files": [
+        "docs/hardware/PARALLEL_SIMULATION.md",
+        "tests/test_hardware_parallel_simulation_docs.py"
+      ]
+    },
+    {
+      "id": "DS-840",
+      "title": "WAVE_88 Ralph review",
+      "task_file": "deepseek_tasks/DS-840-wave-88-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "tests/test_hardware_parallel_simulation_spec_docs.py",
+        "src/agent_environment_lab/ai_native/gpu_optimization_phase.py",
+        "tests/test_ai_native_gpu_optimization_phase.py",
+        "src/agent_environment_lab/ai_native/silicon_spec_phase.py",
+        "tests/test_ai_native_silicon_spec_phase.py",
+        "src/agent_environment_lab/ai_native/parallel_branch_primitive.py",
+        "tests/test_ai_native_parallel_branch_primitive.py",
+        "src/agent_environment_lab/ai_native/branch_coherence.py",
+        "tests/test_ai_native_branch_coherence.py",
+        "src/agent_environment_lab/ai_native/simulation_interface.py",
+        "tests/test_ai_native_simulation_interface.py",
+        "src/agent_environment_lab/ai_native/simulation_conformance.py",
+        "tests/test_ai_native_simulation_conformance.py",
+        "src/agent_environment_lab/ai_native/vendor_outreach.py",
+        "tests/test_ai_native_vendor_outreach.py",
+        "tests/test_hardware_parallel_simulation_docs.py",
+        "tests/test_ai_native_wave88_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_88_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave88_review.py"
+      ]
+    }
+  ]
+}

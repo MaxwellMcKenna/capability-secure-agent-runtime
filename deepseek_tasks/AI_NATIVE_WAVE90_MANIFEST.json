@@ -1,0 +1,288 @@
+{
+  "wave": "wave90",
+  "title": "Substrate Stack Synthesis And M9 Acceptance, DS-851 To DS-860",
+  "tasks": [
+    {
+      "id": "DS-851",
+      "title": "full-stack synthesis doc",
+      "task_file": "deepseek_tasks/DS-851-full-stack-synthesis-doc.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/moat_metrics_dashboard_model.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/market.py",
+        "src/agent_environment_lab/ai_native/market_clearing.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/auction.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "tests/test_substrate_stack_synthesis_docs.py"
+      ],
+      "output_files": [
+        "docs/SUBSTRATE_STACK_SYNTHESIS.md",
+        "tests/test_substrate_stack_synthesis_docs.py"
+      ]
+    },
+    {
+      "id": "DS-852",
+      "title": "reference implementations index",
+      "task_file": "deepseek_tasks/DS-852-reference-implementations-index.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/moat_metrics_dashboard_model.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/reference_implementations_index.py",
+        "tests/test_ai_native_reference_implementations_index.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/reference_implementations_index.py",
+        "tests/test_ai_native_reference_implementations_index.py"
+      ]
+    },
+    {
+      "id": "DS-853",
+      "title": "standards catalog",
+      "task_file": "deepseek_tasks/DS-853-standards-catalog.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/moat_metrics_dashboard_model.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "tests/test_substrate_stack_synthesis_docs.py",
+        "src/agent_environment_lab/ai_native/reference_implementations_index.py",
+        "tests/test_ai_native_reference_implementations_index.py",
+        "src/agent_environment_lab/ai_native/standards_catalog.py",
+        "tests/test_ai_native_standards_catalog.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/standards_catalog.py",
+        "tests/test_ai_native_standards_catalog.py"
+      ]
+    },
+    {
+      "id": "DS-854",
+      "title": "M9 acceptance criteria",
+      "task_file": "deepseek_tasks/DS-854-m9-acceptance-criteria.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/moat_metrics_dashboard_model.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/m9_acceptance_criteria.py",
+        "tests/test_ai_native_m9_acceptance_criteria.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/m9_acceptance_criteria.py",
+        "tests/test_ai_native_m9_acceptance_criteria.py"
+      ]
+    },
+    {
+      "id": "DS-855",
+      "title": "M9 end-to-end demo",
+      "task_file": "deepseek_tasks/DS-855-m9-end-to-end-demo.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/moat_metrics_dashboard_model.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/m9_end_to_end_demo.py",
+        "tests/test_ai_native_m9_end_to_end_demo.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/m9_end_to_end_demo.py",
+        "tests/test_ai_native_m9_end_to_end_demo.py"
+      ]
+    },
+    {
+      "id": "DS-856",
+      "title": "M9 hostile environment demo",
+      "task_file": "deepseek_tasks/DS-856-m9-hostile-environment-demo.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/moat_metrics_dashboard_model.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/m9_hostile_environment_demo.py",
+        "tests/test_ai_native_m9_hostile_environment_demo.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/m9_hostile_environment_demo.py",
+        "tests/test_ai_native_m9_hostile_environment_demo.py"
+      ]
+    },
+    {
+      "id": "DS-857",
+      "title": "M9 moat audit",
+      "task_file": "deepseek_tasks/DS-857-m9-moat-audit.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/moat_metrics_dashboard_model.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/m9_moat_audit.py",
+        "tests/test_ai_native_m9_moat_audit.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/m9_moat_audit.py",
+        "tests/test_ai_native_m9_moat_audit.py"
+      ]
+    },
+    {
+      "id": "DS-858",
+      "title": "M9 grand demo",
+      "task_file": "deepseek_tasks/DS-858-m9-grand-demo.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/moat_metrics_dashboard_model.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/m9_grand_demo.py",
+        "tests/test_ai_native_m9_grand_demo.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/m9_grand_demo.py",
+        "tests/test_ai_native_m9_grand_demo.py"
+      ]
+    },
+    {
+      "id": "DS-859",
+      "title": "M9 publication",
+      "task_file": "deepseek_tasks/DS-859-m9-publication.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/moat_metrics_dashboard_model.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/m9_publication.py",
+        "tests/test_ai_native_m9_publication.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/m9_publication.py",
+        "tests/test_ai_native_m9_publication.py"
+      ]
+    },
+    {
+      "id": "DS-860",
+      "title": "WAVE_90 Ralph review and M9 acceptance",
+      "task_file": "deepseek_tasks/DS-860-wave-90-ralph-review-and-m9-acceptance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/moat_metrics_dashboard_model.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "tests/test_substrate_stack_synthesis_docs.py",
+        "src/agent_environment_lab/ai_native/reference_implementations_index.py",
+        "tests/test_ai_native_reference_implementations_index.py",
+        "src/agent_environment_lab/ai_native/standards_catalog.py",
+        "tests/test_ai_native_standards_catalog.py",
+        "src/agent_environment_lab/ai_native/m9_acceptance_criteria.py",
+        "tests/test_ai_native_m9_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/m9_end_to_end_demo.py",
+        "tests/test_ai_native_m9_end_to_end_demo.py",
+        "src/agent_environment_lab/ai_native/m9_hostile_environment_demo.py",
+        "tests/test_ai_native_m9_hostile_environment_demo.py",
+        "src/agent_environment_lab/ai_native/m9_moat_audit.py",
+        "tests/test_ai_native_m9_moat_audit.py",
+        "src/agent_environment_lab/ai_native/m9_grand_demo.py",
+        "tests/test_ai_native_m9_grand_demo.py",
+        "src/agent_environment_lab/ai_native/m9_publication.py",
+        "tests/test_ai_native_m9_publication.py",
+        "tests/test_ai_native_m9_acceptance_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_90_RALPH_REVIEW.md",
+        "docs/reviews/M9_ACCEPTANCE_RALPH_REVIEW.md",
+        "tests/test_ai_native_m9_acceptance_review.py"
+      ]
+    }
+  ]
+}

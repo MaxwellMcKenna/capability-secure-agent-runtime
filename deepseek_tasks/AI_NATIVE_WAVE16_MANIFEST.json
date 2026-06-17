@@ -1,0 +1,300 @@
+{
+  "wave": "wave16",
+  "title": "Memory And Self-Improvement, DS-111 To DS-120",
+  "tasks": [
+    {
+      "id": "DS-111",
+      "title": "causal memory graph",
+      "task_file": "deepseek_tasks/DS-111-causal-memory-graph.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/instrument_evolution.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/causal.py",
+        "src/agent_environment_lab/ai_native/recovery_manager.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/mcpfs_belief.py",
+        "tests/test_ai_native_causal_memory_graph.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "tests/test_ai_native_causal_memory_graph.py"
+      ]
+    },
+    {
+      "id": "DS-112",
+      "title": "memory write policy",
+      "task_file": "deepseek_tasks/DS-112-memory-write-policy.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/instrument_evolution.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/policies.py",
+        "tests/test_ai_native_causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/memory_write_policy.py",
+        "tests/test_ai_native_memory_write_policy.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/memory_write_policy.py",
+        "tests/test_ai_native_memory_write_policy.py"
+      ]
+    },
+    {
+      "id": "DS-113",
+      "title": "memory query planner",
+      "task_file": "deepseek_tasks/DS-113-memory-query-planner.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/instrument_evolution.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/causal.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "tests/test_ai_native_memory_query_planner.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "tests/test_ai_native_memory_query_planner.py"
+      ]
+    },
+    {
+      "id": "DS-114",
+      "title": "instrument promotion pipeline",
+      "task_file": "deepseek_tasks/DS-114-instrument-promotion.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/instrument_evolution.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/instrument_forge.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "tests/test_ai_native_instrument_promotion.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "tests/test_ai_native_instrument_promotion.py"
+      ]
+    },
+    {
+      "id": "DS-115",
+      "title": "instrument evolution rollback",
+      "task_file": "deepseek_tasks/DS-115-instrument-rollback.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/instrument_evolution.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/instrument_forge.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "tests/test_ai_native_instrument_rollback.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "tests/test_ai_native_instrument_rollback.py"
+      ]
+    },
+    {
+      "id": "DS-116",
+      "title": "skill lineage",
+      "task_file": "deepseek_tasks/DS-116-skill-lineage.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/instrument_evolution.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/instrument_forge.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/skill_lineage.py",
+        "tests/test_ai_native_skill_lineage.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/skill_lineage.py",
+        "tests/test_ai_native_skill_lineage.py"
+      ]
+    },
+    {
+      "id": "DS-117",
+      "title": "self-improvement sandbox",
+      "task_file": "deepseek_tasks/DS-117-self-improvement-sandbox.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/instrument_evolution.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/self_improvement_sandbox.py",
+        "tests/test_ai_native_self_improvement_sandbox.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/self_improvement_sandbox.py",
+        "tests/test_ai_native_self_improvement_sandbox.py"
+      ]
+    },
+    {
+      "id": "DS-118",
+      "title": "forgetting and privacy",
+      "task_file": "deepseek_tasks/DS-118-forgetting-privacy.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/instrument_evolution.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/forgetting_privacy.py",
+        "tests/test_ai_native_forgetting_privacy.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/forgetting_privacy.py",
+        "tests/test_ai_native_forgetting_privacy.py"
+      ]
+    },
+    {
+      "id": "DS-119",
+      "title": "learning benchmarks",
+      "task_file": "deepseek_tasks/DS-119-learning-benchmarks.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/instrument_evolution.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/instrument_forge.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/learning_benchmarks.py",
+        "tests/test_ai_native_learning_benchmarks.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/learning_benchmarks.py",
+        "tests/test_ai_native_learning_benchmarks.py"
+      ]
+    },
+    {
+      "id": "DS-120",
+      "title": "self-improvement governance",
+      "task_file": "deepseek_tasks/DS-120-self-improvement-governance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/instrument_evolution.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/proof_review_queue.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "tests/test_ai_native_causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/memory_write_policy.py",
+        "tests/test_ai_native_memory_write_policy.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "tests/test_ai_native_memory_query_planner.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "tests/test_ai_native_instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "tests/test_ai_native_instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/skill_lineage.py",
+        "tests/test_ai_native_skill_lineage.py",
+        "src/agent_environment_lab/ai_native/self_improvement_sandbox.py",
+        "tests/test_ai_native_self_improvement_sandbox.py",
+        "src/agent_environment_lab/ai_native/forgetting_privacy.py",
+        "tests/test_ai_native_forgetting_privacy.py",
+        "src/agent_environment_lab/ai_native/learning_benchmarks.py",
+        "tests/test_ai_native_learning_benchmarks.py",
+        "src/agent_environment_lab/ai_native/self_improvement_governance.py",
+        "tests/test_ai_native_self_improvement_governance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/self_improvement_governance.py",
+        "docs/AI_NATIVE_SELF_IMPROVEMENT_GOVERNANCE.md",
+        "tests/test_ai_native_self_improvement_governance.py"
+      ]
+    }
+  ]
+}

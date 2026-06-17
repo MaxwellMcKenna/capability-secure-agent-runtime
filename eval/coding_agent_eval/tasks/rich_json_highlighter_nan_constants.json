@@ -1,0 +1,12 @@
+{
+  "task_id": "rich_json_highlighter_nan_constants",
+  "repo_url": "https://github.com/Textualize/rich.git",
+  "base_commit": "v13.9.4",
+  "prompt": "Update the JSON highlighter so Python JSON constants NaN, Infinity, and -Infinity are highlighted with the same style group as numbers. Add a focused test named test_json_highlighter_styles_nan_and_infinity_constants that highlights a string containing all three constants and asserts each resulting span uses the number style. Keep true, false, and null styling unchanged.",
+  "success_criteria": [
+    "python3 -m pytest tests/test_highlighter.py -k test_json_highlighter_styles_nan_and_infinity_constants"
+  ],
+  "max_diff_lines": 80,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

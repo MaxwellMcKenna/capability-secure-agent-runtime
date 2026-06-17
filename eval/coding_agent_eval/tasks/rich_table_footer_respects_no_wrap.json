@@ -1,0 +1,12 @@
+{
+  "task_id": "rich_table_footer_respects_no_wrap",
+  "repo_url": "https://github.com/Textualize/rich.git",
+  "base_commit": "v13.9.4",
+  "prompt": "Fix Table rendering so a column configured with no_wrap=True also prevents its footer text from wrapping. Add a focused test named test_table_footer_respects_no_wrap that builds a narrow table with a long footer in a no_wrap column and asserts the footer is kept on one rendered line. Keep regular cell no_wrap behavior unchanged.",
+  "success_criteria": [
+    "python3 -m pytest tests/test_table.py -k test_table_footer_respects_no_wrap"
+  ],
+  "max_diff_lines": 90,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

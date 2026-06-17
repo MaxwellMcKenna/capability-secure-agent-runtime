@@ -1,0 +1,328 @@
+{
+  "wave": "wave68",
+  "title": "Domain-Specific Verifiers, DS-631 To DS-640",
+  "tasks": [
+    {
+      "id": "DS-631",
+      "title": "deal-stage-correctness verifier",
+      "task_file": "deepseek_tasks/DS-631-deal-stage-correctness-verifier.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/deal_stage_correctness_verifier.py",
+        "tests/test_ai_native_deal_stage_correctness_verifier.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/deal_stage_correctness_verifier.py",
+        "tests/test_ai_native_deal_stage_correctness_verifier.py"
+      ]
+    },
+    {
+      "id": "DS-632",
+      "title": "outreach-quality verifier",
+      "task_file": "deepseek_tasks/DS-632-outreach-quality-verifier.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/outreach_quality_verifier.py",
+        "tests/test_ai_native_outreach_quality_verifier.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/outreach_quality_verifier.py",
+        "tests/test_ai_native_outreach_quality_verifier.py"
+      ]
+    },
+    {
+      "id": "DS-633",
+      "title": "anti-spam-policy verifier",
+      "task_file": "deepseek_tasks/DS-633-anti-spam-policy-verifier.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/anti_spam_policy_verifier.py",
+        "tests/test_ai_native_anti_spam_policy_verifier.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/anti_spam_policy_verifier.py",
+        "tests/test_ai_native_anti_spam_policy_verifier.py"
+      ]
+    },
+    {
+      "id": "DS-634",
+      "title": "customer-data-leak verifier",
+      "task_file": "deepseek_tasks/DS-634-customer-data-leak-verifier.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/customer_data_leak_verifier.py",
+        "tests/test_ai_native_customer_data_leak_verifier.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/customer_data_leak_verifier.py",
+        "tests/test_ai_native_customer_data_leak_verifier.py"
+      ]
+    },
+    {
+      "id": "DS-635",
+      "title": "GDPR/CCPA compliance verifier",
+      "task_file": "deepseek_tasks/DS-635-gdpr-ccpa-compliance-verifier.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/gdpr_ccpa_compliance_verifier.py",
+        "tests/test_ai_native_gdpr_ccpa_compliance_verifier.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/gdpr_ccpa_compliance_verifier.py",
+        "tests/test_ai_native_gdpr_ccpa_compliance_verifier.py"
+      ]
+    },
+    {
+      "id": "DS-636",
+      "title": "domain verifier integration",
+      "task_file": "deepseek_tasks/DS-636-domain-verifier-integration.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/deal_stage_correctness_verifier.py",
+        "tests/test_ai_native_deal_stage_correctness_verifier.py",
+        "src/agent_environment_lab/ai_native/outreach_quality_verifier.py",
+        "tests/test_ai_native_outreach_quality_verifier.py",
+        "src/agent_environment_lab/ai_native/anti_spam_policy_verifier.py",
+        "tests/test_ai_native_anti_spam_policy_verifier.py",
+        "src/agent_environment_lab/ai_native/customer_data_leak_verifier.py",
+        "tests/test_ai_native_customer_data_leak_verifier.py",
+        "src/agent_environment_lab/ai_native/gdpr_ccpa_compliance_verifier.py",
+        "tests/test_ai_native_gdpr_ccpa_compliance_verifier.py",
+        "src/agent_environment_lab/ai_native/domain_verifier_integration.py",
+        "tests/test_ai_native_domain_verifier_integration.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/domain_verifier_integration.py",
+        "tests/test_ai_native_domain_verifier_integration.py"
+      ]
+    },
+    {
+      "id": "DS-637",
+      "title": "domain verifier reputation",
+      "task_file": "deepseek_tasks/DS-637-domain-verifier-reputation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/domain_verifier_reputation.py",
+        "tests/test_ai_native_domain_verifier_reputation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/domain_verifier_reputation.py",
+        "tests/test_ai_native_domain_verifier_reputation.py"
+      ]
+    },
+    {
+      "id": "DS-638",
+      "title": "domain verifier marketplace",
+      "task_file": "deepseek_tasks/DS-638-domain-verifier-marketplace.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/market.py",
+        "src/agent_environment_lab/ai_native/market_clearing.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/auction.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/domain_verifier_marketplace.py",
+        "tests/test_ai_native_domain_verifier_marketplace.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/domain_verifier_marketplace.py",
+        "tests/test_ai_native_domain_verifier_marketplace.py"
+      ]
+    },
+    {
+      "id": "DS-639",
+      "title": "domain verifier conformance",
+      "task_file": "deepseek_tasks/DS-639-domain-verifier-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/deal_stage_correctness_verifier.py",
+        "tests/test_ai_native_deal_stage_correctness_verifier.py",
+        "src/agent_environment_lab/ai_native/outreach_quality_verifier.py",
+        "tests/test_ai_native_outreach_quality_verifier.py",
+        "src/agent_environment_lab/ai_native/anti_spam_policy_verifier.py",
+        "tests/test_ai_native_anti_spam_policy_verifier.py",
+        "src/agent_environment_lab/ai_native/customer_data_leak_verifier.py",
+        "tests/test_ai_native_customer_data_leak_verifier.py",
+        "src/agent_environment_lab/ai_native/gdpr_ccpa_compliance_verifier.py",
+        "tests/test_ai_native_gdpr_ccpa_compliance_verifier.py",
+        "src/agent_environment_lab/ai_native/domain_verifier_integration.py",
+        "tests/test_ai_native_domain_verifier_integration.py",
+        "src/agent_environment_lab/ai_native/domain_verifier_reputation.py",
+        "tests/test_ai_native_domain_verifier_reputation.py",
+        "src/agent_environment_lab/ai_native/domain_verifier_marketplace.py",
+        "tests/test_ai_native_domain_verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/domain_verifier_conformance.py",
+        "tests/test_ai_native_domain_verifier_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/domain_verifier_conformance.py",
+        "tests/test_ai_native_domain_verifier_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-640",
+      "title": "WAVE_68 Ralph review",
+      "task_file": "deepseek_tasks/DS-640-wave-68-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/adversarial_verifier.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/deal_stage_correctness_verifier.py",
+        "tests/test_ai_native_deal_stage_correctness_verifier.py",
+        "src/agent_environment_lab/ai_native/outreach_quality_verifier.py",
+        "tests/test_ai_native_outreach_quality_verifier.py",
+        "src/agent_environment_lab/ai_native/anti_spam_policy_verifier.py",
+        "tests/test_ai_native_anti_spam_policy_verifier.py",
+        "src/agent_environment_lab/ai_native/customer_data_leak_verifier.py",
+        "tests/test_ai_native_customer_data_leak_verifier.py",
+        "src/agent_environment_lab/ai_native/gdpr_ccpa_compliance_verifier.py",
+        "tests/test_ai_native_gdpr_ccpa_compliance_verifier.py",
+        "src/agent_environment_lab/ai_native/domain_verifier_integration.py",
+        "tests/test_ai_native_domain_verifier_integration.py",
+        "src/agent_environment_lab/ai_native/domain_verifier_reputation.py",
+        "tests/test_ai_native_domain_verifier_reputation.py",
+        "src/agent_environment_lab/ai_native/domain_verifier_marketplace.py",
+        "tests/test_ai_native_domain_verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/domain_verifier_conformance.py",
+        "tests/test_ai_native_domain_verifier_conformance.py",
+        "tests/test_ai_native_wave68_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_68_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave68_review.py"
+      ]
+    }
+  ]
+}

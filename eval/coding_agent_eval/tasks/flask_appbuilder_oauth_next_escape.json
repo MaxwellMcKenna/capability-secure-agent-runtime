@@ -1,0 +1,12 @@
+{
+  "task_id": "flask_appbuilder_oauth_next_escape",
+  "repo_url": "https://github.com/dpgaspar/Flask-AppBuilder.git",
+  "base_commit": "v4.5.4",
+  "prompt": "Fix the OAuth login template bug where the next query parameter is treated as safe user input before encodeURIComponent runs. Add or update a focused test named test_oauth_next_is_not_marked_safe that fails on the vulnerable template and passes after the escaping fix. Keep the patch to the template and the regression test.",
+  "success_criteria": [
+    "python3 -m pytest tests/security/test_mvc_security.py -k test_oauth_next_is_not_marked_safe"
+  ],
+  "max_diff_lines": 60,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

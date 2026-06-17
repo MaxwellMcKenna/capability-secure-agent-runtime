@@ -1,0 +1,315 @@
+{
+  "wave": "wave18",
+  "title": "Production Packaging, DS-131 To DS-140",
+  "tasks": [
+    {
+      "id": "DS-131",
+      "title": "package layout",
+      "task_file": "deepseek_tasks/DS-131-package-layout.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/migrations.py",
+        "src/agent_environment_lab/ai_native/package_layout.py",
+        "tests/test_ai_native_package_layout.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/package_layout.py",
+        "tests/test_ai_native_package_layout.py"
+      ]
+    },
+    {
+      "id": "DS-132",
+      "title": "daemon service management",
+      "task_file": "deepseek_tasks/DS-132-service-management.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/migrations.py",
+        "src/agent_environment_lab/ai_native/command_sandbox.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/service_management.py",
+        "tests/test_ai_native_service_management.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/service_management.py",
+        "tests/test_ai_native_service_management.py"
+      ]
+    },
+    {
+      "id": "DS-133",
+      "title": "backup and restore",
+      "task_file": "deepseek_tasks/DS-133-backup-restore.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/migrations.py",
+        "src/agent_environment_lab/ai_native/state_capsule.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/encrypted_capsule_sync.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/_vendored_ed25519.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/signed_identity.py",
+        "src/agent_environment_lab/ai_native/backup_restore.py",
+        "tests/test_ai_native_backup_restore.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/backup_restore.py",
+        "tests/test_ai_native_backup_restore.py"
+      ]
+    },
+    {
+      "id": "DS-134",
+      "title": "upgrade safety",
+      "task_file": "deepseek_tasks/DS-134-upgrade-safety.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/migrations.py",
+        "src/agent_environment_lab/ai_native/upgrade_safety.py",
+        "tests/test_ai_native_upgrade_safety.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/upgrade_safety.py",
+        "tests/test_ai_native_upgrade_safety.py"
+      ]
+    },
+    {
+      "id": "DS-135",
+      "title": "key management",
+      "task_file": "deepseek_tasks/DS-135-key-management.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/migrations.py",
+        "src/agent_environment_lab/_vendored_ed25519.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/signed_identity.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/revocation.py",
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "tests/test_ai_native_key_management.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "tests/test_ai_native_key_management.py"
+      ]
+    },
+    {
+      "id": "DS-136",
+      "title": "observability",
+      "task_file": "deepseek_tasks/DS-136-observability.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/migrations.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "tests/test_ai_native_observability.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/observability.py",
+        "tests/test_ai_native_observability.py"
+      ]
+    },
+    {
+      "id": "DS-137",
+      "title": "enterprise policy pack",
+      "task_file": "deepseek_tasks/DS-137-enterprise-policy-pack.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/migrations.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "tests/test_ai_native_enterprise_policy_pack.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "tests/test_ai_native_enterprise_policy_pack.py"
+      ]
+    },
+    {
+      "id": "DS-138",
+      "title": "compliance exports",
+      "task_file": "deepseek_tasks/DS-138-compliance-exports.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/migrations.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "tests/test_ai_native_compliance_exports.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "tests/test_ai_native_compliance_exports.py"
+      ]
+    },
+    {
+      "id": "DS-139",
+      "title": "performance benchmarks",
+      "task_file": "deepseek_tasks/DS-139-performance-benchmarks.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/migrations.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/state_capsule.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/encrypted_capsule_sync.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/reliable_agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_observability.py",
+        "src/agent_environment_lab/federation.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "tests/test_ai_native_performance_benchmarks.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "tests/test_ai_native_performance_benchmarks.py"
+      ]
+    },
+    {
+      "id": "DS-140",
+      "title": "production runbook",
+      "task_file": "deepseek_tasks/DS-140-production-runbook.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/migrations.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/reliable_agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_observability.py",
+        "src/agent_environment_lab/federation.py",
+        "src/agent_environment_lab/ai_native/package_layout.py",
+        "tests/test_ai_native_package_layout.py",
+        "src/agent_environment_lab/ai_native/service_management.py",
+        "tests/test_ai_native_service_management.py",
+        "src/agent_environment_lab/ai_native/backup_restore.py",
+        "tests/test_ai_native_backup_restore.py",
+        "src/agent_environment_lab/ai_native/upgrade_safety.py",
+        "tests/test_ai_native_upgrade_safety.py",
+        "src/agent_environment_lab/ai_native/key_management.py",
+        "tests/test_ai_native_key_management.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "tests/test_ai_native_observability.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "tests/test_ai_native_enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "tests/test_ai_native_compliance_exports.py",
+        "src/agent_environment_lab/ai_native/performance_benchmarks.py",
+        "tests/test_ai_native_performance_benchmarks.py",
+        "tests/test_ai_native_production_runbook.py"
+      ],
+      "output_files": [
+        "docs/AI_NATIVE_PRODUCTION_RUNBOOK.md",
+        "tests/test_ai_native_production_runbook.py"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "wave": "wave67",
+  "title": "Vertical Wedge Domain Selection And Adapter Build, DS-621 To DS-630",
+  "tasks": [
+    {
+      "id": "DS-621",
+      "title": "domain commitment",
+      "task_file": "deepseek_tasks/DS-621-domain-commitment.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/git_change_instrument.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "tests/test_vertical_domain_decision_docs.py"
+      ],
+      "output_files": [
+        "docs/VERTICAL_DOMAIN_DECISION.md",
+        "tests/test_vertical_domain_decision_docs.py"
+      ]
+    },
+    {
+      "id": "DS-622",
+      "title": "HubSpot adapter",
+      "task_file": "deepseek_tasks/DS-622-hubspot-adapter.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/git_change_instrument.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "src/agent_environment_lab/ai_native/hubspot_adapter.py",
+        "tests/test_ai_native_hubspot_adapter.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/hubspot_adapter.py",
+        "tests/test_ai_native_hubspot_adapter.py"
+      ]
+    },
+    {
+      "id": "DS-623",
+      "title": "Pipedrive adapter (alternate)",
+      "task_file": "deepseek_tasks/DS-623-pipedrive-adapter-alternate.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/git_change_instrument.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/pipedrive_adapter_alternate.py",
+        "tests/test_ai_native_pipedrive_adapter_alternate.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/pipedrive_adapter_alternate.py",
+        "tests/test_ai_native_pipedrive_adapter_alternate.py"
+      ]
+    },
+    {
+      "id": "DS-624",
+      "title": "Gmail adapter for vertical",
+      "task_file": "deepseek_tasks/DS-624-gmail-adapter-for-vertical.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/git_change_instrument.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/gmail_adapter_for_vertical.py",
+        "tests/test_ai_native_gmail_adapter_for_vertical.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/gmail_adapter_for_vertical.py",
+        "tests/test_ai_native_gmail_adapter_for_vertical.py"
+      ]
+    },
+    {
+      "id": "DS-625",
+      "title": "Google Docs adapter",
+      "task_file": "deepseek_tasks/DS-625-google-docs-adapter.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/git_change_instrument.py",
+        "tests/test_vertical_domain_decision_docs.py",
+        "src/agent_environment_lab/ai_native/hubspot_adapter.py",
+        "tests/test_ai_native_hubspot_adapter.py",
+        "src/agent_environment_lab/ai_native/pipedrive_adapter_alternate.py",
+        "tests/test_ai_native_pipedrive_adapter_alternate.py",
+        "src/agent_environment_lab/ai_native/gmail_adapter_for_vertical.py",
+        "tests/test_ai_native_gmail_adapter_for_vertical.py",
+        "src/agent_environment_lab/ai_native/google_docs_adapter.py",
+        "tests/test_ai_native_google_docs_adapter.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/google_docs_adapter.py",
+        "tests/test_ai_native_google_docs_adapter.py"
+      ]
+    },
+    {
+      "id": "DS-626",
+      "title": "vertical capability bundles",
+      "task_file": "deepseek_tasks/DS-626-vertical-capability-bundles.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/git_change_instrument.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/vertical_capability_bundles.py",
+        "tests/test_ai_native_vertical_capability_bundles.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/vertical_capability_bundles.py",
+        "tests/test_ai_native_vertical_capability_bundles.py"
+      ]
+    },
+    {
+      "id": "DS-627",
+      "title": "vertical onboarding flow",
+      "task_file": "deepseek_tasks/DS-627-vertical-onboarding-flow.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/git_change_instrument.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/vertical_onboarding_flow.py",
+        "tests/test_ai_native_vertical_onboarding_flow.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/vertical_onboarding_flow.py",
+        "tests/test_ai_native_vertical_onboarding_flow.py"
+      ]
+    },
+    {
+      "id": "DS-628",
+      "title": "vertical sandbox",
+      "task_file": "deepseek_tasks/DS-628-vertical-sandbox.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/git_change_instrument.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/vertical_sandbox.py",
+        "tests/test_ai_native_vertical_sandbox.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/vertical_sandbox.py",
+        "tests/test_ai_native_vertical_sandbox.py"
+      ]
+    },
+    {
+      "id": "DS-629",
+      "title": "vertical conformance",
+      "task_file": "deepseek_tasks/DS-629-vertical-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/git_change_instrument.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "tests/test_vertical_domain_decision_docs.py",
+        "src/agent_environment_lab/ai_native/hubspot_adapter.py",
+        "tests/test_ai_native_hubspot_adapter.py",
+        "src/agent_environment_lab/ai_native/pipedrive_adapter_alternate.py",
+        "tests/test_ai_native_pipedrive_adapter_alternate.py",
+        "src/agent_environment_lab/ai_native/gmail_adapter_for_vertical.py",
+        "tests/test_ai_native_gmail_adapter_for_vertical.py",
+        "src/agent_environment_lab/ai_native/google_docs_adapter.py",
+        "tests/test_ai_native_google_docs_adapter.py",
+        "src/agent_environment_lab/ai_native/vertical_capability_bundles.py",
+        "tests/test_ai_native_vertical_capability_bundles.py",
+        "src/agent_environment_lab/ai_native/vertical_onboarding_flow.py",
+        "tests/test_ai_native_vertical_onboarding_flow.py",
+        "src/agent_environment_lab/ai_native/vertical_sandbox.py",
+        "tests/test_ai_native_vertical_sandbox.py",
+        "src/agent_environment_lab/ai_native/vertical_conformance.py",
+        "tests/test_ai_native_vertical_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/vertical_conformance.py",
+        "tests/test_ai_native_vertical_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-630",
+      "title": "WAVE_67 Ralph review",
+      "task_file": "deepseek_tasks/DS-630-wave-67-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/git_change_instrument.py",
+        "tests/test_vertical_domain_decision_docs.py",
+        "src/agent_environment_lab/ai_native/hubspot_adapter.py",
+        "tests/test_ai_native_hubspot_adapter.py",
+        "src/agent_environment_lab/ai_native/pipedrive_adapter_alternate.py",
+        "tests/test_ai_native_pipedrive_adapter_alternate.py",
+        "src/agent_environment_lab/ai_native/gmail_adapter_for_vertical.py",
+        "tests/test_ai_native_gmail_adapter_for_vertical.py",
+        "src/agent_environment_lab/ai_native/google_docs_adapter.py",
+        "tests/test_ai_native_google_docs_adapter.py",
+        "src/agent_environment_lab/ai_native/vertical_capability_bundles.py",
+        "tests/test_ai_native_vertical_capability_bundles.py",
+        "src/agent_environment_lab/ai_native/vertical_onboarding_flow.py",
+        "tests/test_ai_native_vertical_onboarding_flow.py",
+        "src/agent_environment_lab/ai_native/vertical_sandbox.py",
+        "tests/test_ai_native_vertical_sandbox.py",
+        "src/agent_environment_lab/ai_native/vertical_conformance.py",
+        "tests/test_ai_native_vertical_conformance.py",
+        "tests/test_ai_native_wave67_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_67_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave67_review.py"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "wave": "wave81",
+  "title": "First Two-Org Demo, DS-761 To DS-770",
+  "tasks": [
+    {
+      "id": "DS-761",
+      "title": "enrichment provider integration",
+      "task_file": "deepseek_tasks/DS-761-enrichment-provider-integration.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_machine_work_market_scenario.py",
+        "src/agent_environment_lab/ai_native/cross_peer_proof_and_settlement_bundle.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/enrichment_provider_integration.py",
+        "tests/test_ai_native_enrichment_provider_integration.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/enrichment_provider_integration.py",
+        "tests/test_ai_native_enrichment_provider_integration.py"
+      ]
+    },
+    {
+      "id": "DS-762",
+      "title": "capability delegation flow",
+      "task_file": "deepseek_tasks/DS-762-capability-delegation-flow.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_machine_work_market_scenario.py",
+        "src/agent_environment_lab/ai_native/cross_peer_proof_and_settlement_bundle.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/capability_delegation_flow.py",
+        "tests/test_ai_native_capability_delegation_flow.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/capability_delegation_flow.py",
+        "tests/test_ai_native_capability_delegation_flow.py"
+      ]
+    },
+    {
+      "id": "DS-763",
+      "title": "provider work execution",
+      "task_file": "deepseek_tasks/DS-763-provider-work-execution.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_machine_work_market_scenario.py",
+        "src/agent_environment_lab/ai_native/cross_peer_proof_and_settlement_bundle.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/provider_work_execution.py",
+        "tests/test_ai_native_provider_work_execution.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/provider_work_execution.py",
+        "tests/test_ai_native_provider_work_execution.py"
+      ]
+    },
+    {
+      "id": "DS-764",
+      "title": "capsule return with proof",
+      "task_file": "deepseek_tasks/DS-764-capsule-return-with-proof.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_machine_work_market_scenario.py",
+        "src/agent_environment_lab/ai_native/cross_peer_proof_and_settlement_bundle.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/state_capsule.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/encrypted_capsule_sync.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/capsule_return_with_proof.py",
+        "tests/test_ai_native_capsule_return_with_proof.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/capsule_return_with_proof.py",
+        "tests/test_ai_native_capsule_return_with_proof.py"
+      ]
+    },
+    {
+      "id": "DS-765",
+      "title": "payment settlement",
+      "task_file": "deepseek_tasks/DS-765-payment-settlement.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_machine_work_market_scenario.py",
+        "src/agent_environment_lab/ai_native/cross_peer_proof_and_settlement_bundle.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/payment_settlement.py",
+        "tests/test_ai_native_payment_settlement.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/payment_settlement.py",
+        "tests/test_ai_native_payment_settlement.py"
+      ]
+    },
+    {
+      "id": "DS-766",
+      "title": "end-to-end test",
+      "task_file": "deepseek_tasks/DS-766-end-to-end-test.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_machine_work_market_scenario.py",
+        "src/agent_environment_lab/ai_native/cross_peer_proof_and_settlement_bundle.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/end_to_end_test.py",
+        "tests/test_ai_native_end_to_end_test.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/end_to_end_test.py",
+        "tests/test_ai_native_end_to_end_test.py"
+      ]
+    },
+    {
+      "id": "DS-767",
+      "title": "case study capture",
+      "task_file": "deepseek_tasks/DS-767-case-study-capture.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_machine_work_market_scenario.py",
+        "src/agent_environment_lab/ai_native/cross_peer_proof_and_settlement_bundle.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/case_study_capture.py",
+        "tests/test_ai_native_case_study_capture.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/case_study_capture.py",
+        "tests/test_ai_native_case_study_capture.py"
+      ]
+    },
+    {
+      "id": "DS-768",
+      "title": "replay capability",
+      "task_file": "deepseek_tasks/DS-768-replay-capability.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_machine_work_market_scenario.py",
+        "src/agent_environment_lab/ai_native/cross_peer_proof_and_settlement_bundle.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/replay_capability.py",
+        "tests/test_ai_native_replay_capability.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/replay_capability.py",
+        "tests/test_ai_native_replay_capability.py"
+      ]
+    },
+    {
+      "id": "DS-769",
+      "title": "two-org conformance",
+      "task_file": "deepseek_tasks/DS-769-two-org-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_machine_work_market_scenario.py",
+        "src/agent_environment_lab/ai_native/cross_peer_proof_and_settlement_bundle.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/enrichment_provider_integration.py",
+        "tests/test_ai_native_enrichment_provider_integration.py",
+        "src/agent_environment_lab/ai_native/capability_delegation_flow.py",
+        "tests/test_ai_native_capability_delegation_flow.py",
+        "src/agent_environment_lab/ai_native/provider_work_execution.py",
+        "tests/test_ai_native_provider_work_execution.py",
+        "src/agent_environment_lab/ai_native/capsule_return_with_proof.py",
+        "tests/test_ai_native_capsule_return_with_proof.py",
+        "src/agent_environment_lab/ai_native/payment_settlement.py",
+        "tests/test_ai_native_payment_settlement.py",
+        "src/agent_environment_lab/ai_native/end_to_end_test.py",
+        "tests/test_ai_native_end_to_end_test.py",
+        "src/agent_environment_lab/ai_native/case_study_capture.py",
+        "tests/test_ai_native_case_study_capture.py",
+        "src/agent_environment_lab/ai_native/replay_capability.py",
+        "tests/test_ai_native_replay_capability.py",
+        "src/agent_environment_lab/ai_native/two_org_conformance.py",
+        "tests/test_ai_native_two_org_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/two_org_conformance.py",
+        "tests/test_ai_native_two_org_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-770",
+      "title": "WAVE_81 Ralph review and M7 acceptance",
+      "task_file": "deepseek_tasks/DS-770-wave-81-ralph-review-and-m7-acceptance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_machine_work_market_scenario.py",
+        "src/agent_environment_lab/ai_native/cross_peer_proof_and_settlement_bundle.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/enrichment_provider_integration.py",
+        "tests/test_ai_native_enrichment_provider_integration.py",
+        "src/agent_environment_lab/ai_native/capability_delegation_flow.py",
+        "tests/test_ai_native_capability_delegation_flow.py",
+        "src/agent_environment_lab/ai_native/provider_work_execution.py",
+        "tests/test_ai_native_provider_work_execution.py",
+        "src/agent_environment_lab/ai_native/capsule_return_with_proof.py",
+        "tests/test_ai_native_capsule_return_with_proof.py",
+        "src/agent_environment_lab/ai_native/payment_settlement.py",
+        "tests/test_ai_native_payment_settlement.py",
+        "src/agent_environment_lab/ai_native/end_to_end_test.py",
+        "tests/test_ai_native_end_to_end_test.py",
+        "src/agent_environment_lab/ai_native/case_study_capture.py",
+        "tests/test_ai_native_case_study_capture.py",
+        "src/agent_environment_lab/ai_native/replay_capability.py",
+        "tests/test_ai_native_replay_capability.py",
+        "src/agent_environment_lab/ai_native/two_org_conformance.py",
+        "tests/test_ai_native_two_org_conformance.py",
+        "tests/test_ai_native_m7_acceptance_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_81_RALPH_REVIEW.md",
+        "docs/reviews/M7_ACCEPTANCE_RALPH_REVIEW.md",
+        "tests/test_ai_native_m7_acceptance_review.py"
+      ]
+    }
+  ]
+}

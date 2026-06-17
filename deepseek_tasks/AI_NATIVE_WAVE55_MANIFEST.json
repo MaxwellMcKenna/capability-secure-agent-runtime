@@ -1,0 +1,329 @@
+{
+  "wave": "wave55",
+  "title": "Curiosity And Exploration, DS-501 To DS-510",
+  "tasks": [
+    {
+      "id": "DS-501",
+      "title": "curiosity_signal schema",
+      "task_file": "deepseek_tasks/DS-501-curiosity-signal-schema.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/mcpfs_belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/mcpfs_goals.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/curiosity_signal_schema.py",
+        "tests/test_ai_native_curiosity_signal_schema.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/curiosity_signal_schema.py",
+        "tests/test_ai_native_curiosity_signal_schema.py"
+      ]
+    },
+    {
+      "id": "DS-502",
+      "title": "exploration scheduler",
+      "task_file": "deepseek_tasks/DS-502-exploration-scheduler.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/exploration_scheduler.py",
+        "tests/test_ai_native_exploration_scheduler.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/exploration_scheduler.py",
+        "tests/test_ai_native_exploration_scheduler.py"
+      ]
+    },
+    {
+      "id": "DS-503",
+      "title": "exploitation/exploration balance",
+      "task_file": "deepseek_tasks/DS-503-exploitation-exploration-balance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/exploitation_exploration_balance.py",
+        "tests/test_ai_native_exploitation_exploration_balance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/exploitation_exploration_balance.py",
+        "tests/test_ai_native_exploitation_exploration_balance.py"
+      ]
+    },
+    {
+      "id": "DS-504",
+      "title": "curiosity-driven action capability",
+      "task_file": "deepseek_tasks/DS-504-curiosity-driven-action-capability.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "src/agent_environment_lab/ai_native/curiosity_driven_action_capability.py",
+        "tests/test_ai_native_curiosity_driven_action_capability.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/curiosity_driven_action_capability.py",
+        "tests/test_ai_native_curiosity_driven_action_capability.py"
+      ]
+    },
+    {
+      "id": "DS-505",
+      "title": "discovery verification",
+      "task_file": "deepseek_tasks/DS-505-discovery-verification.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/reliable_agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_observability.py",
+        "src/agent_environment_lab/federation.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/mcpfs_belief.py",
+        "src/agent_environment_lab/ai_native/discovery_verification.py",
+        "tests/test_ai_native_discovery_verification.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/discovery_verification.py",
+        "tests/test_ai_native_discovery_verification.py"
+      ]
+    },
+    {
+      "id": "DS-506",
+      "title": "knowledge gap closure",
+      "task_file": "deepseek_tasks/DS-506-knowledge-gap-closure.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/mcpfs_meta.py",
+        "src/agent_environment_lab/ai_native/knowledge_gap_closure.py",
+        "tests/test_ai_native_knowledge_gap_closure.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/knowledge_gap_closure.py",
+        "tests/test_ai_native_knowledge_gap_closure.py"
+      ]
+    },
+    {
+      "id": "DS-507",
+      "title": "curiosity capability gating",
+      "task_file": "deepseek_tasks/DS-507-curiosity-capability-gating.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/curiosity_signal_schema.py",
+        "tests/test_ai_native_curiosity_signal_schema.py",
+        "src/agent_environment_lab/ai_native/exploration_scheduler.py",
+        "tests/test_ai_native_exploration_scheduler.py",
+        "src/agent_environment_lab/ai_native/exploitation_exploration_balance.py",
+        "tests/test_ai_native_exploitation_exploration_balance.py",
+        "src/agent_environment_lab/ai_native/curiosity_driven_action_capability.py",
+        "tests/test_ai_native_curiosity_driven_action_capability.py",
+        "src/agent_environment_lab/ai_native/discovery_verification.py",
+        "tests/test_ai_native_discovery_verification.py",
+        "src/agent_environment_lab/ai_native/knowledge_gap_closure.py",
+        "tests/test_ai_native_knowledge_gap_closure.py",
+        "src/agent_environment_lab/ai_native/curiosity_capability_gating.py",
+        "tests/test_ai_native_curiosity_capability_gating.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/curiosity_capability_gating.py",
+        "tests/test_ai_native_curiosity_capability_gating.py"
+      ]
+    },
+    {
+      "id": "DS-508",
+      "title": "curiosity ROI tracking",
+      "task_file": "deepseek_tasks/DS-508-curiosity-roi-tracking.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/curiosity_roi_tracking.py",
+        "tests/test_ai_native_curiosity_roi_tracking.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/curiosity_roi_tracking.py",
+        "tests/test_ai_native_curiosity_roi_tracking.py"
+      ]
+    },
+    {
+      "id": "DS-509",
+      "title": "curiosity mcpfs integration",
+      "task_file": "deepseek_tasks/DS-509-curiosity-mcpfs-integration.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/curiosity_signal_schema.py",
+        "tests/test_ai_native_curiosity_signal_schema.py",
+        "src/agent_environment_lab/ai_native/exploration_scheduler.py",
+        "tests/test_ai_native_exploration_scheduler.py",
+        "src/agent_environment_lab/ai_native/exploitation_exploration_balance.py",
+        "tests/test_ai_native_exploitation_exploration_balance.py",
+        "src/agent_environment_lab/ai_native/curiosity_driven_action_capability.py",
+        "tests/test_ai_native_curiosity_driven_action_capability.py",
+        "src/agent_environment_lab/ai_native/discovery_verification.py",
+        "tests/test_ai_native_discovery_verification.py",
+        "src/agent_environment_lab/ai_native/knowledge_gap_closure.py",
+        "tests/test_ai_native_knowledge_gap_closure.py",
+        "src/agent_environment_lab/ai_native/curiosity_capability_gating.py",
+        "tests/test_ai_native_curiosity_capability_gating.py",
+        "src/agent_environment_lab/ai_native/curiosity_roi_tracking.py",
+        "tests/test_ai_native_curiosity_roi_tracking.py",
+        "src/agent_environment_lab/ai_native/curiosity_mcpfs_integration.py",
+        "tests/test_ai_native_curiosity_mcpfs_integration.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/curiosity_mcpfs_integration.py",
+        "tests/test_ai_native_curiosity_mcpfs_integration.py"
+      ]
+    },
+    {
+      "id": "DS-510",
+      "title": "WAVE_55 Ralph review",
+      "task_file": "deepseek_tasks/DS-510-wave-55-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/curiosity_signal_schema.py",
+        "tests/test_ai_native_curiosity_signal_schema.py",
+        "src/agent_environment_lab/ai_native/exploration_scheduler.py",
+        "tests/test_ai_native_exploration_scheduler.py",
+        "src/agent_environment_lab/ai_native/exploitation_exploration_balance.py",
+        "tests/test_ai_native_exploitation_exploration_balance.py",
+        "src/agent_environment_lab/ai_native/curiosity_driven_action_capability.py",
+        "tests/test_ai_native_curiosity_driven_action_capability.py",
+        "src/agent_environment_lab/ai_native/discovery_verification.py",
+        "tests/test_ai_native_discovery_verification.py",
+        "src/agent_environment_lab/ai_native/knowledge_gap_closure.py",
+        "tests/test_ai_native_knowledge_gap_closure.py",
+        "src/agent_environment_lab/ai_native/curiosity_capability_gating.py",
+        "tests/test_ai_native_curiosity_capability_gating.py",
+        "src/agent_environment_lab/ai_native/curiosity_roi_tracking.py",
+        "tests/test_ai_native_curiosity_roi_tracking.py",
+        "src/agent_environment_lab/ai_native/curiosity_mcpfs_integration.py",
+        "tests/test_ai_native_curiosity_mcpfs_integration.py",
+        "tests/test_ai_native_wave55_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_55_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave55_review.py"
+      ]
+    }
+  ]
+}

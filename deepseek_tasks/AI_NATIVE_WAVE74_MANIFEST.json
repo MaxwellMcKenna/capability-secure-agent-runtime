@@ -1,0 +1,292 @@
+{
+  "wave": "wave74",
+  "title": "Substrate-Native Model Eval, DS-691 To DS-700",
+  "tasks": [
+    {
+      "id": "DS-691",
+      "title": "cognitive layer test suite",
+      "task_file": "deepseek_tasks/DS-691-cognitive-layer-test-suite.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/cognitive_layer_test_suite.py",
+        "tests/test_ai_native_cognitive_layer_test_suite.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cognitive_layer_test_suite.py",
+        "tests/test_ai_native_cognitive_layer_test_suite.py"
+      ]
+    },
+    {
+      "id": "DS-692",
+      "title": "substrate task suite",
+      "task_file": "deepseek_tasks/DS-692-substrate-task-suite.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/cognitive_layer_test_suite.py",
+        "tests/test_ai_native_cognitive_layer_test_suite.py",
+        "src/agent_environment_lab/ai_native/substrate_task_suite.py",
+        "tests/test_ai_native_substrate_task_suite.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/substrate_task_suite.py",
+        "tests/test_ai_native_substrate_task_suite.py"
+      ]
+    },
+    {
+      "id": "DS-693",
+      "title": "search-over-futures eval",
+      "task_file": "deepseek_tasks/DS-693-search-over-futures-eval.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/search_over_futures_eval.py",
+        "tests/test_ai_native_search_over_futures_eval.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/search_over_futures_eval.py",
+        "tests/test_ai_native_search_over_futures_eval.py"
+      ]
+    },
+    {
+      "id": "DS-694",
+      "title": "vertical task eval",
+      "task_file": "deepseek_tasks/DS-694-vertical-task-eval.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/vertical_task_eval.py",
+        "tests/test_ai_native_vertical_task_eval.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/vertical_task_eval.py",
+        "tests/test_ai_native_vertical_task_eval.py"
+      ]
+    },
+    {
+      "id": "DS-695",
+      "title": "cross-domain transfer",
+      "task_file": "deepseek_tasks/DS-695-cross-domain-transfer.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/cross_domain_transfer.py",
+        "tests/test_ai_native_cross_domain_transfer.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cross_domain_transfer.py",
+        "tests/test_ai_native_cross_domain_transfer.py"
+      ]
+    },
+    {
+      "id": "DS-696",
+      "title": "hostile environment eval",
+      "task_file": "deepseek_tasks/DS-696-hostile-environment-eval.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/hostile_environment_eval.py",
+        "tests/test_ai_native_hostile_environment_eval.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/hostile_environment_eval.py",
+        "tests/test_ai_native_hostile_environment_eval.py"
+      ]
+    },
+    {
+      "id": "DS-697",
+      "title": "efficiency eval",
+      "task_file": "deepseek_tasks/DS-697-efficiency-eval.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/efficiency_eval.py",
+        "tests/test_ai_native_efficiency_eval.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/efficiency_eval.py",
+        "tests/test_ai_native_efficiency_eval.py"
+      ]
+    },
+    {
+      "id": "DS-698",
+      "title": "published results",
+      "task_file": "deepseek_tasks/DS-698-published-results.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/cognitive_layer_test_suite.py",
+        "tests/test_ai_native_cognitive_layer_test_suite.py",
+        "src/agent_environment_lab/ai_native/substrate_task_suite.py",
+        "tests/test_ai_native_substrate_task_suite.py",
+        "src/agent_environment_lab/ai_native/search_over_futures_eval.py",
+        "tests/test_ai_native_search_over_futures_eval.py",
+        "src/agent_environment_lab/ai_native/vertical_task_eval.py",
+        "tests/test_ai_native_vertical_task_eval.py",
+        "src/agent_environment_lab/ai_native/cross_domain_transfer.py",
+        "tests/test_ai_native_cross_domain_transfer.py",
+        "src/agent_environment_lab/ai_native/hostile_environment_eval.py",
+        "tests/test_ai_native_hostile_environment_eval.py",
+        "src/agent_environment_lab/ai_native/efficiency_eval.py",
+        "tests/test_ai_native_efficiency_eval.py",
+        "tests/test_substrate_native_model_eval_paper_docs.py"
+      ],
+      "output_files": [
+        "docs/papers/SUBSTRATE_NATIVE_MODEL_EVAL.md",
+        "tests/test_substrate_native_model_eval_paper_docs.py"
+      ]
+    },
+    {
+      "id": "DS-699",
+      "title": "eval conformance",
+      "task_file": "deepseek_tasks/DS-699-eval-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/cognitive_layer_test_suite.py",
+        "tests/test_ai_native_cognitive_layer_test_suite.py",
+        "src/agent_environment_lab/ai_native/substrate_task_suite.py",
+        "tests/test_ai_native_substrate_task_suite.py",
+        "src/agent_environment_lab/ai_native/search_over_futures_eval.py",
+        "tests/test_ai_native_search_over_futures_eval.py",
+        "src/agent_environment_lab/ai_native/vertical_task_eval.py",
+        "tests/test_ai_native_vertical_task_eval.py",
+        "src/agent_environment_lab/ai_native/cross_domain_transfer.py",
+        "tests/test_ai_native_cross_domain_transfer.py",
+        "src/agent_environment_lab/ai_native/hostile_environment_eval.py",
+        "tests/test_ai_native_hostile_environment_eval.py",
+        "src/agent_environment_lab/ai_native/efficiency_eval.py",
+        "tests/test_ai_native_efficiency_eval.py",
+        "tests/test_substrate_native_model_eval_paper_docs.py",
+        "src/agent_environment_lab/ai_native/eval_conformance.py",
+        "tests/test_ai_native_eval_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/eval_conformance.py",
+        "tests/test_ai_native_eval_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-700",
+      "title": "WAVE_74 Ralph review",
+      "task_file": "deepseek_tasks/DS-700-wave-74-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/cognitive_layer_test_suite.py",
+        "tests/test_ai_native_cognitive_layer_test_suite.py",
+        "src/agent_environment_lab/ai_native/substrate_task_suite.py",
+        "tests/test_ai_native_substrate_task_suite.py",
+        "src/agent_environment_lab/ai_native/search_over_futures_eval.py",
+        "tests/test_ai_native_search_over_futures_eval.py",
+        "src/agent_environment_lab/ai_native/vertical_task_eval.py",
+        "tests/test_ai_native_vertical_task_eval.py",
+        "src/agent_environment_lab/ai_native/cross_domain_transfer.py",
+        "tests/test_ai_native_cross_domain_transfer.py",
+        "src/agent_environment_lab/ai_native/hostile_environment_eval.py",
+        "tests/test_ai_native_hostile_environment_eval.py",
+        "src/agent_environment_lab/ai_native/efficiency_eval.py",
+        "tests/test_ai_native_efficiency_eval.py",
+        "tests/test_substrate_native_model_eval_paper_docs.py",
+        "src/agent_environment_lab/ai_native/eval_conformance.py",
+        "tests/test_ai_native_eval_conformance.py",
+        "tests/test_ai_native_wave74_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_74_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave74_review.py"
+      ]
+    }
+  ]
+}

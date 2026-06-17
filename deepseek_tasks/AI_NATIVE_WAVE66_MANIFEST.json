@@ -1,0 +1,303 @@
+{
+  "wave": "wave66",
+  "title": "Bitemporal Civilizational Memory v1, DS-611 To DS-620",
+  "tasks": [
+    {
+      "id": "DS-611",
+      "title": "civilizational memory schema",
+      "task_file": "deepseek_tasks/DS-611-civilizational-memory-schema.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/civilizational_memory_schema.py",
+        "tests/test_ai_native_civilizational_memory_schema.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/civilizational_memory_schema.py",
+        "tests/test_ai_native_civilizational_memory_schema.py"
+      ]
+    },
+    {
+      "id": "DS-612",
+      "title": "claims HTTP API",
+      "task_file": "deepseek_tasks/DS-612-claims-http-api.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/claims_http_api.py",
+        "tests/test_ai_native_claims_http_api.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/claims_http_api.py",
+        "tests/test_ai_native_claims_http_api.py"
+      ]
+    },
+    {
+      "id": "DS-613",
+      "title": "provenance chain validation",
+      "task_file": "deepseek_tasks/DS-613-provenance-chain-validation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/provenance_chain_validation.py",
+        "tests/test_ai_native_provenance_chain_validation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/provenance_chain_validation.py",
+        "tests/test_ai_native_provenance_chain_validation.py"
+      ]
+    },
+    {
+      "id": "DS-614",
+      "title": "retraction protocol",
+      "task_file": "deepseek_tasks/DS-614-retraction-protocol.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/retraction_protocol.py",
+        "tests/test_ai_native_retraction_protocol.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/retraction_protocol.py",
+        "tests/test_ai_native_retraction_protocol.py"
+      ]
+    },
+    {
+      "id": "DS-615",
+      "title": "witness aggregation",
+      "task_file": "deepseek_tasks/DS-615-witness-aggregation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/witness_aggregation.py",
+        "tests/test_ai_native_witness_aggregation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/witness_aggregation.py",
+        "tests/test_ai_native_witness_aggregation.py"
+      ]
+    },
+    {
+      "id": "DS-616",
+      "title": "claim search",
+      "task_file": "deepseek_tasks/DS-616-claim-search.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/claim_search.py",
+        "tests/test_ai_native_claim_search.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/claim_search.py",
+        "tests/test_ai_native_claim_search.py"
+      ]
+    },
+    {
+      "id": "DS-617",
+      "title": "claim subscription",
+      "task_file": "deepseek_tasks/DS-617-claim-subscription.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/ai_native/claim_subscription.py",
+        "tests/test_ai_native_claim_subscription.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/claim_subscription.py",
+        "tests/test_ai_native_claim_subscription.py"
+      ]
+    },
+    {
+      "id": "DS-618",
+      "title": "research-lab integration kit",
+      "task_file": "deepseek_tasks/DS-618-research-lab-integration-kit.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/civilizational_memory_schema.py",
+        "tests/test_ai_native_civilizational_memory_schema.py",
+        "src/agent_environment_lab/ai_native/claims_http_api.py",
+        "tests/test_ai_native_claims_http_api.py",
+        "src/agent_environment_lab/ai_native/provenance_chain_validation.py",
+        "tests/test_ai_native_provenance_chain_validation.py",
+        "src/agent_environment_lab/ai_native/retraction_protocol.py",
+        "tests/test_ai_native_retraction_protocol.py",
+        "src/agent_environment_lab/ai_native/witness_aggregation.py",
+        "tests/test_ai_native_witness_aggregation.py",
+        "src/agent_environment_lab/ai_native/claim_search.py",
+        "tests/test_ai_native_claim_search.py",
+        "src/agent_environment_lab/ai_native/claim_subscription.py",
+        "tests/test_ai_native_claim_subscription.py",
+        "src/agent_environment_lab/ai_native/research_lab_integration_kit.py",
+        "tests/test_ai_native_research_lab_integration_kit.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/research_lab_integration_kit.py",
+        "tests/test_ai_native_research_lab_integration_kit.py"
+      ]
+    },
+    {
+      "id": "DS-619",
+      "title": "journalism integration kit",
+      "task_file": "deepseek_tasks/DS-619-journalism-integration-kit.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/civilizational_memory_schema.py",
+        "tests/test_ai_native_civilizational_memory_schema.py",
+        "src/agent_environment_lab/ai_native/claims_http_api.py",
+        "tests/test_ai_native_claims_http_api.py",
+        "src/agent_environment_lab/ai_native/provenance_chain_validation.py",
+        "tests/test_ai_native_provenance_chain_validation.py",
+        "src/agent_environment_lab/ai_native/retraction_protocol.py",
+        "tests/test_ai_native_retraction_protocol.py",
+        "src/agent_environment_lab/ai_native/witness_aggregation.py",
+        "tests/test_ai_native_witness_aggregation.py",
+        "src/agent_environment_lab/ai_native/claim_search.py",
+        "tests/test_ai_native_claim_search.py",
+        "src/agent_environment_lab/ai_native/claim_subscription.py",
+        "tests/test_ai_native_claim_subscription.py",
+        "src/agent_environment_lab/ai_native/research_lab_integration_kit.py",
+        "tests/test_ai_native_research_lab_integration_kit.py",
+        "src/agent_environment_lab/ai_native/journalism_integration_kit.py",
+        "tests/test_ai_native_journalism_integration_kit.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/journalism_integration_kit.py",
+        "tests/test_ai_native_journalism_integration_kit.py"
+      ]
+    },
+    {
+      "id": "DS-620",
+      "title": "WAVE_66 Ralph review",
+      "task_file": "deepseek_tasks/DS-620-wave-66-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/memory_query_planner.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/civilizational_memory_schema.py",
+        "tests/test_ai_native_civilizational_memory_schema.py",
+        "src/agent_environment_lab/ai_native/claims_http_api.py",
+        "tests/test_ai_native_claims_http_api.py",
+        "src/agent_environment_lab/ai_native/provenance_chain_validation.py",
+        "tests/test_ai_native_provenance_chain_validation.py",
+        "src/agent_environment_lab/ai_native/retraction_protocol.py",
+        "tests/test_ai_native_retraction_protocol.py",
+        "src/agent_environment_lab/ai_native/witness_aggregation.py",
+        "tests/test_ai_native_witness_aggregation.py",
+        "src/agent_environment_lab/ai_native/claim_search.py",
+        "tests/test_ai_native_claim_search.py",
+        "src/agent_environment_lab/ai_native/claim_subscription.py",
+        "tests/test_ai_native_claim_subscription.py",
+        "src/agent_environment_lab/ai_native/research_lab_integration_kit.py",
+        "tests/test_ai_native_research_lab_integration_kit.py",
+        "src/agent_environment_lab/ai_native/journalism_integration_kit.py",
+        "tests/test_ai_native_journalism_integration_kit.py",
+        "tests/test_ai_native_wave66_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_66_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave66_review.py"
+      ]
+    }
+  ]
+}

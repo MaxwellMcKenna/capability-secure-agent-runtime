@@ -1,0 +1,79 @@
+# Complete v0 runtime example configuration.
+identity:
+  agent_id: agent:local
+  default_subject: agent:local
+
+gate:
+  alg: HS256
+  signing_key: v0-runtime-demo-signing-key-32!!
+  audience: [v0-runtime, memory, mcpfs, fixture]
+  issuer_registry:
+    - iss: local:v0-runtime
+      kid: hs-demo
+      alg: HS256
+      verifying_key: v0-runtime-demo-signing-key-32!!
+      rotation_grace_seconds: 86400
+  revocation_store:
+    kind: file
+    path: data/v0_runtime/revocations.jsonl
+
+memory:
+  db_path: data/v0_runtime/memory.sqlite
+  vector_index_path: data/v0_runtime/memory.vectors.json
+  vector_dim: 16
+
+mcpfs:
+  recent_events: 25
+  mount_paths:
+    - /agents
+    - /capabilities
+    - /tools
+    - /adapters
+    - /actions
+    - /events
+    - /policies
+    - /verifiers
+    - /memory
+    - /meta
+
+adapters:
+  - kind: Fixture
+    poll_interval: 5
+    entities:
+      - entity_id: msg_v0_001
+        entity_type: message
+        attrs:
+          incoming: true
+          from: customer@example.test
+          subject: Need help with account export
+          body: Please help me review an account export request.
+          priority: high
+          requires_identity_verification: true
+          contains_sensitive_data_request: true
+          triaged: false
+  - kind: CRM
+    poll_interval: 30
+    enabled: false
+  - kind: Gmail
+    poll_interval: 60
+    query: is:unread in:inbox
+    max_results: 15
+    enabled: false
+  - kind: Calendar
+    poll_interval: 120
+    hours_ahead: 48
+    enabled: false
+
+mcp:
+  enabled: false
+  transport: stdio
+  server_name: agent-environment-lab-v0
+
+runtime:
+  auto_commit_threshold: 999
+  max_staged: 50
+  issue_default_capability: true
+  default_capability_ttl_seconds: 3600
+
+audit:
+  event_log_path: data/v0_runtime/events.jsonl

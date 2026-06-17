@@ -1,0 +1,12 @@
+{
+  "task_id": "httpx_netrcauth_accepts_pathlike_file",
+  "repo_url": "https://github.com/encode/httpx.git",
+  "base_commit": "0.28.1",
+  "prompt": "Update NetRCAuth so its file argument accepts os.PathLike objects such as pathlib.Path in addition to strings. Add a tmp_path-based test named test_netrcauth_accepts_pathlike_file that writes a small .netrc file, passes the Path object to NetRCAuth, and verifies credentials are applied to a matching request. Avoid changing behavior for string paths.",
+  "success_criteria": [
+    "python3 -m pytest tests/client/test_auth.py -k test_netrcauth_accepts_pathlike_file"
+  ],
+  "max_diff_lines": 60,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

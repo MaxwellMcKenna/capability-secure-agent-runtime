@@ -1,0 +1,12 @@
+{
+  "task_id": "pydantic_json_schema_examples_tuple",
+  "repo_url": "https://github.com/pydantic/pydantic.git",
+  "base_commit": "v2.10.6",
+  "prompt": "Normalize tuple input passed as Field(examples=(...)) into a JSON Schema array, matching the existing behavior for list examples. Add a focused test named test_field_examples_tuple_is_serialized_as_list that asserts examples=(1, 2) appears as [1, 2] in model_json_schema(). Keep list examples and missing examples unchanged.",
+  "success_criteria": [
+    "python3 -m pytest tests/test_json_schema.py -k test_field_examples_tuple_is_serialized_as_list"
+  ],
+  "max_diff_lines": 80,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

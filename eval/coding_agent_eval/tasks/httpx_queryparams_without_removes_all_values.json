@@ -1,0 +1,12 @@
+{
+  "task_id": "httpx_queryparams_without_removes_all_values",
+  "repo_url": "https://github.com/encode/httpx.git",
+  "base_commit": "0.28.1",
+  "prompt": "Add a small QueryParams convenience method named without(key: str) that returns a new QueryParams with every value for that key removed. The original QueryParams must remain unchanged, and calling without for a missing key should be a no-op copy. Add tests named test_queryparams_without_removes_all_values and test_queryparams_without_missing_key_is_noop.",
+  "success_criteria": [
+    "python3 -m pytest tests/models/test_queryparams.py -k 'queryparams_without'"
+  ],
+  "max_diff_lines": 80,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

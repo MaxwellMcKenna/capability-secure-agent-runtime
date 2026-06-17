@@ -1,0 +1,307 @@
+{
+  "wave": "wave79",
+  "title": "Diplomatic Settlement Protocol, DS-741 To DS-750",
+  "tasks": [
+    {
+      "id": "DS-741",
+      "title": "contract envelope",
+      "task_file": "deepseek_tasks/DS-741-contract-envelope.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/dispute_process.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_envelope.py",
+        "tests/test_ai_native_contract_envelope.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/contract_envelope.py",
+        "tests/test_ai_native_contract_envelope.py"
+      ]
+    },
+    {
+      "id": "DS-742",
+      "title": "escrow against fiat",
+      "task_file": "deepseek_tasks/DS-742-escrow-against-fiat.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/dispute_process.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow_against_fiat.py",
+        "tests/test_ai_native_escrow_against_fiat.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/escrow_against_fiat.py",
+        "tests/test_ai_native_escrow_against_fiat.py"
+      ]
+    },
+    {
+      "id": "DS-743",
+      "title": "escrow against stablecoin",
+      "task_file": "deepseek_tasks/DS-743-escrow-against-stablecoin.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/dispute_process.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow_against_stablecoin.py",
+        "tests/test_ai_native_escrow_against_stablecoin.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/escrow_against_stablecoin.py",
+        "tests/test_ai_native_escrow_against_stablecoin.py"
+      ]
+    },
+    {
+      "id": "DS-744",
+      "title": "settlement record",
+      "task_file": "deepseek_tasks/DS-744-settlement-record.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/dispute_process.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/settlement_record.py",
+        "tests/test_ai_native_settlement_record.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/settlement_record.py",
+        "tests/test_ai_native_settlement_record.py"
+      ]
+    },
+    {
+      "id": "DS-745",
+      "title": "dispute with verifier mesh",
+      "task_file": "deepseek_tasks/DS-745-dispute-with-verifier-mesh.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/dispute_process.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/reliable_agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_observability.py",
+        "src/agent_environment_lab/federation.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/dispute_with_verifier_mesh.py",
+        "tests/test_ai_native_dispute_with_verifier_mesh.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/dispute_with_verifier_mesh.py",
+        "tests/test_ai_native_dispute_with_verifier_mesh.py"
+      ]
+    },
+    {
+      "id": "DS-746",
+      "title": "partial settlement",
+      "task_file": "deepseek_tasks/DS-746-partial-settlement.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/dispute_process.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/partial_settlement.py",
+        "tests/test_ai_native_partial_settlement.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/partial_settlement.py",
+        "tests/test_ai_native_partial_settlement.py"
+      ]
+    },
+    {
+      "id": "DS-747",
+      "title": "appeal process",
+      "task_file": "deepseek_tasks/DS-747-appeal-process.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/dispute_process.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/proof_review_queue.py",
+        "src/agent_environment_lab/ai_native/appeal_process.py",
+        "tests/test_ai_native_appeal_process.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/appeal_process.py",
+        "tests/test_ai_native_appeal_process.py"
+      ]
+    },
+    {
+      "id": "DS-748",
+      "title": "settlement docs",
+      "task_file": "deepseek_tasks/DS-748-settlement-docs.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/dispute_process.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/contract_envelope.py",
+        "tests/test_ai_native_contract_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow_against_fiat.py",
+        "tests/test_ai_native_escrow_against_fiat.py",
+        "src/agent_environment_lab/ai_native/escrow_against_stablecoin.py",
+        "tests/test_ai_native_escrow_against_stablecoin.py",
+        "src/agent_environment_lab/ai_native/settlement_record.py",
+        "tests/test_ai_native_settlement_record.py",
+        "src/agent_environment_lab/ai_native/dispute_with_verifier_mesh.py",
+        "tests/test_ai_native_dispute_with_verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/partial_settlement.py",
+        "tests/test_ai_native_partial_settlement.py",
+        "src/agent_environment_lab/ai_native/appeal_process.py",
+        "tests/test_ai_native_appeal_process.py",
+        "tests/test_settlement_protocol_docs.py"
+      ],
+      "output_files": [
+        "docs/SETTLEMENT_PROTOCOL.md",
+        "tests/test_settlement_protocol_docs.py"
+      ]
+    },
+    {
+      "id": "DS-749",
+      "title": "settlement conformance",
+      "task_file": "deepseek_tasks/DS-749-settlement-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/dispute_process.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/contract_envelope.py",
+        "tests/test_ai_native_contract_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow_against_fiat.py",
+        "tests/test_ai_native_escrow_against_fiat.py",
+        "src/agent_environment_lab/ai_native/escrow_against_stablecoin.py",
+        "tests/test_ai_native_escrow_against_stablecoin.py",
+        "src/agent_environment_lab/ai_native/settlement_record.py",
+        "tests/test_ai_native_settlement_record.py",
+        "src/agent_environment_lab/ai_native/dispute_with_verifier_mesh.py",
+        "tests/test_ai_native_dispute_with_verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/partial_settlement.py",
+        "tests/test_ai_native_partial_settlement.py",
+        "src/agent_environment_lab/ai_native/appeal_process.py",
+        "tests/test_ai_native_appeal_process.py",
+        "tests/test_settlement_protocol_docs.py",
+        "src/agent_environment_lab/ai_native/settlement_conformance.py",
+        "tests/test_ai_native_settlement_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/settlement_conformance.py",
+        "tests/test_ai_native_settlement_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-750",
+      "title": "WAVE_79 Ralph review",
+      "task_file": "deepseek_tasks/DS-750-wave-79-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/dispute_process.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_envelope.py",
+        "tests/test_ai_native_contract_envelope.py",
+        "src/agent_environment_lab/ai_native/escrow_against_fiat.py",
+        "tests/test_ai_native_escrow_against_fiat.py",
+        "src/agent_environment_lab/ai_native/escrow_against_stablecoin.py",
+        "tests/test_ai_native_escrow_against_stablecoin.py",
+        "src/agent_environment_lab/ai_native/settlement_record.py",
+        "tests/test_ai_native_settlement_record.py",
+        "src/agent_environment_lab/ai_native/dispute_with_verifier_mesh.py",
+        "tests/test_ai_native_dispute_with_verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/partial_settlement.py",
+        "tests/test_ai_native_partial_settlement.py",
+        "src/agent_environment_lab/ai_native/appeal_process.py",
+        "tests/test_ai_native_appeal_process.py",
+        "tests/test_settlement_protocol_docs.py",
+        "src/agent_environment_lab/ai_native/settlement_conformance.py",
+        "tests/test_ai_native_settlement_conformance.py",
+        "tests/test_ai_native_wave79_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_79_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave79_review.py"
+      ]
+    }
+  ]
+}

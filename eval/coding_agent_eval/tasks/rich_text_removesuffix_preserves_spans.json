@@ -1,0 +1,12 @@
+{
+  "task_id": "rich_text_removesuffix_preserves_spans",
+  "repo_url": "https://github.com/Textualize/rich.git",
+  "base_commit": "v13.9.4",
+  "prompt": "Add a Text.removesuffix(suffix: str) method mirroring str.removesuffix while preserving spans on the returned Text. Add focused tests named test_text_removesuffix_preserves_spans and test_text_removesuffix_missing_suffix_returns_copy. The method should not mutate the original Text object and should treat an empty suffix as a no-op copy.",
+  "success_criteria": [
+    "python3 -m pytest tests/test_text.py -k 'text_removesuffix'"
+  ],
+  "max_diff_lines": 90,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

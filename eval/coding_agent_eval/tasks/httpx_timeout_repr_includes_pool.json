@@ -1,0 +1,12 @@
+{
+  "task_id": "httpx_timeout_repr_includes_pool",
+  "repo_url": "https://github.com/encode/httpx.git",
+  "base_commit": "0.28.1",
+  "prompt": "Fix Timeout.__repr__ so a distinct pool timeout is visible in the repr instead of being omitted. Add a focused test named test_timeout_repr_includes_pool_timeout that constructs Timeout(connect=1.0, read=2.0, write=3.0, pool=4.0) and asserts the repr includes pool=4.0 along with the other phases. Keep the compact repr for uniform timeout values unchanged.",
+  "success_criteria": [
+    "python3 -m pytest tests/test_config.py -k test_timeout_repr_includes_pool_timeout"
+  ],
+  "max_diff_lines": 60,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

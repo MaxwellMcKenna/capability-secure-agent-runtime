@@ -1,0 +1,12 @@
+{
+  "task_id": "pydantic_alias_choices_empty_string_key",
+  "repo_url": "https://github.com/pydantic/pydantic.git",
+  "base_commit": "v2.10.6",
+  "prompt": "Fix validation_alias handling for AliasChoices so an empty-string key is treated as a real input key instead of being skipped as falsy. Add a test named test_alias_choices_accepts_empty_string_key using Field(validation_alias=AliasChoices('', 'name')) that accepts {'': 1}; include a second assertion that the fallback alias still works when the empty key is absent.",
+  "success_criteria": [
+    "python3 -m pytest tests/test_aliases.py -k test_alias_choices_accepts_empty_string_key"
+  ],
+  "max_diff_lines": 80,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

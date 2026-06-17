@@ -1,0 +1,12 @@
+{
+  "task_id": "pydantic_dataclass_field_title_generator",
+  "repo_url": "https://github.com/pydantic/pydantic.git",
+  "base_commit": "v2.10.6",
+  "prompt": "Apply ConfigDict(field_title_generator=...) to pydantic dataclass fields when generating JSON schema, matching BaseModel behavior. Add a test named test_dataclass_field_title_generator_applies_to_schema that configures a dataclass with a generator returning a custom title and asserts TypeAdapter(MyDataclass).json_schema() uses it. Do not change explicit Field(title=...) precedence.",
+  "success_criteria": [
+    "python3 -m pytest tests/test_dataclasses.py -k test_dataclass_field_title_generator_applies_to_schema"
+  ],
+  "max_diff_lines": 100,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

@@ -1,0 +1,320 @@
+{
+  "wave": "wave94",
+  "title": "Onboarding And First Users, DS-891 To DS-900",
+  "tasks": [
+    {
+      "id": "DS-891",
+      "title": "first-run experience",
+      "task_file": "deepseek_tasks/DS-891-first-run-experience.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/first_run_experience.py",
+        "tests/test_ai_native_first_run_experience.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/first_run_experience.py",
+        "tests/test_ai_native_first_run_experience.py"
+      ]
+    },
+    {
+      "id": "DS-892",
+      "title": "sample intents and demo data",
+      "task_file": "deepseek_tasks/DS-892-sample-intents-and-demo-data.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/sample_intents_and_demo_data.py",
+        "tests/test_ai_native_sample_intents_and_demo_data.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/sample_intents_and_demo_data.py",
+        "tests/test_ai_native_sample_intents_and_demo_data.py"
+      ]
+    },
+    {
+      "id": "DS-893",
+      "title": "error recovery",
+      "task_file": "deepseek_tasks/DS-893-error-recovery.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/recovery_manager.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/instrument_forge.py",
+        "src/agent_environment_lab/ai_native/instrument_evolution.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/error_recovery.py",
+        "tests/test_ai_native_error_recovery.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/error_recovery.py",
+        "tests/test_ai_native_error_recovery.py"
+      ]
+    },
+    {
+      "id": "DS-894",
+      "title": "telemetry and crash reporting",
+      "task_file": "deepseek_tasks/DS-894-telemetry-and-crash-reporting.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/ai_native/telemetry_and_crash_reporting.py",
+        "tests/test_ai_native_telemetry_and_crash_reporting.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/telemetry_and_crash_reporting.py",
+        "tests/test_ai_native_telemetry_and_crash_reporting.py"
+      ]
+    },
+    {
+      "id": "DS-895",
+      "title": "privacy policy and terms",
+      "task_file": "deepseek_tasks/DS-895-privacy-policy-and-terms.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/first_run_experience.py",
+        "tests/test_ai_native_first_run_experience.py",
+        "src/agent_environment_lab/ai_native/sample_intents_and_demo_data.py",
+        "tests/test_ai_native_sample_intents_and_demo_data.py",
+        "src/agent_environment_lab/ai_native/error_recovery.py",
+        "tests/test_ai_native_error_recovery.py",
+        "src/agent_environment_lab/ai_native/telemetry_and_crash_reporting.py",
+        "tests/test_ai_native_telemetry_and_crash_reporting.py",
+        "tests/test_substrate_workstation_privacy_terms_docs.py"
+      ],
+      "output_files": [
+        "docs/SUBSTRATE_WORKSTATION_PRIVACY.md",
+        "docs/SUBSTRATE_WORKSTATION_TERMS.md",
+        "tests/test_substrate_workstation_privacy_terms_docs.py"
+      ]
+    },
+    {
+      "id": "DS-896",
+      "title": "distribution",
+      "task_file": "deepseek_tasks/DS-896-distribution.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/oldworld_git.py",
+        "src/agent_environment_lab/ai_native/distribution.py",
+        "tests/test_ai_native_distribution.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/distribution.py",
+        "tests/test_ai_native_distribution.py"
+      ]
+    },
+    {
+      "id": "DS-897",
+      "title": "in-app documentation",
+      "task_file": "deepseek_tasks/DS-897-in-app-documentation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/first_run_experience.py",
+        "tests/test_ai_native_first_run_experience.py",
+        "src/agent_environment_lab/ai_native/sample_intents_and_demo_data.py",
+        "tests/test_ai_native_sample_intents_and_demo_data.py",
+        "src/agent_environment_lab/ai_native/error_recovery.py",
+        "tests/test_ai_native_error_recovery.py",
+        "src/agent_environment_lab/ai_native/telemetry_and_crash_reporting.py",
+        "tests/test_ai_native_telemetry_and_crash_reporting.py",
+        "tests/test_substrate_workstation_privacy_terms_docs.py",
+        "src/agent_environment_lab/ai_native/distribution.py",
+        "tests/test_ai_native_distribution.py",
+        "src/agent_environment_lab/ai_native/in_app_documentation.py",
+        "tests/test_ai_native_in_app_documentation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/in_app_documentation.py",
+        "tests/test_ai_native_in_app_documentation.py"
+      ]
+    },
+    {
+      "id": "DS-898",
+      "title": "first 10 users acceptance suite",
+      "task_file": "deepseek_tasks/DS-898-first-10-users-acceptance-suite.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/first_run_experience.py",
+        "tests/test_ai_native_first_run_experience.py",
+        "src/agent_environment_lab/ai_native/sample_intents_and_demo_data.py",
+        "tests/test_ai_native_sample_intents_and_demo_data.py",
+        "src/agent_environment_lab/ai_native/error_recovery.py",
+        "tests/test_ai_native_error_recovery.py",
+        "src/agent_environment_lab/ai_native/telemetry_and_crash_reporting.py",
+        "tests/test_ai_native_telemetry_and_crash_reporting.py",
+        "tests/test_substrate_workstation_privacy_terms_docs.py",
+        "src/agent_environment_lab/ai_native/distribution.py",
+        "tests/test_ai_native_distribution.py",
+        "src/agent_environment_lab/ai_native/in_app_documentation.py",
+        "tests/test_ai_native_in_app_documentation.py",
+        "src/agent_environment_lab/ai_native/first_10_users_acceptance_suite.py",
+        "tests/test_ai_native_first_10_users_acceptance_suite.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/first_10_users_acceptance_suite.py",
+        "tests/test_ai_native_first_10_users_acceptance_suite.py"
+      ]
+    },
+    {
+      "id": "DS-899",
+      "title": "V1 acceptance criteria",
+      "task_file": "deepseek_tasks/DS-899-v1-acceptance-criteria.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/first_run_experience.py",
+        "tests/test_ai_native_first_run_experience.py",
+        "src/agent_environment_lab/ai_native/sample_intents_and_demo_data.py",
+        "tests/test_ai_native_sample_intents_and_demo_data.py",
+        "src/agent_environment_lab/ai_native/error_recovery.py",
+        "tests/test_ai_native_error_recovery.py",
+        "src/agent_environment_lab/ai_native/telemetry_and_crash_reporting.py",
+        "tests/test_ai_native_telemetry_and_crash_reporting.py",
+        "tests/test_substrate_workstation_privacy_terms_docs.py",
+        "src/agent_environment_lab/ai_native/distribution.py",
+        "tests/test_ai_native_distribution.py",
+        "src/agent_environment_lab/ai_native/in_app_documentation.py",
+        "tests/test_ai_native_in_app_documentation.py",
+        "src/agent_environment_lab/ai_native/first_10_users_acceptance_suite.py",
+        "tests/test_ai_native_first_10_users_acceptance_suite.py",
+        "src/agent_environment_lab/ai_native/v1_acceptance_criteria.py",
+        "tests/test_ai_native_v1_acceptance_criteria.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/v1_acceptance_criteria.py",
+        "tests/test_ai_native_v1_acceptance_criteria.py"
+      ]
+    },
+    {
+      "id": "DS-900",
+      "title": "WAVE_94 Ralph review and M3.5 acceptance",
+      "task_file": "deepseek_tasks/DS-900-wave-94-ralph-review-and-m3-5-acceptance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/first_run_experience.py",
+        "tests/test_ai_native_first_run_experience.py",
+        "src/agent_environment_lab/ai_native/sample_intents_and_demo_data.py",
+        "tests/test_ai_native_sample_intents_and_demo_data.py",
+        "src/agent_environment_lab/ai_native/error_recovery.py",
+        "tests/test_ai_native_error_recovery.py",
+        "src/agent_environment_lab/ai_native/telemetry_and_crash_reporting.py",
+        "tests/test_ai_native_telemetry_and_crash_reporting.py",
+        "tests/test_substrate_workstation_privacy_terms_docs.py",
+        "src/agent_environment_lab/ai_native/distribution.py",
+        "tests/test_ai_native_distribution.py",
+        "src/agent_environment_lab/ai_native/in_app_documentation.py",
+        "tests/test_ai_native_in_app_documentation.py",
+        "src/agent_environment_lab/ai_native/first_10_users_acceptance_suite.py",
+        "tests/test_ai_native_first_10_users_acceptance_suite.py",
+        "src/agent_environment_lab/ai_native/v1_acceptance_criteria.py",
+        "tests/test_ai_native_v1_acceptance_criteria.py",
+        "tests/test_ai_native_m3_5_acceptance_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_94_RALPH_REVIEW.md",
+        "docs/reviews/M3_5_ACCEPTANCE_RALPH_REVIEW.md",
+        "tests/test_ai_native_m3_5_acceptance_review.py"
+      ]
+    }
+  ]
+}

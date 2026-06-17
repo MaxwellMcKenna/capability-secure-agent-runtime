@@ -1,0 +1,312 @@
+{
+  "wave": "wave60",
+  "title": "Intent Domain-Specific Language, DS-551 To DS-560",
+  "tasks": [
+    {
+      "id": "DS-551",
+      "title": "intent_lang grammar",
+      "task_file": "deepseek_tasks/DS-551-intent-lang-grammar.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_dependency_graph.py",
+        "src/agent_environment_lab/ai_native/intent_state_machine.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/mcpfs_belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/mcpfs_goals.py",
+        "src/agent_environment_lab/ai_native/intent_lang_grammar.py",
+        "tests/test_ai_native_intent_lang_grammar.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/intent_lang_grammar.py",
+        "tests/test_ai_native_intent_lang_grammar.py"
+      ]
+    },
+    {
+      "id": "DS-552",
+      "title": "intent_lang parser",
+      "task_file": "deepseek_tasks/DS-552-intent-lang-parser.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_dependency_graph.py",
+        "src/agent_environment_lab/ai_native/intent_state_machine.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/intent_lang_parser.py",
+        "tests/test_ai_native_intent_lang_parser.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/intent_lang_parser.py",
+        "tests/test_ai_native_intent_lang_parser.py"
+      ]
+    },
+    {
+      "id": "DS-553",
+      "title": "intent_lang type system",
+      "task_file": "deepseek_tasks/DS-553-intent-lang-type-system.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_dependency_graph.py",
+        "src/agent_environment_lab/ai_native/intent_state_machine.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/mcpfs_belief.py",
+        "src/agent_environment_lab/ai_native/intent_lang_type_system.py",
+        "tests/test_ai_native_intent_lang_type_system.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/intent_lang_type_system.py",
+        "tests/test_ai_native_intent_lang_type_system.py"
+      ]
+    },
+    {
+      "id": "DS-554",
+      "title": "intent_lang compiler",
+      "task_file": "deepseek_tasks/DS-554-intent-lang-compiler.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_dependency_graph.py",
+        "src/agent_environment_lab/ai_native/intent_state_machine.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/intent_lang_compiler.py",
+        "tests/test_ai_native_intent_lang_compiler.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/intent_lang_compiler.py",
+        "tests/test_ai_native_intent_lang_compiler.py"
+      ]
+    },
+    {
+      "id": "DS-555",
+      "title": "intent_lang stdlib",
+      "task_file": "deepseek_tasks/DS-555-intent-lang-stdlib.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_dependency_graph.py",
+        "src/agent_environment_lab/ai_native/intent_state_machine.py",
+        "src/agent_environment_lab/ai_native/recovery_manager.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/intent_lang_stdlib.py",
+        "tests/test_ai_native_intent_lang_stdlib.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/intent_lang_stdlib.py",
+        "tests/test_ai_native_intent_lang_stdlib.py"
+      ]
+    },
+    {
+      "id": "DS-556",
+      "title": "intent_lang capability requirements",
+      "task_file": "deepseek_tasks/DS-556-intent-lang-capability-requirements.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_dependency_graph.py",
+        "src/agent_environment_lab/ai_native/intent_state_machine.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/intent_lang_grammar.py",
+        "tests/test_ai_native_intent_lang_grammar.py",
+        "src/agent_environment_lab/ai_native/intent_lang_parser.py",
+        "tests/test_ai_native_intent_lang_parser.py",
+        "src/agent_environment_lab/ai_native/intent_lang_type_system.py",
+        "tests/test_ai_native_intent_lang_type_system.py",
+        "src/agent_environment_lab/ai_native/intent_lang_compiler.py",
+        "tests/test_ai_native_intent_lang_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_lang_stdlib.py",
+        "tests/test_ai_native_intent_lang_stdlib.py",
+        "src/agent_environment_lab/ai_native/intent_lang_capability_requirements.py",
+        "tests/test_ai_native_intent_lang_capability_requirements.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/intent_lang_capability_requirements.py",
+        "tests/test_ai_native_intent_lang_capability_requirements.py"
+      ]
+    },
+    {
+      "id": "DS-557",
+      "title": "intent_lang round-trip",
+      "task_file": "deepseek_tasks/DS-557-intent-lang-round-trip.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_dependency_graph.py",
+        "src/agent_environment_lab/ai_native/intent_state_machine.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/intent_lang_round_trip.py",
+        "tests/test_ai_native_intent_lang_round_trip.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/intent_lang_round_trip.py",
+        "tests/test_ai_native_intent_lang_round_trip.py"
+      ]
+    },
+    {
+      "id": "DS-558",
+      "title": "intent_lang docs and examples",
+      "task_file": "deepseek_tasks/DS-558-intent-lang-docs-and-examples.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_dependency_graph.py",
+        "src/agent_environment_lab/ai_native/intent_state_machine.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/intent_lang_grammar.py",
+        "tests/test_ai_native_intent_lang_grammar.py",
+        "src/agent_environment_lab/ai_native/intent_lang_parser.py",
+        "tests/test_ai_native_intent_lang_parser.py",
+        "src/agent_environment_lab/ai_native/intent_lang_type_system.py",
+        "tests/test_ai_native_intent_lang_type_system.py",
+        "src/agent_environment_lab/ai_native/intent_lang_compiler.py",
+        "tests/test_ai_native_intent_lang_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_lang_stdlib.py",
+        "tests/test_ai_native_intent_lang_stdlib.py",
+        "src/agent_environment_lab/ai_native/intent_lang_capability_requirements.py",
+        "tests/test_ai_native_intent_lang_capability_requirements.py",
+        "src/agent_environment_lab/ai_native/intent_lang_round_trip.py",
+        "tests/test_ai_native_intent_lang_round_trip.py",
+        "tests/test_intent_lang_spec_docs.py"
+      ],
+      "output_files": [
+        "docs/INTENT_LANG_SPEC.md",
+        "tests/test_intent_lang_spec_docs.py"
+      ]
+    },
+    {
+      "id": "DS-559",
+      "title": "intent_lang training corpus prep",
+      "task_file": "deepseek_tasks/DS-559-intent-lang-training-corpus-prep.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_dependency_graph.py",
+        "src/agent_environment_lab/ai_native/intent_state_machine.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/intent_lang_training_corpus_prep.py",
+        "tests/test_ai_native_intent_lang_training_corpus_prep.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/intent_lang_training_corpus_prep.py",
+        "tests/test_ai_native_intent_lang_training_corpus_prep.py"
+      ]
+    },
+    {
+      "id": "DS-560",
+      "title": "WAVE_60 Ralph review",
+      "task_file": "deepseek_tasks/DS-560-wave-60-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_dependency_graph.py",
+        "src/agent_environment_lab/ai_native/intent_state_machine.py",
+        "src/agent_environment_lab/ai_native/intent_lang_grammar.py",
+        "tests/test_ai_native_intent_lang_grammar.py",
+        "src/agent_environment_lab/ai_native/intent_lang_parser.py",
+        "tests/test_ai_native_intent_lang_parser.py",
+        "src/agent_environment_lab/ai_native/intent_lang_type_system.py",
+        "tests/test_ai_native_intent_lang_type_system.py",
+        "src/agent_environment_lab/ai_native/intent_lang_compiler.py",
+        "tests/test_ai_native_intent_lang_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_lang_stdlib.py",
+        "tests/test_ai_native_intent_lang_stdlib.py",
+        "src/agent_environment_lab/ai_native/intent_lang_capability_requirements.py",
+        "tests/test_ai_native_intent_lang_capability_requirements.py",
+        "src/agent_environment_lab/ai_native/intent_lang_round_trip.py",
+        "tests/test_ai_native_intent_lang_round_trip.py",
+        "tests/test_intent_lang_spec_docs.py",
+        "src/agent_environment_lab/ai_native/intent_lang_training_corpus_prep.py",
+        "tests/test_ai_native_intent_lang_training_corpus_prep.py",
+        "tests/test_ai_native_wave60_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_60_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave60_review.py"
+      ]
+    }
+  ]
+}

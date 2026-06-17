@@ -1,0 +1,269 @@
+{
+  "metadata": {
+    "iterations": 10000,
+    "language": "python",
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "processor": "arm",
+    "python": "3.9.6",
+    "timestamp": "2026-04-27T15:56:24Z",
+    "warmup_iterations": 1000
+  },
+  "results": [
+    {
+      "case": "Token issuance: HS256",
+      "iterations": 10000,
+      "median_ns": 9959.0,
+      "p50_ns": 9959.0,
+      "p90_ns": 10167.0,
+      "p99_ns": 12542.0
+    },
+    {
+      "case": "Token issuance: EdDSA",
+      "iterations": 10000,
+      "median_ns": 3626791.0,
+      "p50_ns": 3626791.0,
+      "p90_ns": 3784542.0,
+      "p99_ns": 4731291.0
+    },
+    {
+      "case": "Signature verify: HS256",
+      "iterations": 10000,
+      "median_ns": 8250.0,
+      "p50_ns": 8250.0,
+      "p90_ns": 8334.0,
+      "p99_ns": 8709.0
+    },
+    {
+      "case": "Signature verify: EdDSA",
+      "iterations": 10000,
+      "median_ns": 3660417.0,
+      "p50_ns": 3660417.0,
+      "p90_ns": 3846417.0,
+      "p99_ns": 5377334.0
+    },
+    {
+      "case": "Plan authorization all-allowed: 1 action(s)",
+      "iterations": 10000,
+      "median_ns": 11084.0,
+      "p50_ns": 11084.0,
+      "p90_ns": 12875.0,
+      "p99_ns": 15000.0
+    },
+    {
+      "case": "Plan authorization all-allowed: 5 action(s)",
+      "iterations": 10000,
+      "median_ns": 53375.0,
+      "p50_ns": 53375.0,
+      "p90_ns": 56458.0,
+      "p99_ns": 65875.0
+    },
+    {
+      "case": "Plan authorization all-allowed: 50 action(s)",
+      "iterations": 10000,
+      "median_ns": 522916.0,
+      "p50_ns": 522916.0,
+      "p90_ns": 544250.0,
+      "p99_ns": 569875.0
+    },
+    {
+      "case": "Plan authorization one-denial: 1 action(s)",
+      "iterations": 10000,
+      "median_ns": 10875.0,
+      "p50_ns": 10875.0,
+      "p90_ns": 11083.0,
+      "p99_ns": 13834.0
+    },
+    {
+      "case": "Plan authorization one-denial: 5 action(s)",
+      "iterations": 10000,
+      "median_ns": 52875.0,
+      "p50_ns": 52875.0,
+      "p90_ns": 53750.0,
+      "p99_ns": 64834.0
+    },
+    {
+      "case": "Plan authorization one-denial: 50 action(s)",
+      "iterations": 10000,
+      "median_ns": 522041.0,
+      "p50_ns": 522041.0,
+      "p90_ns": 546042.0,
+      "p99_ns": 564791.0
+    },
+    {
+      "case": "Caveat: no_irreversible",
+      "iterations": 10000,
+      "median_ns": 209.0,
+      "p50_ns": 209.0,
+      "p90_ns": 250.0,
+      "p99_ns": 292.0
+    },
+    {
+      "case": "Caveat: no_sensitive_export",
+      "iterations": 10000,
+      "median_ns": 250.0,
+      "p50_ns": 250.0,
+      "p90_ns": 292.0,
+      "p99_ns": 334.0
+    },
+    {
+      "case": "Caveat: no_external_communication",
+      "iterations": 10000,
+      "median_ns": 208.0,
+      "p50_ns": 208.0,
+      "p90_ns": 250.0,
+      "p99_ns": 333.0
+    },
+    {
+      "case": "Caveat: no_schedule_change",
+      "iterations": 10000,
+      "median_ns": 209.0,
+      "p50_ns": 209.0,
+      "p90_ns": 250.0,
+      "p99_ns": 292.0
+    },
+    {
+      "case": "Caveat: no_financial",
+      "iterations": 10000,
+      "median_ns": 250.0,
+      "p50_ns": 250.0,
+      "p90_ns": 250.0,
+      "p99_ns": 292.0
+    },
+    {
+      "case": "Caveat: deny_action",
+      "iterations": 10000,
+      "median_ns": 291.0,
+      "p50_ns": 291.0,
+      "p90_ns": 292.0,
+      "p99_ns": 375.0
+    },
+    {
+      "case": "Caveat: deny_tag",
+      "iterations": 10000,
+      "median_ns": 417.0,
+      "p50_ns": 417.0,
+      "p90_ns": 417.0,
+      "p99_ns": 500.0
+    },
+    {
+      "case": "Caveat: require_param",
+      "iterations": 10000,
+      "median_ns": 583.0,
+      "p50_ns": 583.0,
+      "p90_ns": 584.0,
+      "p99_ns": 709.0
+    },
+    {
+      "case": "Caveat: expires",
+      "iterations": 10000,
+      "median_ns": 708.0,
+      "p50_ns": 708.0,
+      "p90_ns": 709.0,
+      "p99_ns": 875.0
+    },
+    {
+      "case": "Caveat: max_actions",
+      "iterations": 10000,
+      "median_ns": 500.0,
+      "p50_ns": 500.0,
+      "p90_ns": 500.0,
+      "p99_ns": 625.0
+    },
+    {
+      "case": "Attenuation chain authorization: depth 1",
+      "iterations": 10000,
+      "median_ns": 10834.0,
+      "p50_ns": 10834.0,
+      "p90_ns": 11042.0,
+      "p99_ns": 13792.0
+    },
+    {
+      "case": "Attenuation chain authorization: depth 5",
+      "iterations": 10000,
+      "median_ns": 12792.0,
+      "p50_ns": 12792.0,
+      "p90_ns": 13000.0,
+      "p99_ns": 16208.0
+    },
+    {
+      "case": "Attenuation chain authorization: depth 20",
+      "iterations": 10000,
+      "median_ns": 19167.0,
+      "p50_ns": 19167.0,
+      "p90_ns": 19500.0,
+      "p99_ns": 32459.0
+    },
+    {
+      "case": "Revocation lookup in-memory: 0 revoked",
+      "iterations": 10000,
+      "median_ns": 83.0,
+      "p50_ns": 83.0,
+      "p90_ns": 125.0,
+      "p99_ns": 125.0
+    },
+    {
+      "case": "Revocation lookup in-memory: 100 revoked",
+      "iterations": 10000,
+      "median_ns": 83.0,
+      "p50_ns": 83.0,
+      "p90_ns": 125.0,
+      "p99_ns": 125.0
+    },
+    {
+      "case": "Revocation lookup in-memory: 10000 revoked",
+      "iterations": 10000,
+      "median_ns": 83.0,
+      "p50_ns": 83.0,
+      "p90_ns": 125.0,
+      "p99_ns": 125.0
+    },
+    {
+      "case": "Revocation lookup file-backed: 0 revoked",
+      "iterations": 10000,
+      "median_ns": 15333.0,
+      "p50_ns": 15333.0,
+      "p90_ns": 15875.0,
+      "p99_ns": 19625.0
+    },
+    {
+      "case": "Revocation lookup file-backed: 100 revoked",
+      "iterations": 10000,
+      "median_ns": 167250.0,
+      "p50_ns": 167250.0,
+      "p90_ns": 176625.0,
+      "p99_ns": 194042.0
+    },
+    {
+      "case": "Revocation lookup file-backed: 10000 revoked",
+      "iterations": 10000,
+      "median_ns": 15906417.0,
+      "p50_ns": 15906417.0,
+      "p90_ns": 17974917.0,
+      "p99_ns": 20653458.0
+    },
+    {
+      "case": "IssuerRegistry lookup: 1 issuer(s)",
+      "iterations": 10000,
+      "median_ns": 208.0,
+      "p50_ns": 208.0,
+      "p90_ns": 209.0,
+      "p99_ns": 250.0
+    },
+    {
+      "case": "IssuerRegistry lookup: 100 issuer(s)",
+      "iterations": 10000,
+      "median_ns": 208.0,
+      "p50_ns": 208.0,
+      "p90_ns": 209.0,
+      "p99_ns": 250.0
+    },
+    {
+      "case": "IssuerRegistry lookup: 1000 issuer(s)",
+      "iterations": 10000,
+      "median_ns": 208.0,
+      "p50_ns": 208.0,
+      "p90_ns": 209.0,
+      "p99_ns": 209.0
+    }
+  ]
+}

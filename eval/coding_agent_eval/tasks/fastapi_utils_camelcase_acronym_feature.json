@@ -1,0 +1,12 @@
+{
+  "task_id": "fastapi_utils_camelcase_acronym_feature",
+  "repo_url": "https://github.com/fastapiutils/fastapi-utils.git",
+  "base_commit": "0.8.0",
+  "prompt": "Add a small compatibility feature to the camel/snake case helpers: snake2camel should preserve a single leading underscore for private-style field names, while still converting the rest of the name normally. Add tests for _user_id -> _userId and normal existing conversions. Keep public behavior unchanged for names without a leading underscore.",
+  "success_criteria": [
+    "python3 -m pytest tests -k 'snake2camel and leading_underscore'"
+  ],
+  "max_diff_lines": 90,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

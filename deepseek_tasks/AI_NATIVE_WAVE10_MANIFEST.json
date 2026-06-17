@@ -1,0 +1,163 @@
+{
+  "wave": "wave10",
+  "title": "Schema and protocol foundation",
+  "tasks": [
+    {
+      "id": "DS-051",
+      "title": "Canonical object schemas",
+      "task_file": "deepseek_tasks/DS-051-canonical-object-schemas.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "docs/AI_NATIVE_ARCHITECTURE_V0.md",
+        "src/agent_environment_lab/ai_native/__init__.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "tests/test_ai_native_schemas.py"
+      ]
+    },
+    {
+      "id": "DS-052",
+      "title": "SQLite migration framework",
+      "task_file": "deepseek_tasks/DS-052-migration-framework.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/state_capsule.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/migrations.py",
+        "tests/test_ai_native_migrations.py"
+      ]
+    },
+    {
+      "id": "DS-053",
+      "title": "Normalized causal event envelopes",
+      "task_file": "deepseek_tasks/DS-053-event-normalization.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "tests/test_ai_native_causal_ledger.py",
+        "src/agent_environment_lab/ai_native/schemas.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "tests/test_ai_native_event_envelope.py",
+        "tests/test_ai_native_causal_ledger.py"
+      ]
+    },
+    {
+      "id": "DS-054",
+      "title": "Canonical AI object references",
+      "task_file": "deepseek_tasks/DS-054-object-reference-format.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/namespace.py",
+        "tests/test_ai_native_namespace.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "tests/test_ai_native_object_ref.py"
+      ]
+    },
+    {
+      "id": "DS-055",
+      "title": "Protocol envelope package",
+      "task_file": "deepseek_tasks/DS-055-protocol-envelope-package.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/schemas.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "tests/test_ai_native_protocol_envelope.py"
+      ]
+    },
+    {
+      "id": "DS-056",
+      "title": "Schema conformance suite",
+      "task_file": "deepseek_tasks/DS-056-schema-conformance-suite.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "tests/test_ai_native_schema_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-057",
+      "title": "Portable import/export bundle",
+      "task_file": "deepseek_tasks/DS-057-import-export-bundle.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/bundle.py",
+        "tests/test_ai_native_bundle.py"
+      ]
+    },
+    {
+      "id": "DS-058",
+      "title": "Compatibility adapters for DS-050 objects",
+      "task_file": "deepseek_tasks/DS-058-compatibility-migration.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/bundle.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/state_capsule.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/contract.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/compat.py",
+        "tests/test_ai_native_compat.py"
+      ]
+    },
+    {
+      "id": "DS-059",
+      "title": "Object diff and patch",
+      "task_file": "deepseek_tasks/DS-059-object-diff-and-patch.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/bundle.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/object_patch.py",
+        "tests/test_ai_native_object_patch.py"
+      ]
+    },
+    {
+      "id": "DS-060",
+      "title": "Schema and protocol documentation",
+      "task_file": "deepseek_tasks/DS-060-schema-protocol-documentation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "docs/AI_NATIVE_ARCHITECTURE_V0.md",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/bundle.py"
+      ],
+      "output_files": [
+        "docs/AI_NATIVE_PROTOCOL_OBJECTS.md",
+        "tests/test_ai_native_protocol_docs.py"
+      ]
+    }
+  ]
+}

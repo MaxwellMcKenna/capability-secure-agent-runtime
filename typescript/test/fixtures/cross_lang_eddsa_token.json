@@ -1,0 +1,30 @@
+{
+  "private_key_note": "TEST KEY DO NOT USE",
+  "public_key_hex": "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a",
+  "seed_hex": "9d61b19deffd5a60ba844af492ec2cc44449c5697b326919703bac031cae7f60",
+  "token": {
+    "adapter": "fixture",
+    "alg": "EdDSA",
+    "allowed_actions": [
+      "send_reply"
+    ],
+    "aud": "fixture",
+    "caveats": [
+      "require_param:reviewed=true",
+      "expires:2035-01-01T00:00:00Z"
+    ],
+    "expires_at": "2035-01-02T00:00:00Z",
+    "granted_capabilities": [
+      "triage:send_external"
+    ],
+    "iss": "https://issuer.example.test",
+    "kid": "test-ed25519-1",
+    "parent_id": null,
+    "signature": "e46446eee20d82eabbcf73371ba40871e913f030340fe05e5eace2f9d55b856119c133b39c9bb824ee51c857573b7d52482c2d1f33673715393a741bffb4c403",
+    "subject": "agent:cross-lang-python",
+    "target_ids": [
+      "msg_cross"
+    ],
+    "token_id": "cap_py_eddsa_cross_0001"
+  }
+}

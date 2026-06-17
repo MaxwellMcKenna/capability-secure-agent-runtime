@@ -1,0 +1,302 @@
+{
+  "wave": "wave83",
+  "title": "Substrate-Native Programming Surface, DS-781 To DS-790",
+  "tasks": [
+    {
+      "id": "DS-781",
+      "title": "IDE shell",
+      "task_file": "deepseek_tasks/DS-781-ide-shell.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/ide_shell.py",
+        "tests/test_ai_native_ide_shell.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/ide_shell.py",
+        "tests/test_ai_native_ide_shell.py"
+      ]
+    },
+    {
+      "id": "DS-782",
+      "title": "intent editor",
+      "task_file": "deepseek_tasks/DS-782-intent-editor.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/intent_dependency_graph.py",
+        "src/agent_environment_lab/ai_native/intent_editor.py",
+        "tests/test_ai_native_intent_editor.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/intent_editor.py",
+        "tests/test_ai_native_intent_editor.py"
+      ]
+    },
+    {
+      "id": "DS-783",
+      "title": "capability viewer",
+      "task_file": "deepseek_tasks/DS-783-capability-viewer.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/ide_shell.py",
+        "tests/test_ai_native_ide_shell.py",
+        "src/agent_environment_lab/ai_native/intent_editor.py",
+        "tests/test_ai_native_intent_editor.py",
+        "src/agent_environment_lab/ai_native/capability_viewer.py",
+        "tests/test_ai_native_capability_viewer.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/capability_viewer.py",
+        "tests/test_ai_native_capability_viewer.py"
+      ]
+    },
+    {
+      "id": "DS-784",
+      "title": "proof reviewer",
+      "task_file": "deepseek_tasks/DS-784-proof-reviewer.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/proof_reviewer.py",
+        "tests/test_ai_native_proof_reviewer.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/proof_reviewer.py",
+        "tests/test_ai_native_proof_reviewer.py"
+      ]
+    },
+    {
+      "id": "DS-785",
+      "title": "branch viewer",
+      "task_file": "deepseek_tasks/DS-785-branch-viewer.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/branch_viewer.py",
+        "tests/test_ai_native_branch_viewer.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/branch_viewer.py",
+        "tests/test_ai_native_branch_viewer.py"
+      ]
+    },
+    {
+      "id": "DS-786",
+      "title": "collaboration",
+      "task_file": "deepseek_tasks/DS-786-collaboration.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/collaboration.py",
+        "tests/test_ai_native_collaboration.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/collaboration.py",
+        "tests/test_ai_native_collaboration.py"
+      ]
+    },
+    {
+      "id": "DS-787",
+      "title": "deployment",
+      "task_file": "deepseek_tasks/DS-787-deployment.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "src/agent_environment_lab/ai_native/deployment.py",
+        "tests/test_ai_native_deployment.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/deployment.py",
+        "tests/test_ai_native_deployment.py"
+      ]
+    },
+    {
+      "id": "DS-788",
+      "title": "docs",
+      "task_file": "deepseek_tasks/DS-788-docs.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/ide_shell.py",
+        "tests/test_ai_native_ide_shell.py",
+        "src/agent_environment_lab/ai_native/intent_editor.py",
+        "tests/test_ai_native_intent_editor.py",
+        "src/agent_environment_lab/ai_native/capability_viewer.py",
+        "tests/test_ai_native_capability_viewer.py",
+        "src/agent_environment_lab/ai_native/proof_reviewer.py",
+        "tests/test_ai_native_proof_reviewer.py",
+        "src/agent_environment_lab/ai_native/branch_viewer.py",
+        "tests/test_ai_native_branch_viewer.py",
+        "src/agent_environment_lab/ai_native/collaboration.py",
+        "tests/test_ai_native_collaboration.py",
+        "src/agent_environment_lab/ai_native/deployment.py",
+        "tests/test_ai_native_deployment.py",
+        "tests/test_substrate_ide_docs.py"
+      ],
+      "output_files": [
+        "docs/SUBSTRATE_IDE.md",
+        "tests/test_substrate_ide_docs.py"
+      ]
+    },
+    {
+      "id": "DS-789",
+      "title": "IDE conformance",
+      "task_file": "deepseek_tasks/DS-789-ide-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/ide_shell.py",
+        "tests/test_ai_native_ide_shell.py",
+        "src/agent_environment_lab/ai_native/intent_editor.py",
+        "tests/test_ai_native_intent_editor.py",
+        "src/agent_environment_lab/ai_native/capability_viewer.py",
+        "tests/test_ai_native_capability_viewer.py",
+        "src/agent_environment_lab/ai_native/proof_reviewer.py",
+        "tests/test_ai_native_proof_reviewer.py",
+        "src/agent_environment_lab/ai_native/branch_viewer.py",
+        "tests/test_ai_native_branch_viewer.py",
+        "src/agent_environment_lab/ai_native/collaboration.py",
+        "tests/test_ai_native_collaboration.py",
+        "src/agent_environment_lab/ai_native/deployment.py",
+        "tests/test_ai_native_deployment.py",
+        "tests/test_substrate_ide_docs.py",
+        "src/agent_environment_lab/ai_native/ide_conformance.py",
+        "tests/test_ai_native_ide_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/ide_conformance.py",
+        "tests/test_ai_native_ide_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-790",
+      "title": "WAVE_83 Ralph review",
+      "task_file": "deepseek_tasks/DS-790-wave-83-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/ide_shell.py",
+        "tests/test_ai_native_ide_shell.py",
+        "src/agent_environment_lab/ai_native/intent_editor.py",
+        "tests/test_ai_native_intent_editor.py",
+        "src/agent_environment_lab/ai_native/capability_viewer.py",
+        "tests/test_ai_native_capability_viewer.py",
+        "src/agent_environment_lab/ai_native/proof_reviewer.py",
+        "tests/test_ai_native_proof_reviewer.py",
+        "src/agent_environment_lab/ai_native/branch_viewer.py",
+        "tests/test_ai_native_branch_viewer.py",
+        "src/agent_environment_lab/ai_native/collaboration.py",
+        "tests/test_ai_native_collaboration.py",
+        "src/agent_environment_lab/ai_native/deployment.py",
+        "tests/test_ai_native_deployment.py",
+        "tests/test_substrate_ide_docs.py",
+        "src/agent_environment_lab/ai_native/ide_conformance.py",
+        "tests/test_ai_native_ide_conformance.py",
+        "tests/test_ai_native_wave83_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_83_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave83_review.py"
+      ]
+    }
+  ]
+}

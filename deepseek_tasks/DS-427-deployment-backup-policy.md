@@ -1,0 +1,31 @@
+# DS-427: deployment backup policy
+
+You are implementing one bounded slice of the AI-native substrate.
+
+Wave: Private Deployment And Operations M2, DS-421 To DS-430
+Wave goal: make the substrate deployable as private infrastructure.
+Question this task helps answer: can a person, team, or enterprise operate this as a private AI-native computer?
+
+Important boundaries:
+- Do not ask for or depend on strategy, Ralph review, roadmap, or private vision docs.
+- Use only the files supplied by the manifest as context.
+- Modify only the allowed output files below; the runner will reject anything else.
+- Keep it deterministic and stdlib-only unless an existing imported local module already provides the behavior.
+- Prefer small, typed dataclasses/functions that compose with existing `agent_environment_lab.ai_native` modules.
+- Add focused tests that prove the behavior and fail closed for risky authority, policy, or side-effect cases.
+- Do not weaken, delete, or skip existing tests.
+
+Allowed output files:
+- `src/agent_environment_lab/ai_native/deployment_backup_policy.py`
+- `tests/test_ai_native_deployment_backup_policy.py`
+
+Task requirements:
+- Define backup schedules, scopes, retention, encryption, restore tests, key dependencies, and audit evidence.
+
+Implementation shape:
+- Create a narrow module for the capability unless this task explicitly targets docs or TypeScript.
+- Model state transitions explicitly enough that later waves can inspect, replay, or verify them.
+- Where authority, money, side effects, memory, or cross-peer communication appear, require explicit policy/capability/proof inputs.
+- Tests should exercise success, denial/failure, serialization where relevant, and one edge case.
+
+Done means `./verify.sh` passes after this task.

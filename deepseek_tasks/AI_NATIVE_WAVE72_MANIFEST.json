@@ -1,0 +1,285 @@
+{
+  "wave": "wave72",
+  "title": "Substrate-Native Training Corpus Collection, DS-671 To DS-680",
+  "tasks": [
+    {
+      "id": "DS-671",
+      "title": "corpus schema",
+      "task_file": "deepseek_tasks/DS-671-corpus-schema.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/causal.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/corpus_schema.py",
+        "tests/test_ai_native_corpus_schema.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/corpus_schema.py",
+        "tests/test_ai_native_corpus_schema.py"
+      ]
+    },
+    {
+      "id": "DS-672",
+      "title": "corpus extractor",
+      "task_file": "deepseek_tasks/DS-672-corpus-extractor.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/corpus_extractor.py",
+        "tests/test_ai_native_corpus_extractor.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/corpus_extractor.py",
+        "tests/test_ai_native_corpus_extractor.py"
+      ]
+    },
+    {
+      "id": "DS-673",
+      "title": "corpus deduplication",
+      "task_file": "deepseek_tasks/DS-673-corpus-deduplication.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/corpus_deduplication.py",
+        "tests/test_ai_native_corpus_deduplication.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/corpus_deduplication.py",
+        "tests/test_ai_native_corpus_deduplication.py"
+      ]
+    },
+    {
+      "id": "DS-674",
+      "title": "corpus quality filter",
+      "task_file": "deepseek_tasks/DS-674-corpus-quality-filter.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/corpus_quality_filter.py",
+        "tests/test_ai_native_corpus_quality_filter.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/corpus_quality_filter.py",
+        "tests/test_ai_native_corpus_quality_filter.py"
+      ]
+    },
+    {
+      "id": "DS-675",
+      "title": "corpus anonymization",
+      "task_file": "deepseek_tasks/DS-675-corpus-anonymization.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/corpus_anonymization.py",
+        "tests/test_ai_native_corpus_anonymization.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/corpus_anonymization.py",
+        "tests/test_ai_native_corpus_anonymization.py"
+      ]
+    },
+    {
+      "id": "DS-676",
+      "title": "corpus version control",
+      "task_file": "deepseek_tasks/DS-676-corpus-version-control.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/corpus_version_control.py",
+        "tests/test_ai_native_corpus_version_control.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/corpus_version_control.py",
+        "tests/test_ai_native_corpus_version_control.py"
+      ]
+    },
+    {
+      "id": "DS-677",
+      "title": "corpus statistics",
+      "task_file": "deepseek_tasks/DS-677-corpus-statistics.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/corpus_statistics.py",
+        "tests/test_ai_native_corpus_statistics.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/corpus_statistics.py",
+        "tests/test_ai_native_corpus_statistics.py"
+      ]
+    },
+    {
+      "id": "DS-678",
+      "title": "corpus release packaging",
+      "task_file": "deepseek_tasks/DS-678-corpus-release-packaging.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/corpus_release_packaging.py",
+        "tests/test_ai_native_corpus_release_packaging.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/corpus_release_packaging.py",
+        "tests/test_ai_native_corpus_release_packaging.py"
+      ]
+    },
+    {
+      "id": "DS-679",
+      "title": "corpus conformance",
+      "task_file": "deepseek_tasks/DS-679-corpus-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/corpus_schema.py",
+        "tests/test_ai_native_corpus_schema.py",
+        "src/agent_environment_lab/ai_native/corpus_extractor.py",
+        "tests/test_ai_native_corpus_extractor.py",
+        "src/agent_environment_lab/ai_native/corpus_deduplication.py",
+        "tests/test_ai_native_corpus_deduplication.py",
+        "src/agent_environment_lab/ai_native/corpus_quality_filter.py",
+        "tests/test_ai_native_corpus_quality_filter.py",
+        "src/agent_environment_lab/ai_native/corpus_anonymization.py",
+        "tests/test_ai_native_corpus_anonymization.py",
+        "src/agent_environment_lab/ai_native/corpus_version_control.py",
+        "tests/test_ai_native_corpus_version_control.py",
+        "src/agent_environment_lab/ai_native/corpus_statistics.py",
+        "tests/test_ai_native_corpus_statistics.py",
+        "src/agent_environment_lab/ai_native/corpus_release_packaging.py",
+        "tests/test_ai_native_corpus_release_packaging.py",
+        "src/agent_environment_lab/ai_native/corpus_conformance.py",
+        "tests/test_ai_native_corpus_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/corpus_conformance.py",
+        "tests/test_ai_native_corpus_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-680",
+      "title": "WAVE_72 Ralph review",
+      "task_file": "deepseek_tasks/DS-680-wave-72-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/corpus_schema.py",
+        "tests/test_ai_native_corpus_schema.py",
+        "src/agent_environment_lab/ai_native/corpus_extractor.py",
+        "tests/test_ai_native_corpus_extractor.py",
+        "src/agent_environment_lab/ai_native/corpus_deduplication.py",
+        "tests/test_ai_native_corpus_deduplication.py",
+        "src/agent_environment_lab/ai_native/corpus_quality_filter.py",
+        "tests/test_ai_native_corpus_quality_filter.py",
+        "src/agent_environment_lab/ai_native/corpus_anonymization.py",
+        "tests/test_ai_native_corpus_anonymization.py",
+        "src/agent_environment_lab/ai_native/corpus_version_control.py",
+        "tests/test_ai_native_corpus_version_control.py",
+        "src/agent_environment_lab/ai_native/corpus_statistics.py",
+        "tests/test_ai_native_corpus_statistics.py",
+        "src/agent_environment_lab/ai_native/corpus_release_packaging.py",
+        "tests/test_ai_native_corpus_release_packaging.py",
+        "src/agent_environment_lab/ai_native/corpus_conformance.py",
+        "tests/test_ai_native_corpus_conformance.py",
+        "tests/test_ai_native_wave72_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_72_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave72_review.py"
+      ]
+    }
+  ]
+}

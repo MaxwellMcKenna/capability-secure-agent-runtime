@@ -1,0 +1,12 @@
+{
+  "task_id": "httpx_url_copy_with_empty_fragment",
+  "repo_url": "https://github.com/encode/httpx.git",
+  "base_commit": "0.28.1",
+  "prompt": "Fix URL.copy_with(fragment=\"\") so it preserves the distinction between an explicitly empty fragment and no fragment. Copying https://example.com/path with fragment=\"\" should render as https://example.com/path#, while fragment=None should continue to remove the fragment. Add a focused regression test named test_url_copy_with_empty_fragment_preserves_hash.",
+  "success_criteria": [
+    "python3 -m pytest tests/models/test_urls.py -k test_url_copy_with_empty_fragment_preserves_hash"
+  ],
+  "max_diff_lines": 80,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

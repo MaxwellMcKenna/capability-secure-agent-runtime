@@ -1,0 +1,314 @@
+{
+  "wave": "wave71",
+  "title": "Vertical Productization And First Revenue, DS-661 To DS-670",
+  "tasks": [
+    {
+      "id": "DS-661",
+      "title": "pricing tiers",
+      "task_file": "deepseek_tasks/DS-661-pricing-tiers.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/pricing_tiers.py",
+        "tests/test_ai_native_pricing_tiers.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/pricing_tiers.py",
+        "tests/test_ai_native_pricing_tiers.py"
+      ]
+    },
+    {
+      "id": "DS-662",
+      "title": "contracts",
+      "task_file": "deepseek_tasks/DS-662-contracts.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/contracts.py",
+        "tests/test_ai_native_contracts.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/contracts.py",
+        "tests/test_ai_native_contracts.py"
+      ]
+    },
+    {
+      "id": "DS-663",
+      "title": "support workflow",
+      "task_file": "deepseek_tasks/DS-663-support-workflow.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/support_workflow.py",
+        "tests/test_ai_native_support_workflow.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/support_workflow.py",
+        "tests/test_ai_native_support_workflow.py"
+      ]
+    },
+    {
+      "id": "DS-664",
+      "title": "retention metrics",
+      "task_file": "deepseek_tasks/DS-664-retention-metrics.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/retention_metrics.py",
+        "tests/test_ai_native_retention_metrics.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/retention_metrics.py",
+        "tests/test_ai_native_retention_metrics.py"
+      ]
+    },
+    {
+      "id": "DS-665",
+      "title": "revenue capture",
+      "task_file": "deepseek_tasks/DS-665-revenue-capture.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/revenue_capture.py",
+        "tests/test_ai_native_revenue_capture.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/revenue_capture.py",
+        "tests/test_ai_native_revenue_capture.py"
+      ]
+    },
+    {
+      "id": "DS-666",
+      "title": "vertical scaling",
+      "task_file": "deepseek_tasks/DS-666-vertical-scaling.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/vertical_scaling.py",
+        "tests/test_ai_native_vertical_scaling.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/vertical_scaling.py",
+        "tests/test_ai_native_vertical_scaling.py"
+      ]
+    },
+    {
+      "id": "DS-667",
+      "title": "vertical risk model",
+      "task_file": "deepseek_tasks/DS-667-vertical-risk-model.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "src/agent_environment_lab/ai_native/market_risk.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/vertical_risk_model.py",
+        "tests/test_ai_native_vertical_risk_model.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/vertical_risk_model.py",
+        "tests/test_ai_native_vertical_risk_model.py"
+      ]
+    },
+    {
+      "id": "DS-668",
+      "title": "vertical compliance",
+      "task_file": "deepseek_tasks/DS-668-vertical-compliance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/privacy_and_forgetting_enforcement.py",
+        "src/agent_environment_lab/ai_native/enterprise_policy_pack.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/vertical_compliance.py",
+        "tests/test_ai_native_vertical_compliance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/vertical_compliance.py",
+        "tests/test_ai_native_vertical_compliance.py"
+      ]
+    },
+    {
+      "id": "DS-669",
+      "title": "vertical conformance",
+      "task_file": "deepseek_tasks/DS-669-vertical-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/oldworld_filesystem.py",
+        "src/agent_environment_lab/ai_native/work_intent_templates.py",
+        "src/agent_environment_lab/ai_native/real_work_benchmark_suite.py",
+        "src/agent_environment_lab/ai_native/pricing_tiers.py",
+        "tests/test_ai_native_pricing_tiers.py",
+        "src/agent_environment_lab/ai_native/contracts.py",
+        "tests/test_ai_native_contracts.py",
+        "src/agent_environment_lab/ai_native/support_workflow.py",
+        "tests/test_ai_native_support_workflow.py",
+        "src/agent_environment_lab/ai_native/retention_metrics.py",
+        "tests/test_ai_native_retention_metrics.py",
+        "src/agent_environment_lab/ai_native/revenue_capture.py",
+        "tests/test_ai_native_revenue_capture.py",
+        "src/agent_environment_lab/ai_native/vertical_scaling.py",
+        "tests/test_ai_native_vertical_scaling.py",
+        "src/agent_environment_lab/ai_native/vertical_risk_model.py",
+        "tests/test_ai_native_vertical_risk_model.py",
+        "src/agent_environment_lab/ai_native/vertical_compliance.py",
+        "tests/test_ai_native_vertical_compliance.py",
+        "src/agent_environment_lab/ai_native/vertical_conformance.py",
+        "tests/test_ai_native_vertical_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/vertical_conformance.py",
+        "tests/test_ai_native_vertical_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-670",
+      "title": "WAVE_71 Ralph review and M5 acceptance",
+      "task_file": "deepseek_tasks/DS-670-wave-71-ralph-review-and-m5-acceptance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/m1_acceptance_criteria.py",
+        "src/agent_environment_lab/ai_native/pricing_tiers.py",
+        "tests/test_ai_native_pricing_tiers.py",
+        "src/agent_environment_lab/ai_native/contracts.py",
+        "tests/test_ai_native_contracts.py",
+        "src/agent_environment_lab/ai_native/support_workflow.py",
+        "tests/test_ai_native_support_workflow.py",
+        "src/agent_environment_lab/ai_native/retention_metrics.py",
+        "tests/test_ai_native_retention_metrics.py",
+        "src/agent_environment_lab/ai_native/revenue_capture.py",
+        "tests/test_ai_native_revenue_capture.py",
+        "src/agent_environment_lab/ai_native/vertical_scaling.py",
+        "tests/test_ai_native_vertical_scaling.py",
+        "src/agent_environment_lab/ai_native/vertical_risk_model.py",
+        "tests/test_ai_native_vertical_risk_model.py",
+        "src/agent_environment_lab/ai_native/vertical_compliance.py",
+        "tests/test_ai_native_vertical_compliance.py",
+        "src/agent_environment_lab/ai_native/vertical_conformance.py",
+        "tests/test_ai_native_vertical_conformance.py",
+        "tests/test_ai_native_m5_acceptance_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_71_RALPH_REVIEW.md",
+        "docs/reviews/M5_ACCEPTANCE_RALPH_REVIEW.md",
+        "tests/test_ai_native_m5_acceptance_review.py"
+      ]
+    }
+  ]
+}

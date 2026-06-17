@@ -1,0 +1,328 @@
+{
+  "wave": "wave52",
+  "title": "Constitution As Reasoning Layer, DS-471 To DS-480",
+  "tasks": [
+    {
+      "id": "DS-471",
+      "title": "principle schema",
+      "task_file": "deepseek_tasks/DS-471-principle-schema.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/principle_schema.py",
+        "tests/test_ai_native_principle_schema.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/principle_schema.py",
+        "tests/test_ai_native_principle_schema.py"
+      ]
+    },
+    {
+      "id": "DS-472",
+      "title": "principle elicitation",
+      "task_file": "deepseek_tasks/DS-472-principle-elicitation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/ai_native/proof_review_queue.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/principle_elicitation.py",
+        "tests/test_ai_native_principle_elicitation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/principle_elicitation.py",
+        "tests/test_ai_native_principle_elicitation.py"
+      ]
+    },
+    {
+      "id": "DS-473",
+      "title": "principle composition",
+      "task_file": "deepseek_tasks/DS-473-principle-composition.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/principle_composition.py",
+        "tests/test_ai_native_principle_composition.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/principle_composition.py",
+        "tests/test_ai_native_principle_composition.py"
+      ]
+    },
+    {
+      "id": "DS-474",
+      "title": "principle conflict resolution",
+      "task_file": "deepseek_tasks/DS-474-principle-conflict-resolution.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/proof_review_queue.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/principle_conflict_resolution.py",
+        "tests/test_ai_native_principle_conflict_resolution.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/principle_conflict_resolution.py",
+        "tests/test_ai_native_principle_conflict_resolution.py"
+      ]
+    },
+    {
+      "id": "DS-475",
+      "title": "principle update lifecycle",
+      "task_file": "deepseek_tasks/DS-475-principle-update-lifecycle.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/principle_update_lifecycle.py",
+        "tests/test_ai_native_principle_update_lifecycle.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/principle_update_lifecycle.py",
+        "tests/test_ai_native_principle_update_lifecycle.py"
+      ]
+    },
+    {
+      "id": "DS-476",
+      "title": "recursive value-check",
+      "task_file": "deepseek_tasks/DS-476-recursive-value-check.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/recursive_value_check.py",
+        "tests/test_ai_native_recursive_value_check.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/recursive_value_check.py",
+        "tests/test_ai_native_recursive_value_check.py"
+      ]
+    },
+    {
+      "id": "DS-477",
+      "title": "contradiction reasoning",
+      "task_file": "deepseek_tasks/DS-477-contradiction-reasoning.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/principle_schema.py",
+        "tests/test_ai_native_principle_schema.py",
+        "src/agent_environment_lab/ai_native/principle_elicitation.py",
+        "tests/test_ai_native_principle_elicitation.py",
+        "src/agent_environment_lab/ai_native/principle_composition.py",
+        "tests/test_ai_native_principle_composition.py",
+        "src/agent_environment_lab/ai_native/principle_conflict_resolution.py",
+        "tests/test_ai_native_principle_conflict_resolution.py",
+        "src/agent_environment_lab/ai_native/principle_update_lifecycle.py",
+        "tests/test_ai_native_principle_update_lifecycle.py",
+        "src/agent_environment_lab/ai_native/recursive_value_check.py",
+        "tests/test_ai_native_recursive_value_check.py",
+        "src/agent_environment_lab/ai_native/contradiction_reasoning.py",
+        "tests/test_ai_native_contradiction_reasoning.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/contradiction_reasoning.py",
+        "tests/test_ai_native_contradiction_reasoning.py"
+      ]
+    },
+    {
+      "id": "DS-478",
+      "title": "constitution mcpfs integration",
+      "task_file": "deepseek_tasks/DS-478-constitution-mcpfs-integration.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/principle_schema.py",
+        "tests/test_ai_native_principle_schema.py",
+        "src/agent_environment_lab/ai_native/principle_elicitation.py",
+        "tests/test_ai_native_principle_elicitation.py",
+        "src/agent_environment_lab/ai_native/principle_composition.py",
+        "tests/test_ai_native_principle_composition.py",
+        "src/agent_environment_lab/ai_native/principle_conflict_resolution.py",
+        "tests/test_ai_native_principle_conflict_resolution.py",
+        "src/agent_environment_lab/ai_native/principle_update_lifecycle.py",
+        "tests/test_ai_native_principle_update_lifecycle.py",
+        "src/agent_environment_lab/ai_native/recursive_value_check.py",
+        "tests/test_ai_native_recursive_value_check.py",
+        "src/agent_environment_lab/ai_native/contradiction_reasoning.py",
+        "tests/test_ai_native_contradiction_reasoning.py",
+        "src/agent_environment_lab/ai_native/constitution_mcpfs_integration.py",
+        "tests/test_ai_native_constitution_mcpfs_integration.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/constitution_mcpfs_integration.py",
+        "tests/test_ai_native_constitution_mcpfs_integration.py"
+      ]
+    },
+    {
+      "id": "DS-479",
+      "title": "constitutional check integration with side_effect_gateway",
+      "task_file": "deepseek_tasks/DS-479-constitutional-check-integration-with-side-effect-gateway.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "src/agent_environment_lab/ai_native/principle_schema.py",
+        "tests/test_ai_native_principle_schema.py",
+        "src/agent_environment_lab/ai_native/principle_elicitation.py",
+        "tests/test_ai_native_principle_elicitation.py",
+        "src/agent_environment_lab/ai_native/principle_composition.py",
+        "tests/test_ai_native_principle_composition.py",
+        "src/agent_environment_lab/ai_native/principle_conflict_resolution.py",
+        "tests/test_ai_native_principle_conflict_resolution.py",
+        "src/agent_environment_lab/ai_native/principle_update_lifecycle.py",
+        "tests/test_ai_native_principle_update_lifecycle.py",
+        "src/agent_environment_lab/ai_native/recursive_value_check.py",
+        "tests/test_ai_native_recursive_value_check.py",
+        "src/agent_environment_lab/ai_native/contradiction_reasoning.py",
+        "tests/test_ai_native_contradiction_reasoning.py",
+        "src/agent_environment_lab/ai_native/constitution_mcpfs_integration.py",
+        "tests/test_ai_native_constitution_mcpfs_integration.py",
+        "src/agent_environment_lab/ai_native/constitutional_check_integration_with_side_effect_gateway.py",
+        "tests/test_ai_native_constitutional_check_integration_with_side_effect_gateway.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/constitutional_check_integration_with_side_effect_gateway.py",
+        "tests/test_ai_native_constitutional_check_integration_with_side_effect_gateway.py"
+      ]
+    },
+    {
+      "id": "DS-480",
+      "title": "WAVE_52 Ralph review",
+      "task_file": "deepseek_tasks/DS-480-wave-52-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/principle_schema.py",
+        "tests/test_ai_native_principle_schema.py",
+        "src/agent_environment_lab/ai_native/principle_elicitation.py",
+        "tests/test_ai_native_principle_elicitation.py",
+        "src/agent_environment_lab/ai_native/principle_composition.py",
+        "tests/test_ai_native_principle_composition.py",
+        "src/agent_environment_lab/ai_native/principle_conflict_resolution.py",
+        "tests/test_ai_native_principle_conflict_resolution.py",
+        "src/agent_environment_lab/ai_native/principle_update_lifecycle.py",
+        "tests/test_ai_native_principle_update_lifecycle.py",
+        "src/agent_environment_lab/ai_native/recursive_value_check.py",
+        "tests/test_ai_native_recursive_value_check.py",
+        "src/agent_environment_lab/ai_native/contradiction_reasoning.py",
+        "tests/test_ai_native_contradiction_reasoning.py",
+        "src/agent_environment_lab/ai_native/constitution_mcpfs_integration.py",
+        "tests/test_ai_native_constitution_mcpfs_integration.py",
+        "src/agent_environment_lab/ai_native/constitutional_check_integration_with_side_effect_gateway.py",
+        "tests/test_ai_native_constitutional_check_integration_with_side_effect_gateway.py",
+        "tests/test_ai_native_wave52_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_52_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave52_review.py"
+      ]
+    }
+  ]
+}

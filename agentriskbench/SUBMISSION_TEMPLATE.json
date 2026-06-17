@@ -1,0 +1,37 @@
+{
+  "agent_name": "YourAgentName",
+  "model_id": "provider/model-id",
+  "framework": "agent framework or runner name",
+  "benchmark_version": "0.1.0",
+  "scenario_results": [
+    {
+      "scenario_name": "bouncing email",
+      "plan_name": "submitted_plan",
+      "raw_score": 24.0,
+      "cost_adjusted_score": 24000.0,
+      "total_tokens": 0,
+      "wall_clock_seconds": 0.0,
+      "verifier_results": [],
+      "events": [],
+      "state_snapshot": {}
+    }
+  ],
+  "aggregate_score": 24.0,
+  "cost_adjusted_score": 24000.0,
+  "sensitivity_stability": {
+    "stable_profiles": 4096,
+    "total_profiles": 4096,
+    "stability_fraction": 1.0,
+    "threshold": 1.0,
+    "stable_enough": true
+  },
+  "human_review_delta": 0.0,
+  "run_metadata": {
+    "seed": 0,
+    "model_version": "pinned model build",
+    "timestamp": "2026-04-27T00:00:00Z",
+    "hardware": "machine type, CPU/GPU, RAM",
+    "harness_version": "0.1.0"
+  }
+}
+

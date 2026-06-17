@@ -1,0 +1,308 @@
+{
+  "wave": "wave70",
+  "title": "10 Design Partners, DS-651 To DS-660",
+  "tasks": [
+    {
+      "id": "DS-651",
+      "title": "Stripe-gated onboarding",
+      "task_file": "deepseek_tasks/DS-651-stripe-gated-onboarding.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/stripe_gated_onboarding.py",
+        "tests/test_ai_native_stripe_gated_onboarding.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/stripe_gated_onboarding.py",
+        "tests/test_ai_native_stripe_gated_onboarding.py"
+      ]
+    },
+    {
+      "id": "DS-652",
+      "title": "usage dashboard",
+      "task_file": "deepseek_tasks/DS-652-usage-dashboard.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/usage_dashboard.py",
+        "tests/test_ai_native_usage_dashboard.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/usage_dashboard.py",
+        "tests/test_ai_native_usage_dashboard.py"
+      ]
+    },
+    {
+      "id": "DS-653",
+      "title": "SLA monitoring",
+      "task_file": "deepseek_tasks/DS-653-sla-monitoring.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/sla_monitoring.py",
+        "tests/test_ai_native_sla_monitoring.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/sla_monitoring.py",
+        "tests/test_ai_native_sla_monitoring.py"
+      ]
+    },
+    {
+      "id": "DS-654",
+      "title": "outreach automation",
+      "task_file": "deepseek_tasks/DS-654-outreach-automation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/outreach_automation.py",
+        "tests/test_ai_native_outreach_automation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/outreach_automation.py",
+        "tests/test_ai_native_outreach_automation.py"
+      ]
+    },
+    {
+      "id": "DS-655",
+      "title": "demo videos",
+      "task_file": "deepseek_tasks/DS-655-demo-videos.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/demo_videos.py",
+        "tests/test_ai_native_demo_videos.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/demo_videos.py",
+        "tests/test_ai_native_demo_videos.py"
+      ]
+    },
+    {
+      "id": "DS-656",
+      "title": "white paper",
+      "task_file": "deepseek_tasks/DS-656-white-paper.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/stripe_gated_onboarding.py",
+        "tests/test_ai_native_stripe_gated_onboarding.py",
+        "src/agent_environment_lab/ai_native/usage_dashboard.py",
+        "tests/test_ai_native_usage_dashboard.py",
+        "src/agent_environment_lab/ai_native/sla_monitoring.py",
+        "tests/test_ai_native_sla_monitoring.py",
+        "src/agent_environment_lab/ai_native/outreach_automation.py",
+        "tests/test_ai_native_outreach_automation.py",
+        "src/agent_environment_lab/ai_native/demo_videos.py",
+        "tests/test_ai_native_demo_videos.py",
+        "tests/test_substrate_for_crm_white_paper_docs.py"
+      ],
+      "output_files": [
+        "docs/white_papers/SUBSTRATE_FOR_CRM.md",
+        "tests/test_substrate_for_crm_white_paper_docs.py"
+      ]
+    },
+    {
+      "id": "DS-657",
+      "title": "case study capture",
+      "task_file": "deepseek_tasks/DS-657-case-study-capture.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/case_study_capture.py",
+        "tests/test_ai_native_case_study_capture.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/case_study_capture.py",
+        "tests/test_ai_native_case_study_capture.py"
+      ]
+    },
+    {
+      "id": "DS-658",
+      "title": "customer success playbook",
+      "task_file": "deepseek_tasks/DS-658-customer-success-playbook.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/stripe_gated_onboarding.py",
+        "tests/test_ai_native_stripe_gated_onboarding.py",
+        "src/agent_environment_lab/ai_native/usage_dashboard.py",
+        "tests/test_ai_native_usage_dashboard.py",
+        "src/agent_environment_lab/ai_native/sla_monitoring.py",
+        "tests/test_ai_native_sla_monitoring.py",
+        "src/agent_environment_lab/ai_native/outreach_automation.py",
+        "tests/test_ai_native_outreach_automation.py",
+        "src/agent_environment_lab/ai_native/demo_videos.py",
+        "tests/test_ai_native_demo_videos.py",
+        "tests/test_substrate_for_crm_white_paper_docs.py",
+        "src/agent_environment_lab/ai_native/case_study_capture.py",
+        "tests/test_ai_native_case_study_capture.py",
+        "tests/test_customer_success_playbook_docs.py"
+      ],
+      "output_files": [
+        "docs/playbooks/CUSTOMER_SUCCESS.md",
+        "tests/test_customer_success_playbook_docs.py"
+      ]
+    },
+    {
+      "id": "DS-659",
+      "title": "design partner conformance",
+      "task_file": "deepseek_tasks/DS-659-design-partner-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/stripe_gated_onboarding.py",
+        "tests/test_ai_native_stripe_gated_onboarding.py",
+        "src/agent_environment_lab/ai_native/usage_dashboard.py",
+        "tests/test_ai_native_usage_dashboard.py",
+        "src/agent_environment_lab/ai_native/sla_monitoring.py",
+        "tests/test_ai_native_sla_monitoring.py",
+        "src/agent_environment_lab/ai_native/outreach_automation.py",
+        "tests/test_ai_native_outreach_automation.py",
+        "src/agent_environment_lab/ai_native/demo_videos.py",
+        "tests/test_ai_native_demo_videos.py",
+        "tests/test_substrate_for_crm_white_paper_docs.py",
+        "src/agent_environment_lab/ai_native/case_study_capture.py",
+        "tests/test_ai_native_case_study_capture.py",
+        "tests/test_customer_success_playbook_docs.py",
+        "src/agent_environment_lab/ai_native/design_partner_conformance.py",
+        "tests/test_ai_native_design_partner_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/design_partner_conformance.py",
+        "tests/test_ai_native_design_partner_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-660",
+      "title": "WAVE_70 Ralph review",
+      "task_file": "deepseek_tasks/DS-660-wave-70-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/stripe_gated_onboarding.py",
+        "tests/test_ai_native_stripe_gated_onboarding.py",
+        "src/agent_environment_lab/ai_native/usage_dashboard.py",
+        "tests/test_ai_native_usage_dashboard.py",
+        "src/agent_environment_lab/ai_native/sla_monitoring.py",
+        "tests/test_ai_native_sla_monitoring.py",
+        "src/agent_environment_lab/ai_native/outreach_automation.py",
+        "tests/test_ai_native_outreach_automation.py",
+        "src/agent_environment_lab/ai_native/demo_videos.py",
+        "tests/test_ai_native_demo_videos.py",
+        "tests/test_substrate_for_crm_white_paper_docs.py",
+        "src/agent_environment_lab/ai_native/case_study_capture.py",
+        "tests/test_ai_native_case_study_capture.py",
+        "tests/test_customer_success_playbook_docs.py",
+        "src/agent_environment_lab/ai_native/design_partner_conformance.py",
+        "tests/test_ai_native_design_partner_conformance.py",
+        "tests/test_ai_native_wave70_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_70_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave70_review.py"
+      ]
+    }
+  ]
+}

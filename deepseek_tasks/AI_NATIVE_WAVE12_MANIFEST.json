@@ -1,0 +1,304 @@
+{
+  "wave": "wave12",
+  "title": "Capability And Security Hardening, DS-071 To DS-080",
+  "tasks": [
+    {
+      "id": "DS-071",
+      "title": "public-key capability tokens",
+      "task_file": "deepseek_tasks/DS-071-capability-token.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/_vendored_ed25519.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/signed_identity.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "tests/test_ai_native_capability_token.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "tests/test_ai_native_capability_token.py"
+      ]
+    },
+    {
+      "id": "DS-072",
+      "title": "replay protection",
+      "task_file": "deepseek_tasks/DS-072-replay-protection.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/replay_protection.py",
+        "tests/test_ai_native_replay_protection.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/replay_protection.py",
+        "tests/test_ai_native_replay_protection.py"
+      ]
+    },
+    {
+      "id": "DS-073",
+      "title": "distributed revocation model",
+      "task_file": "deepseek_tasks/DS-073-distributed-revocation-model.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/revocation.py",
+        "src/agent_environment_lab/ai_native/distributed_revocation_model.py",
+        "tests/test_ai_native_distributed_revocation_model.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/distributed_revocation_model.py",
+        "tests/test_ai_native_distributed_revocation_model.py"
+      ]
+    },
+    {
+      "id": "DS-074",
+      "title": "data-flow labels",
+      "task_file": "deepseek_tasks/DS-074-data-flow-labels.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "tests/test_ai_native_data_flow_labels.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "tests/test_ai_native_data_flow_labels.py"
+      ]
+    },
+    {
+      "id": "DS-075",
+      "title": "prompt-injection boundary tests",
+      "task_file": "deepseek_tasks/DS-075-prompt-injection-boundary.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/mcpfs_goals.py",
+        "src/agent_environment_lab/ai_native/prompt_injection_boundary.py",
+        "tests/test_ai_native_prompt_injection_boundary.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/prompt_injection_boundary.py",
+        "tests/test_ai_native_prompt_injection_boundary.py"
+      ]
+    },
+    {
+      "id": "DS-076",
+      "title": "secret and privacy policy engine",
+      "task_file": "deepseek_tasks/DS-076-privacy-policy.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "tests/test_ai_native_privacy_policy.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "tests/test_ai_native_privacy_policy.py"
+      ]
+    },
+    {
+      "id": "DS-077",
+      "title": "capability delegation ceremony",
+      "task_file": "deepseek_tasks/DS-077-delegation-ceremony.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/proof_review_queue.py",
+        "src/agent_environment_lab/ai_native/delegation_ceremony.py",
+        "tests/test_ai_native_delegation_ceremony.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/delegation_ceremony.py",
+        "tests/test_ai_native_delegation_ceremony.py"
+      ]
+    },
+    {
+      "id": "DS-078",
+      "title": "security audit report generator",
+      "task_file": "deepseek_tasks/DS-078-security-audit.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/proof_review_queue.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/replay_protection.py",
+        "src/agent_environment_lab/ai_native/revocation.py",
+        "src/agent_environment_lab/ai_native/security_conformance.py",
+        "src/agent_environment_lab/ai_native/prompt_injection_boundary.py",
+        "tests/test_ai_native_security_audit.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "tests/test_ai_native_security_audit.py"
+      ]
+    },
+    {
+      "id": "DS-079",
+      "title": "threat model update",
+      "task_file": "deepseek_tasks/DS-079-threat-model-update.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/market.py",
+        "src/agent_environment_lab/ai_native/market_clearing.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/auction.py",
+        "tests/test_ai_native_threat_model_v1.py"
+      ],
+      "output_files": [
+        "docs/AI_NATIVE_THREAT_MODEL_V1.md",
+        "tests/test_ai_native_threat_model_v1.py"
+      ]
+    },
+    {
+      "id": "DS-080",
+      "title": "security conformance suite",
+      "task_file": "deepseek_tasks/DS-080-security-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/replay_protection.py",
+        "src/agent_environment_lab/ai_native/revocation.py",
+        "src/agent_environment_lab/ai_native/security_conformance.py",
+        "src/agent_environment_lab/ai_native/prompt_injection_boundary.py",
+        "tests/test_ai_native_capability_token.py",
+        "tests/test_ai_native_replay_protection.py",
+        "src/agent_environment_lab/ai_native/distributed_revocation_model.py",
+        "tests/test_ai_native_distributed_revocation_model.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "tests/test_ai_native_data_flow_labels.py",
+        "tests/test_ai_native_prompt_injection_boundary.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "tests/test_ai_native_privacy_policy.py",
+        "src/agent_environment_lab/ai_native/delegation_ceremony.py",
+        "tests/test_ai_native_delegation_ceremony.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "tests/test_ai_native_security_audit.py",
+        "tests/test_ai_native_threat_model_v1.py",
+        "tests/test_ai_native_security_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/security_conformance.py",
+        "tests/test_ai_native_security_conformance.py"
+      ]
+    }
+  ]
+}

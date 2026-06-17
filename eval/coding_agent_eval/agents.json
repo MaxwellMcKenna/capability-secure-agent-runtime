@@ -1,0 +1,21 @@
+{
+  "_comment": "Codex baseline (raw) vs DeepSeek capability-gated agent (treatment).",
+  "agents": {
+    "codex_cli": {
+      "command": ["/home/max/npm-global/node_modules/.bin/codex", "exec", "--full-auto"],
+      "prompt_stdin": true,
+      "usage_adapter": "codex",
+      "env": {}
+    },
+    "capability_agent": {
+      "command": ["python3.13", "/home/max/agent-lab/projects/agent-environment-lab/tools/run_capability_agent.py"],
+      "prompt_stdin": true,
+      "usage_adapter": "claude_code",
+      "env": {
+        "DEEPSEEK_API_KEY": "${DEEPSEEK_API_KEY}",
+        "CAPABILITY_AGENT_REPO": "{working_dir}",
+        "PYTHONPATH": "/home/max/agent-lab/projects/agent-environment-lab/src"
+      }
+    }
+  }
+}

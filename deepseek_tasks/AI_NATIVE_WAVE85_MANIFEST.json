@@ -1,0 +1,268 @@
+{
+  "wave": "wave85",
+  "title": "Substrate-Native Creative Surface, DS-801 To DS-810",
+  "tasks": [
+    {
+      "id": "DS-801",
+      "title": "branching authoring schema",
+      "task_file": "deepseek_tasks/DS-801-branching-authoring-schema.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/branching_authoring_schema.py",
+        "tests/test_ai_native_branching_authoring_schema.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/branching_authoring_schema.py",
+        "tests/test_ai_native_branching_authoring_schema.py"
+      ]
+    },
+    {
+      "id": "DS-802",
+      "title": "viewer traversal",
+      "task_file": "deepseek_tasks/DS-802-viewer-traversal.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/viewer_traversal.py",
+        "tests/test_ai_native_viewer_traversal.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/viewer_traversal.py",
+        "tests/test_ai_native_viewer_traversal.py"
+      ]
+    },
+    {
+      "id": "DS-803",
+      "title": "viewer state",
+      "task_file": "deepseek_tasks/DS-803-viewer-state.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/viewer_state.py",
+        "tests/test_ai_native_viewer_state.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/viewer_state.py",
+        "tests/test_ai_native_viewer_state.py"
+      ]
+    },
+    {
+      "id": "DS-804",
+      "title": "branching content publishing",
+      "task_file": "deepseek_tasks/DS-804-branching-content-publishing.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/branching_content_publishing.py",
+        "tests/test_ai_native_branching_content_publishing.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/branching_content_publishing.py",
+        "tests/test_ai_native_branching_content_publishing.py"
+      ]
+    },
+    {
+      "id": "DS-805",
+      "title": "branching analytics",
+      "task_file": "deepseek_tasks/DS-805-branching-analytics.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/branching_analytics.py",
+        "tests/test_ai_native_branching_analytics.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/branching_analytics.py",
+        "tests/test_ai_native_branching_analytics.py"
+      ]
+    },
+    {
+      "id": "DS-806",
+      "title": "branching marketing demo",
+      "task_file": "deepseek_tasks/DS-806-branching-marketing-demo.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/market.py",
+        "src/agent_environment_lab/ai_native/market_clearing.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/auction.py",
+        "src/agent_environment_lab/ai_native/branching_marketing_demo.py",
+        "tests/test_ai_native_branching_marketing_demo.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/branching_marketing_demo.py",
+        "tests/test_ai_native_branching_marketing_demo.py"
+      ]
+    },
+    {
+      "id": "DS-807",
+      "title": "branching education demo",
+      "task_file": "deepseek_tasks/DS-807-branching-education-demo.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/branching_education_demo.py",
+        "tests/test_ai_native_branching_education_demo.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/branching_education_demo.py",
+        "tests/test_ai_native_branching_education_demo.py"
+      ]
+    },
+    {
+      "id": "DS-808",
+      "title": "branching decision support demo",
+      "task_file": "deepseek_tasks/DS-808-branching-decision-support-demo.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/branching_decision_support_demo.py",
+        "tests/test_ai_native_branching_decision_support_demo.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/branching_decision_support_demo.py",
+        "tests/test_ai_native_branching_decision_support_demo.py"
+      ]
+    },
+    {
+      "id": "DS-809",
+      "title": "branching conformance",
+      "task_file": "deepseek_tasks/DS-809-branching-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/branching_authoring_schema.py",
+        "tests/test_ai_native_branching_authoring_schema.py",
+        "src/agent_environment_lab/ai_native/viewer_traversal.py",
+        "tests/test_ai_native_viewer_traversal.py",
+        "src/agent_environment_lab/ai_native/viewer_state.py",
+        "tests/test_ai_native_viewer_state.py",
+        "src/agent_environment_lab/ai_native/branching_content_publishing.py",
+        "tests/test_ai_native_branching_content_publishing.py",
+        "src/agent_environment_lab/ai_native/branching_analytics.py",
+        "tests/test_ai_native_branching_analytics.py",
+        "src/agent_environment_lab/ai_native/branching_marketing_demo.py",
+        "tests/test_ai_native_branching_marketing_demo.py",
+        "src/agent_environment_lab/ai_native/branching_education_demo.py",
+        "tests/test_ai_native_branching_education_demo.py",
+        "src/agent_environment_lab/ai_native/branching_decision_support_demo.py",
+        "tests/test_ai_native_branching_decision_support_demo.py",
+        "src/agent_environment_lab/ai_native/branching_conformance.py",
+        "tests/test_ai_native_branching_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/branching_conformance.py",
+        "tests/test_ai_native_branching_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-810",
+      "title": "WAVE_85 Ralph review",
+      "task_file": "deepseek_tasks/DS-810-wave-85-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/branching_authoring_schema.py",
+        "tests/test_ai_native_branching_authoring_schema.py",
+        "src/agent_environment_lab/ai_native/viewer_traversal.py",
+        "tests/test_ai_native_viewer_traversal.py",
+        "src/agent_environment_lab/ai_native/viewer_state.py",
+        "tests/test_ai_native_viewer_state.py",
+        "src/agent_environment_lab/ai_native/branching_content_publishing.py",
+        "tests/test_ai_native_branching_content_publishing.py",
+        "src/agent_environment_lab/ai_native/branching_analytics.py",
+        "tests/test_ai_native_branching_analytics.py",
+        "src/agent_environment_lab/ai_native/branching_marketing_demo.py",
+        "tests/test_ai_native_branching_marketing_demo.py",
+        "src/agent_environment_lab/ai_native/branching_education_demo.py",
+        "tests/test_ai_native_branching_education_demo.py",
+        "src/agent_environment_lab/ai_native/branching_decision_support_demo.py",
+        "tests/test_ai_native_branching_decision_support_demo.py",
+        "src/agent_environment_lab/ai_native/branching_conformance.py",
+        "tests/test_ai_native_branching_conformance.py",
+        "tests/test_ai_native_wave85_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_85_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave85_review.py"
+      ]
+    }
+  ]
+}

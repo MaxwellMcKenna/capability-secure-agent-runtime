@@ -1,0 +1,310 @@
+{
+  "wave": "wave86",
+  "title": "Substrate-Native Search/Discovery, DS-811 To DS-820",
+  "tasks": [
+    {
+      "id": "DS-811",
+      "title": "agent search query language",
+      "task_file": "deepseek_tasks/DS-811-agent-search-query-language.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/agent_search_query_language.py",
+        "tests/test_ai_native_agent_search_query_language.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/agent_search_query_language.py",
+        "tests/test_ai_native_agent_search_query_language.py"
+      ]
+    },
+    {
+      "id": "DS-812",
+      "title": "search engine over marketplace + verifier mesh + reputation.",
+      "task_file": "deepseek_tasks/DS-812-search-engine-over-marketplace-verifier-mesh-reputation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/market.py",
+        "src/agent_environment_lab/ai_native/market_clearing.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/auction.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/reliable_agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_observability.py",
+        "src/agent_environment_lab/federation.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/instrument.py",
+        "src/agent_environment_lab/ai_native/search_engine_over_marketplace_verifier_mesh_reputation.py",
+        "tests/test_ai_native_search_engine_over_marketplace_verifier_mesh_reputation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/search_engine_over_marketplace_verifier_mesh_reputation.py",
+        "tests/test_ai_native_search_engine_over_marketplace_verifier_mesh_reputation.py"
+      ]
+    },
+    {
+      "id": "DS-813",
+      "title": "search ranking",
+      "task_file": "deepseek_tasks/DS-813-search-ranking.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/search_ranking.py",
+        "tests/test_ai_native_search_ranking.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/search_ranking.py",
+        "tests/test_ai_native_search_ranking.py"
+      ]
+    },
+    {
+      "id": "DS-814",
+      "title": "search subscription",
+      "task_file": "deepseek_tasks/DS-814-search-subscription.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/search_subscription.py",
+        "tests/test_ai_native_search_subscription.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/search_subscription.py",
+        "tests/test_ai_native_search_subscription.py"
+      ]
+    },
+    {
+      "id": "DS-815",
+      "title": "search dashboard",
+      "task_file": "deepseek_tasks/DS-815-search-dashboard.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/search_dashboard.py",
+        "tests/test_ai_native_search_dashboard.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/search_dashboard.py",
+        "tests/test_ai_native_search_dashboard.py"
+      ]
+    },
+    {
+      "id": "DS-816",
+      "title": "search docs",
+      "task_file": "deepseek_tasks/DS-816-search-docs.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/agent_search_query_language.py",
+        "tests/test_ai_native_agent_search_query_language.py",
+        "src/agent_environment_lab/ai_native/search_engine_over_marketplace_verifier_mesh_reputation.py",
+        "tests/test_ai_native_search_engine_over_marketplace_verifier_mesh_reputation.py",
+        "src/agent_environment_lab/ai_native/search_ranking.py",
+        "tests/test_ai_native_search_ranking.py",
+        "src/agent_environment_lab/ai_native/search_subscription.py",
+        "tests/test_ai_native_search_subscription.py",
+        "src/agent_environment_lab/ai_native/search_dashboard.py",
+        "tests/test_ai_native_search_dashboard.py",
+        "tests/test_substrate_search_docs.py"
+      ],
+      "output_files": [
+        "docs/SUBSTRATE_SEARCH.md",
+        "tests/test_substrate_search_docs.py"
+      ]
+    },
+    {
+      "id": "DS-817",
+      "title": "search conformance",
+      "task_file": "deepseek_tasks/DS-817-search-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/agent_search_query_language.py",
+        "tests/test_ai_native_agent_search_query_language.py",
+        "src/agent_environment_lab/ai_native/search_engine_over_marketplace_verifier_mesh_reputation.py",
+        "tests/test_ai_native_search_engine_over_marketplace_verifier_mesh_reputation.py",
+        "src/agent_environment_lab/ai_native/search_ranking.py",
+        "tests/test_ai_native_search_ranking.py",
+        "src/agent_environment_lab/ai_native/search_subscription.py",
+        "tests/test_ai_native_search_subscription.py",
+        "src/agent_environment_lab/ai_native/search_dashboard.py",
+        "tests/test_ai_native_search_dashboard.py",
+        "tests/test_substrate_search_docs.py",
+        "src/agent_environment_lab/ai_native/search_conformance.py",
+        "tests/test_ai_native_search_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/search_conformance.py",
+        "tests/test_ai_native_search_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-818",
+      "title": "search integration with intent_lang",
+      "task_file": "deepseek_tasks/DS-818-search-integration-with-intent-lang.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/intent_compiler.py",
+        "src/agent_environment_lab/ai_native/intent_dependency_graph.py",
+        "src/agent_environment_lab/ai_native/agent_search_query_language.py",
+        "tests/test_ai_native_agent_search_query_language.py",
+        "src/agent_environment_lab/ai_native/search_engine_over_marketplace_verifier_mesh_reputation.py",
+        "tests/test_ai_native_search_engine_over_marketplace_verifier_mesh_reputation.py",
+        "src/agent_environment_lab/ai_native/search_ranking.py",
+        "tests/test_ai_native_search_ranking.py",
+        "src/agent_environment_lab/ai_native/search_subscription.py",
+        "tests/test_ai_native_search_subscription.py",
+        "src/agent_environment_lab/ai_native/search_dashboard.py",
+        "tests/test_ai_native_search_dashboard.py",
+        "tests/test_substrate_search_docs.py",
+        "src/agent_environment_lab/ai_native/search_conformance.py",
+        "tests/test_ai_native_search_conformance.py",
+        "src/agent_environment_lab/ai_native/search_integration_with_intent_lang.py",
+        "tests/test_ai_native_search_integration_with_intent_lang.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/search_integration_with_intent_lang.py",
+        "tests/test_ai_native_search_integration_with_intent_lang.py"
+      ]
+    },
+    {
+      "id": "DS-819",
+      "title": "search release",
+      "task_file": "deepseek_tasks/DS-819-search-release.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/search_release.py",
+        "tests/test_ai_native_search_release.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/search_release.py",
+        "tests/test_ai_native_search_release.py"
+      ]
+    },
+    {
+      "id": "DS-820",
+      "title": "WAVE_86 Ralph review and M8 acceptance",
+      "task_file": "deepseek_tasks/DS-820-wave-86-ralph-review-and-m8-acceptance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/marketplace_publishing.py",
+        "src/agent_environment_lab/ai_native/verifier_marketplace.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/agent_search_query_language.py",
+        "tests/test_ai_native_agent_search_query_language.py",
+        "src/agent_environment_lab/ai_native/search_engine_over_marketplace_verifier_mesh_reputation.py",
+        "tests/test_ai_native_search_engine_over_marketplace_verifier_mesh_reputation.py",
+        "src/agent_environment_lab/ai_native/search_ranking.py",
+        "tests/test_ai_native_search_ranking.py",
+        "src/agent_environment_lab/ai_native/search_subscription.py",
+        "tests/test_ai_native_search_subscription.py",
+        "src/agent_environment_lab/ai_native/search_dashboard.py",
+        "tests/test_ai_native_search_dashboard.py",
+        "tests/test_substrate_search_docs.py",
+        "src/agent_environment_lab/ai_native/search_conformance.py",
+        "tests/test_ai_native_search_conformance.py",
+        "src/agent_environment_lab/ai_native/search_integration_with_intent_lang.py",
+        "tests/test_ai_native_search_integration_with_intent_lang.py",
+        "src/agent_environment_lab/ai_native/search_release.py",
+        "tests/test_ai_native_search_release.py",
+        "tests/test_ai_native_m8_acceptance_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_86_RALPH_REVIEW.md",
+        "docs/reviews/M8_ACCEPTANCE_RALPH_REVIEW.md",
+        "tests/test_ai_native_m8_acceptance_review.py"
+      ]
+    }
+  ]
+}

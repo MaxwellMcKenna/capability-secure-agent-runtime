@@ -1,0 +1,309 @@
+{
+  "wave": "wave91",
+  "title": "Substrate Daemon And Surface Foundation, DS-861 To DS-870",
+  "tasks": [
+    {
+      "id": "DS-861",
+      "title": "substrate daemon",
+      "task_file": "deepseek_tasks/DS-861-substrate-daemon.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/governance_cli.py",
+        "src/agent_environment_lab/__main__.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/substrate_daemon.py",
+        "tests/test_ai_native_substrate_daemon.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/substrate_daemon.py",
+        "tests/test_ai_native_substrate_daemon.py"
+      ]
+    },
+    {
+      "id": "DS-862",
+      "title": "substrate daemon authentication",
+      "task_file": "deepseek_tasks/DS-862-substrate-daemon-authentication.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/governance_cli.py",
+        "src/agent_environment_lab/__main__.py",
+        "src/agent_environment_lab/ai_native/substrate_daemon.py",
+        "tests/test_ai_native_substrate_daemon.py",
+        "src/agent_environment_lab/ai_native/substrate_daemon_authentication.py",
+        "tests/test_ai_native_substrate_daemon_authentication.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/substrate_daemon_authentication.py",
+        "tests/test_ai_native_substrate_daemon_authentication.py"
+      ]
+    },
+    {
+      "id": "DS-863",
+      "title": "substrate websocket stream",
+      "task_file": "deepseek_tasks/DS-863-substrate-websocket-stream.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/ai_native/substrate_daemon.py",
+        "tests/test_ai_native_substrate_daemon.py",
+        "src/agent_environment_lab/ai_native/substrate_daemon_authentication.py",
+        "tests/test_ai_native_substrate_daemon_authentication.py",
+        "src/agent_environment_lab/ai_native/substrate_websocket_stream.py",
+        "tests/test_ai_native_substrate_websocket_stream.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/substrate_websocket_stream.py",
+        "tests/test_ai_native_substrate_websocket_stream.py"
+      ]
+    },
+    {
+      "id": "DS-864",
+      "title": "tauri app shell",
+      "task_file": "deepseek_tasks/DS-864-tauri-app-shell.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/tauri_app_shell.py",
+        "tests/test_ai_native_tauri_app_shell.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/tauri_app_shell.py",
+        "tests/test_ai_native_tauri_app_shell.py"
+      ]
+    },
+    {
+      "id": "DS-865",
+      "title": "full-screen lockdown",
+      "task_file": "deepseek_tasks/DS-865-full-screen-lockdown.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/full_screen_lockdown.py",
+        "tests/test_ai_native_full_screen_lockdown.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/full_screen_lockdown.py",
+        "tests/test_ai_native_full_screen_lockdown.py"
+      ]
+    },
+    {
+      "id": "DS-866",
+      "title": "auto-launch on boot",
+      "task_file": "deepseek_tasks/DS-866-auto-launch-on-boot.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/auto_launch_on_boot.py",
+        "tests/test_ai_native_auto_launch_on_boot.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/auto_launch_on_boot.py",
+        "tests/test_ai_native_auto_launch_on_boot.py"
+      ]
+    },
+    {
+      "id": "DS-867",
+      "title": "layout grid",
+      "task_file": "deepseek_tasks/DS-867-layout-grid.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/layout_grid.py",
+        "tests/test_ai_native_layout_grid.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/layout_grid.py",
+        "tests/test_ai_native_layout_grid.py"
+      ]
+    },
+    {
+      "id": "DS-868",
+      "title": "app distribution macOS",
+      "task_file": "deepseek_tasks/DS-868-app-distribution-macos.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/app_distribution_macos.py",
+        "tests/test_ai_native_app_distribution_macos.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/app_distribution_macos.py",
+        "tests/test_ai_native_app_distribution_macos.py"
+      ]
+    },
+    {
+      "id": "DS-869",
+      "title": "app distribution linux",
+      "task_file": "deepseek_tasks/DS-869-app-distribution-linux.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/substrate_daemon.py",
+        "tests/test_ai_native_substrate_daemon.py",
+        "src/agent_environment_lab/ai_native/substrate_daemon_authentication.py",
+        "tests/test_ai_native_substrate_daemon_authentication.py",
+        "src/agent_environment_lab/ai_native/substrate_websocket_stream.py",
+        "tests/test_ai_native_substrate_websocket_stream.py",
+        "src/agent_environment_lab/ai_native/tauri_app_shell.py",
+        "tests/test_ai_native_tauri_app_shell.py",
+        "src/agent_environment_lab/ai_native/full_screen_lockdown.py",
+        "tests/test_ai_native_full_screen_lockdown.py",
+        "src/agent_environment_lab/ai_native/auto_launch_on_boot.py",
+        "tests/test_ai_native_auto_launch_on_boot.py",
+        "src/agent_environment_lab/ai_native/layout_grid.py",
+        "tests/test_ai_native_layout_grid.py",
+        "src/agent_environment_lab/ai_native/app_distribution_macos.py",
+        "tests/test_ai_native_app_distribution_macos.py",
+        "src/agent_environment_lab/ai_native/app_distribution_linux.py",
+        "tests/test_ai_native_app_distribution_linux.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/app_distribution_linux.py",
+        "tests/test_ai_native_app_distribution_linux.py"
+      ]
+    },
+    {
+      "id": "DS-870",
+      "title": "WAVE_91 Ralph review",
+      "task_file": "deepseek_tasks/DS-870-wave-91-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/daemon.py",
+        "src/agent_environment_lab/ai_native/daemon_http.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/substrate_daemon.py",
+        "tests/test_ai_native_substrate_daemon.py",
+        "src/agent_environment_lab/ai_native/substrate_daemon_authentication.py",
+        "tests/test_ai_native_substrate_daemon_authentication.py",
+        "src/agent_environment_lab/ai_native/substrate_websocket_stream.py",
+        "tests/test_ai_native_substrate_websocket_stream.py",
+        "src/agent_environment_lab/ai_native/tauri_app_shell.py",
+        "tests/test_ai_native_tauri_app_shell.py",
+        "src/agent_environment_lab/ai_native/full_screen_lockdown.py",
+        "tests/test_ai_native_full_screen_lockdown.py",
+        "src/agent_environment_lab/ai_native/auto_launch_on_boot.py",
+        "tests/test_ai_native_auto_launch_on_boot.py",
+        "src/agent_environment_lab/ai_native/layout_grid.py",
+        "tests/test_ai_native_layout_grid.py",
+        "src/agent_environment_lab/ai_native/app_distribution_macos.py",
+        "tests/test_ai_native_app_distribution_macos.py",
+        "src/agent_environment_lab/ai_native/app_distribution_linux.py",
+        "tests/test_ai_native_app_distribution_linux.py",
+        "tests/test_ai_native_wave91_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_91_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave91_review.py"
+      ]
+    }
+  ]
+}

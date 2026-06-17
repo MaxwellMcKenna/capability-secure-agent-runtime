@@ -1,0 +1,314 @@
+{
+  "wave": "wave78",
+  "title": "Cross-Org Capability Bridge, DS-731 To DS-740",
+  "tasks": [
+    {
+      "id": "DS-731",
+      "title": "cross-org delegation envelope",
+      "task_file": "deepseek_tasks/DS-731-cross-org-delegation-envelope.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/cross_org_delegation_envelope.py",
+        "tests/test_ai_native_cross_org_delegation_envelope.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cross_org_delegation_envelope.py",
+        "tests/test_ai_native_cross_org_delegation_envelope.py"
+      ]
+    },
+    {
+      "id": "DS-732",
+      "title": "cross-org witness chain",
+      "task_file": "deepseek_tasks/DS-732-cross-org-witness-chain.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/cross_org_witness_chain.py",
+        "tests/test_ai_native_cross_org_witness_chain.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cross_org_witness_chain.py",
+        "tests/test_ai_native_cross_org_witness_chain.py"
+      ]
+    },
+    {
+      "id": "DS-733",
+      "title": "cross-org revocation",
+      "task_file": "deepseek_tasks/DS-733-cross-org-revocation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/revocation.py",
+        "src/agent_environment_lab/ai_native/cross_org_revocation.py",
+        "tests/test_ai_native_cross_org_revocation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cross_org_revocation.py",
+        "tests/test_ai_native_cross_org_revocation.py"
+      ]
+    },
+    {
+      "id": "DS-734",
+      "title": "cross-org dispute resolution",
+      "task_file": "deepseek_tasks/DS-734-cross-org-dispute-resolution.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/cross_org_dispute_resolution.py",
+        "tests/test_ai_native_cross_org_dispute_resolution.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cross_org_dispute_resolution.py",
+        "tests/test_ai_native_cross_org_dispute_resolution.py"
+      ]
+    },
+    {
+      "id": "DS-735",
+      "title": "cross-org demo",
+      "task_file": "deepseek_tasks/DS-735-cross-org-demo.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/cross_org_demo.py",
+        "tests/test_ai_native_cross_org_demo.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cross_org_demo.py",
+        "tests/test_ai_native_cross_org_demo.py"
+      ]
+    },
+    {
+      "id": "DS-736",
+      "title": "cross-org policy",
+      "task_file": "deepseek_tasks/DS-736-cross-org-policy.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/cross_org_policy.py",
+        "tests/test_ai_native_cross_org_policy.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cross_org_policy.py",
+        "tests/test_ai_native_cross_org_policy.py"
+      ]
+    },
+    {
+      "id": "DS-737",
+      "title": "cross-org conformance",
+      "task_file": "deepseek_tasks/DS-737-cross-org-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/cross_org_delegation_envelope.py",
+        "tests/test_ai_native_cross_org_delegation_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_org_witness_chain.py",
+        "tests/test_ai_native_cross_org_witness_chain.py",
+        "src/agent_environment_lab/ai_native/cross_org_revocation.py",
+        "tests/test_ai_native_cross_org_revocation.py",
+        "src/agent_environment_lab/ai_native/cross_org_dispute_resolution.py",
+        "tests/test_ai_native_cross_org_dispute_resolution.py",
+        "src/agent_environment_lab/ai_native/cross_org_demo.py",
+        "tests/test_ai_native_cross_org_demo.py",
+        "src/agent_environment_lab/ai_native/cross_org_policy.py",
+        "tests/test_ai_native_cross_org_policy.py",
+        "src/agent_environment_lab/ai_native/cross_org_conformance.py",
+        "tests/test_ai_native_cross_org_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cross_org_conformance.py",
+        "tests/test_ai_native_cross_org_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-738",
+      "title": "cross-org docs",
+      "task_file": "deepseek_tasks/DS-738-cross-org-docs.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/cross_org_delegation_envelope.py",
+        "tests/test_ai_native_cross_org_delegation_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_org_witness_chain.py",
+        "tests/test_ai_native_cross_org_witness_chain.py",
+        "src/agent_environment_lab/ai_native/cross_org_revocation.py",
+        "tests/test_ai_native_cross_org_revocation.py",
+        "src/agent_environment_lab/ai_native/cross_org_dispute_resolution.py",
+        "tests/test_ai_native_cross_org_dispute_resolution.py",
+        "src/agent_environment_lab/ai_native/cross_org_demo.py",
+        "tests/test_ai_native_cross_org_demo.py",
+        "src/agent_environment_lab/ai_native/cross_org_policy.py",
+        "tests/test_ai_native_cross_org_policy.py",
+        "src/agent_environment_lab/ai_native/cross_org_conformance.py",
+        "tests/test_ai_native_cross_org_conformance.py",
+        "tests/test_cross_org_interop_docs.py"
+      ],
+      "output_files": [
+        "docs/CROSS_ORG_INTEROP.md",
+        "tests/test_cross_org_interop_docs.py"
+      ]
+    },
+    {
+      "id": "DS-739",
+      "title": "cross-org reference impl",
+      "task_file": "deepseek_tasks/DS-739-cross-org-reference-impl.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/cross_org_reference_impl.py",
+        "tests/test_ai_native_cross_org_reference_impl.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cross_org_reference_impl.py",
+        "tests/test_ai_native_cross_org_reference_impl.py"
+      ]
+    },
+    {
+      "id": "DS-740",
+      "title": "WAVE_78 Ralph review",
+      "task_file": "deepseek_tasks/DS-740-wave-78-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/cross_org_delegation_envelope.py",
+        "tests/test_ai_native_cross_org_delegation_envelope.py",
+        "src/agent_environment_lab/ai_native/cross_org_witness_chain.py",
+        "tests/test_ai_native_cross_org_witness_chain.py",
+        "src/agent_environment_lab/ai_native/cross_org_revocation.py",
+        "tests/test_ai_native_cross_org_revocation.py",
+        "src/agent_environment_lab/ai_native/cross_org_dispute_resolution.py",
+        "tests/test_ai_native_cross_org_dispute_resolution.py",
+        "src/agent_environment_lab/ai_native/cross_org_demo.py",
+        "tests/test_ai_native_cross_org_demo.py",
+        "src/agent_environment_lab/ai_native/cross_org_policy.py",
+        "tests/test_ai_native_cross_org_policy.py",
+        "src/agent_environment_lab/ai_native/cross_org_conformance.py",
+        "tests/test_ai_native_cross_org_conformance.py",
+        "tests/test_cross_org_interop_docs.py",
+        "src/agent_environment_lab/ai_native/cross_org_reference_impl.py",
+        "tests/test_ai_native_cross_org_reference_impl.py",
+        "tests/test_ai_native_wave78_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_78_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave78_review.py"
+      ]
+    }
+  ]
+}

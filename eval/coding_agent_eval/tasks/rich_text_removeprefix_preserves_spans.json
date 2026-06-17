@@ -1,0 +1,12 @@
+{
+  "task_id": "rich_text_removeprefix_preserves_spans",
+  "repo_url": "https://github.com/Textualize/rich.git",
+  "base_commit": "v13.9.4",
+  "prompt": "Add a Text.removeprefix(prefix: str) method mirroring str.removeprefix while preserving spans on the returned Text. Add focused tests named test_text_removeprefix_preserves_spans and test_text_removeprefix_missing_prefix_returns_copy. The method should not mutate the original Text object.",
+  "success_criteria": [
+    "python3 -m pytest tests/test_text.py -k 'text_removeprefix'"
+  ],
+  "max_diff_lines": 90,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

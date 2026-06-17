@@ -1,0 +1,12 @@
+{
+  "task_id": "rich_console_rule_empty_title",
+  "repo_url": "https://github.com/Textualize/rich.git",
+  "base_commit": "v13.9.4",
+  "prompt": "Fix Console.rule('') so an explicitly empty title renders the same as Console.rule() instead of reserving title padding. Add a focused test named test_console_rule_empty_title_matches_no_title that records output from both calls with the same width and asserts they match. Do not change non-empty rule titles.",
+  "success_criteria": [
+    "python3 -m pytest tests/test_console.py -k test_console_rule_empty_title_matches_no_title"
+  ],
+  "max_diff_lines": 70,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

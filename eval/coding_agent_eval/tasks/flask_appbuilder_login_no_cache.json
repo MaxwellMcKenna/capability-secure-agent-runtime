@@ -1,0 +1,12 @@
+{
+  "task_id": "flask_appbuilder_login_no_cache",
+  "repo_url": "https://github.com/dpgaspar/Flask-AppBuilder.git",
+  "base_commit": "v4.5.4",
+  "prompt": "Fix the security bug where Flask-AppBuilder's login forms can be cached by the browser. Add a focused regression test named test_sec_login_no_cache that asserts /login/ returns Cache-Control: no-store, no-cache, must-revalidate, max-age=0 plus Pragma: no-cache and Expires: 0. Keep the change small and avoid unrelated formatting.",
+  "success_criteria": [
+    "python3 -m pytest tests/security/test_mvc_security.py -k test_sec_login_no_cache"
+  ],
+  "max_diff_lines": 80,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

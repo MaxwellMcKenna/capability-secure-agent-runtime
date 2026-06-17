@@ -1,0 +1,12 @@
+{
+  "task_id": "httpx_headers_get_list_ignores_empty_comma_values",
+  "repo_url": "https://github.com/encode/httpx.git",
+  "base_commit": "0.28.1",
+  "prompt": "Fix Headers.get_list(name, split_commas=True) so it ignores empty comma-separated segments after stripping whitespace. For example, a header value of \"text/html, , application/json,\" should return [\"text/html\", \"application/json\"]. Add a focused regression test named test_headers_get_list_split_commas_ignores_empty_values and keep split_commas=False behavior unchanged.",
+  "success_criteria": [
+    "python3 -m pytest tests/models/test_headers.py -k test_headers_get_list_split_commas_ignores_empty_values"
+  ],
+  "max_diff_lines": 70,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

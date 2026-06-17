@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$ROOT"
+mkdir -p logs
+
+if [[ -f .env ]]; then
+  set -a
+  # shellcheck disable=SC1091
+  . ./.env
+  set +a
+fi
+
+if [[ -z "${DEEPSEEK_API:-}" && -z "${DEEPSEEK_API_KEY:-}" ]]; then
+  echo "DEEPSEEK_API or DEEPSEEK_API_KEY must be set." >&2
+  exit 2
+fi
+
+run_task() {
+  local id="$1"
+  local task_file="$2"
+  shift 2
+  echo "=== ${id} START $(date -u +%Y-%m-%dT%H:%M:%SZ) ==="
+  python3 tools/deepseek_runner.py \
+    --workspace "$ROOT" \
+    --task-file "$task_file" \
+    --model deepseek-v4-pro \
+    --max-output-tokens 32000 \
+    --save-response "logs/${id}_response.txt" \
+    --files "$@"
+  echo "=== ${id} DONE $(date -u +%Y-%m-%dT%H:%M:%SZ) ==="
+}
+
+echo "=== AI-NATIVE RESUME FROM DS-046 START $(date -u +%Y-%m-%dT%H:%M:%SZ) ==="
+
+run_task DS-046 deepseek_tasks/DS-046-benchmarks-scorecards.md src/agent_environment_lab/ai_native/__init__.py
+run_task DS-047 deepseek_tasks/DS-047-conformance-suite.md src/agent_environment_lab/ai_native/__init__.py
+run_task DS-048 deepseek_tasks/DS-048-cli-entrypoint.md src/agent_environment_lab/ai_native/__init__.py src/agent_environment_lab/ai_native/governance_cli.py
+run_task DS-049 deepseek_tasks/DS-049-docs-runbook.md src/agent_environment_lab/ai_native/__init__.py
+run_task DS-050 deepseek_tasks/DS-050-grand-demo.md src/agent_environment_lab/ai_native/__init__.py
+
+echo "=== AI-NATIVE RESUME FROM DS-046 COMPLETE $(date -u +%Y-%m-%dT%H:%M:%SZ) ==="

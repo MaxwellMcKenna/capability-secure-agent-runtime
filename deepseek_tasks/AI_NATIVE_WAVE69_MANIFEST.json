@@ -1,0 +1,317 @@
+{
+  "wave": "wave69",
+  "title": "Production Search-Over-Futures Demo, DS-641 To DS-650",
+  "tasks": [
+    {
+      "id": "DS-641",
+      "title": "customer-comms search-over-futures workflow",
+      "task_file": "deepseek_tasks/DS-641-customer-comms-search-over-futures-workflow.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/customer_comms_search_over_futures_workflow.py",
+        "tests/test_ai_native_customer_comms_search_over_futures_workflow.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/customer_comms_search_over_futures_workflow.py",
+        "tests/test_ai_native_customer_comms_search_over_futures_workflow.py"
+      ]
+    },
+    {
+      "id": "DS-642",
+      "title": "branch verification suite",
+      "task_file": "deepseek_tasks/DS-642-branch-verification-suite.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/reliable_agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_observability.py",
+        "src/agent_environment_lab/federation.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/customer_comms_search_over_futures_workflow.py",
+        "tests/test_ai_native_customer_comms_search_over_futures_workflow.py",
+        "src/agent_environment_lab/ai_native/branch_verification_suite.py",
+        "tests/test_ai_native_branch_verification_suite.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/branch_verification_suite.py",
+        "tests/test_ai_native_branch_verification_suite.py"
+      ]
+    },
+    {
+      "id": "DS-643",
+      "title": "branch ranking",
+      "task_file": "deepseek_tasks/DS-643-branch-ranking.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/attention_scheduler.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/branch_ranking.py",
+        "tests/test_ai_native_branch_ranking.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/branch_ranking.py",
+        "tests/test_ai_native_branch_ranking.py"
+      ]
+    },
+    {
+      "id": "DS-644",
+      "title": "branch commit with provenance",
+      "task_file": "deepseek_tasks/DS-644-branch-commit-with-provenance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/commit_graph.py",
+        "src/agent_environment_lab/ai_native/branch_commit_with_provenance.py",
+        "tests/test_ai_native_branch_commit_with_provenance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/branch_commit_with_provenance.py",
+        "tests/test_ai_native_branch_commit_with_provenance.py"
+      ]
+    },
+    {
+      "id": "DS-645",
+      "title": "comparison harness",
+      "task_file": "deepseek_tasks/DS-645-comparison-harness.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/comparison_harness.py",
+        "tests/test_ai_native_comparison_harness.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/comparison_harness.py",
+        "tests/test_ai_native_comparison_harness.py"
+      ]
+    },
+    {
+      "id": "DS-646",
+      "title": "production benchmark",
+      "task_file": "deepseek_tasks/DS-646-production-benchmark.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/production_benchmark.py",
+        "tests/test_ai_native_production_benchmark.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/production_benchmark.py",
+        "tests/test_ai_native_production_benchmark.py"
+      ]
+    },
+    {
+      "id": "DS-647",
+      "title": "published case study",
+      "task_file": "deepseek_tasks/DS-647-published-case-study.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/customer_comms_search_over_futures_workflow.py",
+        "tests/test_ai_native_customer_comms_search_over_futures_workflow.py",
+        "src/agent_environment_lab/ai_native/branch_verification_suite.py",
+        "tests/test_ai_native_branch_verification_suite.py",
+        "src/agent_environment_lab/ai_native/branch_ranking.py",
+        "tests/test_ai_native_branch_ranking.py",
+        "src/agent_environment_lab/ai_native/branch_commit_with_provenance.py",
+        "tests/test_ai_native_branch_commit_with_provenance.py",
+        "src/agent_environment_lab/ai_native/comparison_harness.py",
+        "tests/test_ai_native_comparison_harness.py",
+        "src/agent_environment_lab/ai_native/production_benchmark.py",
+        "tests/test_ai_native_production_benchmark.py",
+        "tests/test_search_over_futures_case_study_docs.py"
+      ],
+      "output_files": [
+        "docs/case_studies/SEARCH_OVER_FUTURES_PRODUCTION.md",
+        "tests/test_search_over_futures_case_study_docs.py"
+      ]
+    },
+    {
+      "id": "DS-648",
+      "title": "customer testimonial capture",
+      "task_file": "deepseek_tasks/DS-648-customer-testimonial-capture.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/customer_testimonial_capture.py",
+        "tests/test_ai_native_customer_testimonial_capture.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/customer_testimonial_capture.py",
+        "tests/test_ai_native_customer_testimonial_capture.py"
+      ]
+    },
+    {
+      "id": "DS-649",
+      "title": "search-over-futures conformance",
+      "task_file": "deepseek_tasks/DS-649-search-over-futures-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/customer_comms_search_over_futures_workflow.py",
+        "tests/test_ai_native_customer_comms_search_over_futures_workflow.py",
+        "src/agent_environment_lab/ai_native/branch_verification_suite.py",
+        "tests/test_ai_native_branch_verification_suite.py",
+        "src/agent_environment_lab/ai_native/branch_ranking.py",
+        "tests/test_ai_native_branch_ranking.py",
+        "src/agent_environment_lab/ai_native/branch_commit_with_provenance.py",
+        "tests/test_ai_native_branch_commit_with_provenance.py",
+        "src/agent_environment_lab/ai_native/comparison_harness.py",
+        "tests/test_ai_native_comparison_harness.py",
+        "src/agent_environment_lab/ai_native/production_benchmark.py",
+        "tests/test_ai_native_production_benchmark.py",
+        "tests/test_search_over_futures_case_study_docs.py",
+        "src/agent_environment_lab/ai_native/customer_testimonial_capture.py",
+        "tests/test_ai_native_customer_testimonial_capture.py",
+        "src/agent_environment_lab/ai_native/search_over_futures_conformance.py",
+        "tests/test_ai_native_search_over_futures_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/search_over_futures_conformance.py",
+        "tests/test_ai_native_search_over_futures_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-650",
+      "title": "WAVE_69 Ralph review",
+      "task_file": "deepseek_tasks/DS-650-wave-69-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/counterfactual.py",
+        "src/agent_environment_lab/ai_native/shadow_world.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/customer_comms_search_over_futures_workflow.py",
+        "tests/test_ai_native_customer_comms_search_over_futures_workflow.py",
+        "src/agent_environment_lab/ai_native/branch_verification_suite.py",
+        "tests/test_ai_native_branch_verification_suite.py",
+        "src/agent_environment_lab/ai_native/branch_ranking.py",
+        "tests/test_ai_native_branch_ranking.py",
+        "src/agent_environment_lab/ai_native/branch_commit_with_provenance.py",
+        "tests/test_ai_native_branch_commit_with_provenance.py",
+        "src/agent_environment_lab/ai_native/comparison_harness.py",
+        "tests/test_ai_native_comparison_harness.py",
+        "src/agent_environment_lab/ai_native/production_benchmark.py",
+        "tests/test_ai_native_production_benchmark.py",
+        "tests/test_search_over_futures_case_study_docs.py",
+        "src/agent_environment_lab/ai_native/customer_testimonial_capture.py",
+        "tests/test_ai_native_customer_testimonial_capture.py",
+        "src/agent_environment_lab/ai_native/search_over_futures_conformance.py",
+        "tests/test_ai_native_search_over_futures_conformance.py",
+        "tests/test_ai_native_wave69_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_69_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave69_review.py"
+      ]
+    }
+  ]
+}

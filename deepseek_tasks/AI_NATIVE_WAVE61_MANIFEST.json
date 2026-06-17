@@ -1,0 +1,324 @@
+{
+  "wave": "wave61",
+  "title": "Public Causal Ledger Export, DS-561 To DS-570",
+  "tasks": [
+    {
+      "id": "DS-561",
+      "title": "public ledger HTTP endpoint",
+      "task_file": "deepseek_tasks/DS-561-public-ledger-http-endpoint.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/ai_native/public_ledger_http_endpoint.py",
+        "tests/test_ai_native_public_ledger_http_endpoint.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/public_ledger_http_endpoint.py",
+        "tests/test_ai_native_public_ledger_http_endpoint.py"
+      ]
+    },
+    {
+      "id": "DS-562",
+      "title": "anonymization layer",
+      "task_file": "deepseek_tasks/DS-562-anonymization-layer.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/trust_domain_topology.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/private_enterprise_mesh_scenario.py",
+        "src/agent_environment_lab/ai_native/anonymization_layer.py",
+        "tests/test_ai_native_anonymization_layer.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/anonymization_layer.py",
+        "tests/test_ai_native_anonymization_layer.py"
+      ]
+    },
+    {
+      "id": "DS-563",
+      "title": "RSS/Atom feed",
+      "task_file": "deepseek_tasks/DS-563-rss-atom-feed.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/rss_atom_feed.py",
+        "tests/test_ai_native_rss_atom_feed.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/rss_atom_feed.py",
+        "tests/test_ai_native_rss_atom_feed.py"
+      ]
+    },
+    {
+      "id": "DS-564",
+      "title": "IPFS-pinned daily digest",
+      "task_file": "deepseek_tasks/DS-564-ipfs-pinned-daily-digest.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/ipfs_pinned_daily_digest.py",
+        "tests/test_ai_native_ipfs_pinned_daily_digest.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/ipfs_pinned_daily_digest.py",
+        "tests/test_ai_native_ipfs_pinned_daily_digest.py"
+      ]
+    },
+    {
+      "id": "DS-565",
+      "title": "archive query API",
+      "task_file": "deepseek_tasks/DS-565-archive-query-api.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/archive_query_api.py",
+        "tests/test_ai_native_archive_query_api.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/archive_query_api.py",
+        "tests/test_ai_native_archive_query_api.py"
+      ]
+    },
+    {
+      "id": "DS-566",
+      "title": "ledger integrity proofs",
+      "task_file": "deepseek_tasks/DS-566-ledger-integrity-proofs.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/ledger_integrity_proofs.py",
+        "tests/test_ai_native_ledger_integrity_proofs.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/ledger_integrity_proofs.py",
+        "tests/test_ai_native_ledger_integrity_proofs.py"
+      ]
+    },
+    {
+      "id": "DS-567",
+      "title": "public ledger dashboard",
+      "task_file": "deepseek_tasks/DS-567-public-ledger-dashboard.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/ai_native/public_ledger_dashboard.py",
+        "tests/test_ai_native_public_ledger_dashboard.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/public_ledger_dashboard.py",
+        "tests/test_ai_native_public_ledger_dashboard.py"
+      ]
+    },
+    {
+      "id": "DS-568",
+      "title": "ledger access capability classes",
+      "task_file": "deepseek_tasks/DS-568-ledger-access-capability-classes.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/ledger_access_capability_classes.py",
+        "tests/test_ai_native_ledger_access_capability_classes.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/ledger_access_capability_classes.py",
+        "tests/test_ai_native_ledger_access_capability_classes.py"
+      ]
+    },
+    {
+      "id": "DS-569",
+      "title": "ledger conformance",
+      "task_file": "deepseek_tasks/DS-569-ledger-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/public_ledger_http_endpoint.py",
+        "tests/test_ai_native_public_ledger_http_endpoint.py",
+        "src/agent_environment_lab/ai_native/anonymization_layer.py",
+        "tests/test_ai_native_anonymization_layer.py",
+        "src/agent_environment_lab/ai_native/rss_atom_feed.py",
+        "tests/test_ai_native_rss_atom_feed.py",
+        "src/agent_environment_lab/ai_native/ipfs_pinned_daily_digest.py",
+        "tests/test_ai_native_ipfs_pinned_daily_digest.py",
+        "src/agent_environment_lab/ai_native/archive_query_api.py",
+        "tests/test_ai_native_archive_query_api.py",
+        "src/agent_environment_lab/ai_native/ledger_integrity_proofs.py",
+        "tests/test_ai_native_ledger_integrity_proofs.py",
+        "src/agent_environment_lab/ai_native/public_ledger_dashboard.py",
+        "tests/test_ai_native_public_ledger_dashboard.py",
+        "src/agent_environment_lab/ai_native/ledger_access_capability_classes.py",
+        "tests/test_ai_native_ledger_access_capability_classes.py",
+        "src/agent_environment_lab/ai_native/ledger_conformance.py",
+        "tests/test_ai_native_ledger_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/ledger_conformance.py",
+        "tests/test_ai_native_ledger_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-570",
+      "title": "WAVE_61 Ralph review",
+      "task_file": "deepseek_tasks/DS-570-wave-61-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/public_ledger_http_endpoint.py",
+        "tests/test_ai_native_public_ledger_http_endpoint.py",
+        "src/agent_environment_lab/ai_native/anonymization_layer.py",
+        "tests/test_ai_native_anonymization_layer.py",
+        "src/agent_environment_lab/ai_native/rss_atom_feed.py",
+        "tests/test_ai_native_rss_atom_feed.py",
+        "src/agent_environment_lab/ai_native/ipfs_pinned_daily_digest.py",
+        "tests/test_ai_native_ipfs_pinned_daily_digest.py",
+        "src/agent_environment_lab/ai_native/archive_query_api.py",
+        "tests/test_ai_native_archive_query_api.py",
+        "src/agent_environment_lab/ai_native/ledger_integrity_proofs.py",
+        "tests/test_ai_native_ledger_integrity_proofs.py",
+        "src/agent_environment_lab/ai_native/public_ledger_dashboard.py",
+        "tests/test_ai_native_public_ledger_dashboard.py",
+        "src/agent_environment_lab/ai_native/ledger_access_capability_classes.py",
+        "tests/test_ai_native_ledger_access_capability_classes.py",
+        "src/agent_environment_lab/ai_native/ledger_conformance.py",
+        "tests/test_ai_native_ledger_conformance.py",
+        "tests/test_ai_native_wave61_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_61_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave61_review.py"
+      ]
+    }
+  ]
+}

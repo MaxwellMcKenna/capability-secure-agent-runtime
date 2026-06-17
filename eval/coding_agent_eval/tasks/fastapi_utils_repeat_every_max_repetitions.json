@@ -1,0 +1,12 @@
+{
+  "task_id": "fastapi_utils_repeat_every_max_repetitions",
+  "repo_url": "https://github.com/fastapiutils/fastapi-utils.git",
+  "base_commit": "0.8.0",
+  "prompt": "Add a small repeat_every feature: when max_repetitions=0, the decorated task should not call the wrapped function at all and should exit cleanly. Add a focused async test covering max_repetitions=0 and make sure existing repeat_every behavior is unchanged.",
+  "success_criteria": [
+    "python3 -m pytest tests -k 'repeat_every and max_repetitions_zero'"
+  ],
+  "max_diff_lines": 100,
+  "time_budget_seconds": 1800,
+  "language_stack": "python"
+}

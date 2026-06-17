@@ -1,0 +1,302 @@
+{
+  "wave": "wave63",
+  "title": "Verifier Mesh Public Credit Bureau, DS-581 To DS-590",
+  "tasks": [
+    {
+      "id": "DS-581",
+      "title": "verifier reputation schema",
+      "task_file": "deepseek_tasks/DS-581-verifier-reputation-schema.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/verifier_reputation_schema.py",
+        "tests/test_ai_native_verifier_reputation_schema.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/verifier_reputation_schema.py",
+        "tests/test_ai_native_verifier_reputation_schema.py"
+      ]
+    },
+    {
+      "id": "DS-582",
+      "title": "reputation HTTP endpoints",
+      "task_file": "deepseek_tasks/DS-582-reputation-http-endpoints.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/reputation_http_endpoints.py",
+        "tests/test_ai_native_reputation_http_endpoints.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/reputation_http_endpoints.py",
+        "tests/test_ai_native_reputation_http_endpoints.py"
+      ]
+    },
+    {
+      "id": "DS-583",
+      "title": "reputation accretion logic",
+      "task_file": "deepseek_tasks/DS-583-reputation-accretion-logic.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/reputation_accretion_logic.py",
+        "tests/test_ai_native_reputation_accretion_logic.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/reputation_accretion_logic.py",
+        "tests/test_ai_native_reputation_accretion_logic.py"
+      ]
+    },
+    {
+      "id": "DS-584",
+      "title": "reputation anti-gaming",
+      "task_file": "deepseek_tasks/DS-584-reputation-anti-gaming.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/reputation_anti_gaming.py",
+        "tests/test_ai_native_reputation_anti_gaming.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/reputation_anti_gaming.py",
+        "tests/test_ai_native_reputation_anti_gaming.py"
+      ]
+    },
+    {
+      "id": "DS-585",
+      "title": "reputation portability",
+      "task_file": "deepseek_tasks/DS-585-reputation-portability.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/reputation_portability.py",
+        "tests/test_ai_native_reputation_portability.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/reputation_portability.py",
+        "tests/test_ai_native_reputation_portability.py"
+      ]
+    },
+    {
+      "id": "DS-586",
+      "title": "reputation appeals",
+      "task_file": "deepseek_tasks/DS-586-reputation-appeals.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/reputation_appeals.py",
+        "tests/test_ai_native_reputation_appeals.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/reputation_appeals.py",
+        "tests/test_ai_native_reputation_appeals.py"
+      ]
+    },
+    {
+      "id": "DS-587",
+      "title": "reputation queries",
+      "task_file": "deepseek_tasks/DS-587-reputation-queries.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/reputation_queries.py",
+        "tests/test_ai_native_reputation_queries.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/reputation_queries.py",
+        "tests/test_ai_native_reputation_queries.py"
+      ]
+    },
+    {
+      "id": "DS-588",
+      "title": "reputation dashboard",
+      "task_file": "deepseek_tasks/DS-588-reputation-dashboard.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/reputation_dashboard.py",
+        "tests/test_ai_native_reputation_dashboard.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/reputation_dashboard.py",
+        "tests/test_ai_native_reputation_dashboard.py"
+      ]
+    },
+    {
+      "id": "DS-589",
+      "title": "reputation conformance",
+      "task_file": "deepseek_tasks/DS-589-reputation-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/verifier_reputation_schema.py",
+        "tests/test_ai_native_verifier_reputation_schema.py",
+        "src/agent_environment_lab/ai_native/reputation_http_endpoints.py",
+        "tests/test_ai_native_reputation_http_endpoints.py",
+        "src/agent_environment_lab/ai_native/reputation_accretion_logic.py",
+        "tests/test_ai_native_reputation_accretion_logic.py",
+        "src/agent_environment_lab/ai_native/reputation_anti_gaming.py",
+        "tests/test_ai_native_reputation_anti_gaming.py",
+        "src/agent_environment_lab/ai_native/reputation_portability.py",
+        "tests/test_ai_native_reputation_portability.py",
+        "src/agent_environment_lab/ai_native/reputation_appeals.py",
+        "tests/test_ai_native_reputation_appeals.py",
+        "src/agent_environment_lab/ai_native/reputation_queries.py",
+        "tests/test_ai_native_reputation_queries.py",
+        "src/agent_environment_lab/ai_native/reputation_dashboard.py",
+        "tests/test_ai_native_reputation_dashboard.py",
+        "src/agent_environment_lab/ai_native/reputation_conformance.py",
+        "tests/test_ai_native_reputation_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/reputation_conformance.py",
+        "tests/test_ai_native_reputation_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-590",
+      "title": "WAVE_63 Ralph review",
+      "task_file": "deepseek_tasks/DS-590-wave-63-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/reputation_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/verifier_reputation_schema.py",
+        "tests/test_ai_native_verifier_reputation_schema.py",
+        "src/agent_environment_lab/ai_native/reputation_http_endpoints.py",
+        "tests/test_ai_native_reputation_http_endpoints.py",
+        "src/agent_environment_lab/ai_native/reputation_accretion_logic.py",
+        "tests/test_ai_native_reputation_accretion_logic.py",
+        "src/agent_environment_lab/ai_native/reputation_anti_gaming.py",
+        "tests/test_ai_native_reputation_anti_gaming.py",
+        "src/agent_environment_lab/ai_native/reputation_portability.py",
+        "tests/test_ai_native_reputation_portability.py",
+        "src/agent_environment_lab/ai_native/reputation_appeals.py",
+        "tests/test_ai_native_reputation_appeals.py",
+        "src/agent_environment_lab/ai_native/reputation_queries.py",
+        "tests/test_ai_native_reputation_queries.py",
+        "src/agent_environment_lab/ai_native/reputation_dashboard.py",
+        "tests/test_ai_native_reputation_dashboard.py",
+        "src/agent_environment_lab/ai_native/reputation_conformance.py",
+        "tests/test_ai_native_reputation_conformance.py",
+        "tests/test_ai_native_wave63_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_63_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave63_review.py"
+      ]
+    }
+  ]
+}

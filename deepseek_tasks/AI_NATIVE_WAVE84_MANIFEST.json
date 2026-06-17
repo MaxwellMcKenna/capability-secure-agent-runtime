@@ -1,0 +1,287 @@
+{
+  "wave": "wave84",
+  "title": "Substrate-Native Knowledge Surface, DS-791 To DS-800",
+  "tasks": [
+    {
+      "id": "DS-791",
+      "title": "knowledge schema",
+      "task_file": "deepseek_tasks/DS-791-knowledge-schema.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/knowledge_schema.py",
+        "tests/test_ai_native_knowledge_schema.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/knowledge_schema.py",
+        "tests/test_ai_native_knowledge_schema.py"
+      ]
+    },
+    {
+      "id": "DS-792",
+      "title": "knowledge editor",
+      "task_file": "deepseek_tasks/DS-792-knowledge-editor.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/knowledge_editor.py",
+        "tests/test_ai_native_knowledge_editor.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/knowledge_editor.py",
+        "tests/test_ai_native_knowledge_editor.py"
+      ]
+    },
+    {
+      "id": "DS-793",
+      "title": "knowledge query",
+      "task_file": "deepseek_tasks/DS-793-knowledge-query.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/_vendored_ed25519.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/signed_identity.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/mcpfs_belief.py",
+        "src/agent_environment_lab/ai_native/knowledge_query.py",
+        "tests/test_ai_native_knowledge_query.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/knowledge_query.py",
+        "tests/test_ai_native_knowledge_query.py"
+      ]
+    },
+    {
+      "id": "DS-794",
+      "title": "knowledge graph viewer",
+      "task_file": "deepseek_tasks/DS-794-knowledge-graph-viewer.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/causal.py",
+        "src/agent_environment_lab/ai_native/knowledge_graph_viewer.py",
+        "tests/test_ai_native_knowledge_graph_viewer.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/knowledge_graph_viewer.py",
+        "tests/test_ai_native_knowledge_graph_viewer.py"
+      ]
+    },
+    {
+      "id": "DS-795",
+      "title": "knowledge subscription",
+      "task_file": "deepseek_tasks/DS-795-knowledge-subscription.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/knowledge_subscription.py",
+        "tests/test_ai_native_knowledge_subscription.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/knowledge_subscription.py",
+        "tests/test_ai_native_knowledge_subscription.py"
+      ]
+    },
+    {
+      "id": "DS-796",
+      "title": "knowledge docs",
+      "task_file": "deepseek_tasks/DS-796-knowledge-docs.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/knowledge_schema.py",
+        "tests/test_ai_native_knowledge_schema.py",
+        "src/agent_environment_lab/ai_native/knowledge_editor.py",
+        "tests/test_ai_native_knowledge_editor.py",
+        "src/agent_environment_lab/ai_native/knowledge_query.py",
+        "tests/test_ai_native_knowledge_query.py",
+        "src/agent_environment_lab/ai_native/knowledge_graph_viewer.py",
+        "tests/test_ai_native_knowledge_graph_viewer.py",
+        "src/agent_environment_lab/ai_native/knowledge_subscription.py",
+        "tests/test_ai_native_knowledge_subscription.py",
+        "tests/test_substrate_knowledge_docs.py"
+      ],
+      "output_files": [
+        "docs/SUBSTRATE_KNOWLEDGE.md",
+        "tests/test_substrate_knowledge_docs.py"
+      ]
+    },
+    {
+      "id": "DS-797",
+      "title": "knowledge integration with bitemporal memory",
+      "task_file": "deepseek_tasks/DS-797-knowledge-integration-with-bitemporal-memory.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/knowledge_schema.py",
+        "tests/test_ai_native_knowledge_schema.py",
+        "src/agent_environment_lab/ai_native/knowledge_editor.py",
+        "tests/test_ai_native_knowledge_editor.py",
+        "src/agent_environment_lab/ai_native/knowledge_query.py",
+        "tests/test_ai_native_knowledge_query.py",
+        "src/agent_environment_lab/ai_native/knowledge_graph_viewer.py",
+        "tests/test_ai_native_knowledge_graph_viewer.py",
+        "src/agent_environment_lab/ai_native/knowledge_subscription.py",
+        "tests/test_ai_native_knowledge_subscription.py",
+        "tests/test_substrate_knowledge_docs.py",
+        "src/agent_environment_lab/ai_native/knowledge_integration_with_bitemporal_memory.py",
+        "tests/test_ai_native_knowledge_integration_with_bitemporal_memory.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/knowledge_integration_with_bitemporal_memory.py",
+        "tests/test_ai_native_knowledge_integration_with_bitemporal_memory.py"
+      ]
+    },
+    {
+      "id": "DS-798",
+      "title": "knowledge conformance",
+      "task_file": "deepseek_tasks/DS-798-knowledge-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/knowledge_schema.py",
+        "tests/test_ai_native_knowledge_schema.py",
+        "src/agent_environment_lab/ai_native/knowledge_editor.py",
+        "tests/test_ai_native_knowledge_editor.py",
+        "src/agent_environment_lab/ai_native/knowledge_query.py",
+        "tests/test_ai_native_knowledge_query.py",
+        "src/agent_environment_lab/ai_native/knowledge_graph_viewer.py",
+        "tests/test_ai_native_knowledge_graph_viewer.py",
+        "src/agent_environment_lab/ai_native/knowledge_subscription.py",
+        "tests/test_ai_native_knowledge_subscription.py",
+        "tests/test_substrate_knowledge_docs.py",
+        "src/agent_environment_lab/ai_native/knowledge_integration_with_bitemporal_memory.py",
+        "tests/test_ai_native_knowledge_integration_with_bitemporal_memory.py",
+        "src/agent_environment_lab/ai_native/knowledge_conformance.py",
+        "tests/test_ai_native_knowledge_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/knowledge_conformance.py",
+        "tests/test_ai_native_knowledge_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-799",
+      "title": "knowledge release",
+      "task_file": "deepseek_tasks/DS-799-knowledge-release.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/knowledge_release.py",
+        "tests/test_ai_native_knowledge_release.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/knowledge_release.py",
+        "tests/test_ai_native_knowledge_release.py"
+      ]
+    },
+    {
+      "id": "DS-800",
+      "title": "WAVE_84 Ralph review",
+      "task_file": "deepseek_tasks/DS-800-wave-84-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/causal_memory_provenance_chain.py",
+        "src/agent_environment_lab/ai_native/unified_memory_record_schema.py",
+        "src/agent_environment_lab/ai_native/knowledge_schema.py",
+        "tests/test_ai_native_knowledge_schema.py",
+        "src/agent_environment_lab/ai_native/knowledge_editor.py",
+        "tests/test_ai_native_knowledge_editor.py",
+        "src/agent_environment_lab/ai_native/knowledge_query.py",
+        "tests/test_ai_native_knowledge_query.py",
+        "src/agent_environment_lab/ai_native/knowledge_graph_viewer.py",
+        "tests/test_ai_native_knowledge_graph_viewer.py",
+        "src/agent_environment_lab/ai_native/knowledge_subscription.py",
+        "tests/test_ai_native_knowledge_subscription.py",
+        "tests/test_substrate_knowledge_docs.py",
+        "src/agent_environment_lab/ai_native/knowledge_integration_with_bitemporal_memory.py",
+        "tests/test_ai_native_knowledge_integration_with_bitemporal_memory.py",
+        "src/agent_environment_lab/ai_native/knowledge_conformance.py",
+        "tests/test_ai_native_knowledge_conformance.py",
+        "src/agent_environment_lab/ai_native/knowledge_release.py",
+        "tests/test_ai_native_knowledge_release.py",
+        "tests/test_ai_native_wave84_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_84_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave84_review.py"
+      ]
+    }
+  ]
+}

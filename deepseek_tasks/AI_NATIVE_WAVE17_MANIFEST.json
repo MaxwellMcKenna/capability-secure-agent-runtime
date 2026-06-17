@@ -1,0 +1,314 @@
+{
+  "wave": "wave17",
+  "title": "Human Command Surface, DS-121 To DS-130",
+  "tasks": [
+    {
+      "id": "DS-121",
+      "title": "command model API",
+      "task_file": "deepseek_tasks/DS-121-command-model.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/command_sandbox.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/market.py",
+        "src/agent_environment_lab/ai_native/market_clearing.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/auction.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/market_risk.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/command_model.py",
+        "tests/test_ai_native_command_model.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/command_model.py",
+        "tests/test_ai_native_command_model.py"
+      ]
+    },
+    {
+      "id": "DS-122",
+      "title": "approval queue",
+      "task_file": "deepseek_tasks/DS-122-approval-queue.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/approval_queue.py",
+        "tests/test_ai_native_approval_queue.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/approval_queue.py",
+        "tests/test_ai_native_approval_queue.py"
+      ]
+    },
+    {
+      "id": "DS-123",
+      "title": "authority dashboard data model",
+      "task_file": "deepseek_tasks/DS-123-authority-dashboard.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "src/agent_environment_lab/ai_native/authority_dashboard.py",
+        "tests/test_ai_native_authority_dashboard.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/authority_dashboard.py",
+        "tests/test_ai_native_authority_dashboard.py"
+      ]
+    },
+    {
+      "id": "DS-124",
+      "title": "proof and risk review model",
+      "task_file": "deepseek_tasks/DS-124-proof-risk-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/market_risk.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/ai_native/reference_verifier.py",
+        "src/agent_environment_lab/ai_native/proof_risk_review.py",
+        "tests/test_ai_native_proof_risk_review.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/proof_risk_review.py",
+        "tests/test_ai_native_proof_risk_review.py"
+      ]
+    },
+    {
+      "id": "DS-125",
+      "title": "resource dashboard model",
+      "task_file": "deepseek_tasks/DS-125-resource-dashboard.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/cost_model.py",
+        "src/agent_environment_lab/ai_native/budget_planner.py",
+        "src/agent_environment_lab/ai_native/resource_dashboard.py",
+        "tests/test_ai_native_resource_dashboard.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/resource_dashboard.py",
+        "tests/test_ai_native_resource_dashboard.py"
+      ]
+    },
+    {
+      "id": "DS-126",
+      "title": "market dashboard model",
+      "task_file": "deepseek_tasks/DS-126-market-dashboard.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/market.py",
+        "src/agent_environment_lab/ai_native/market_clearing.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/listing_schema.py",
+        "src/agent_environment_lab/ai_native/auction.py",
+        "src/agent_environment_lab/ai_native/market_dashboard.py",
+        "tests/test_ai_native_market_dashboard.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/market_dashboard.py",
+        "tests/test_ai_native_market_dashboard.py"
+      ]
+    },
+    {
+      "id": "DS-127",
+      "title": "memory review model",
+      "task_file": "deepseek_tasks/DS-127-memory-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/memory_vector.py",
+        "src/agent_environment_lab/ai_native/causal_memory_miner.py",
+        "src/agent_environment_lab/ai_native/causal_memory_graph.py",
+        "src/agent_environment_lab/ai_native/memory_review.py",
+        "tests/test_ai_native_memory_review.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/memory_review.py",
+        "tests/test_ai_native_memory_review.py"
+      ]
+    },
+    {
+      "id": "DS-128",
+      "title": "emergency stop",
+      "task_file": "deepseek_tasks/DS-128-emergency-stop.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/emergency_stop.py",
+        "tests/test_ai_native_emergency_stop.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/emergency_stop.py",
+        "tests/test_ai_native_emergency_stop.py"
+      ]
+    },
+    {
+      "id": "DS-129",
+      "title": "human preference capture",
+      "task_file": "deepseek_tasks/DS-129-human-preferences.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/authority_audit.py",
+        "src/agent_environment_lab/ai_native/proof_review_queue.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/human_preferences.py",
+        "tests/test_ai_native_human_preferences.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/human_preferences.py",
+        "tests/test_ai_native_human_preferences.py"
+      ]
+    },
+    {
+      "id": "DS-130",
+      "title": "command surface reference UI",
+      "task_file": "deepseek_tasks/DS-130-command-surface-ui.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/resource_allocator.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/security_audit.py",
+        "src/agent_environment_lab/ai_native/command_sandbox.py",
+        "src/agent_environment_lab/ai_native/side_effect_gateway.py",
+        "src/agent_environment_lab/ai_native/command_model.py",
+        "tests/test_ai_native_command_model.py",
+        "src/agent_environment_lab/ai_native/approval_queue.py",
+        "tests/test_ai_native_approval_queue.py",
+        "src/agent_environment_lab/ai_native/authority_dashboard.py",
+        "tests/test_ai_native_authority_dashboard.py",
+        "src/agent_environment_lab/ai_native/proof_risk_review.py",
+        "tests/test_ai_native_proof_risk_review.py",
+        "src/agent_environment_lab/ai_native/resource_dashboard.py",
+        "tests/test_ai_native_resource_dashboard.py",
+        "src/agent_environment_lab/ai_native/market_dashboard.py",
+        "tests/test_ai_native_market_dashboard.py",
+        "src/agent_environment_lab/ai_native/memory_review.py",
+        "tests/test_ai_native_memory_review.py",
+        "src/agent_environment_lab/ai_native/emergency_stop.py",
+        "tests/test_ai_native_emergency_stop.py",
+        "src/agent_environment_lab/ai_native/human_preferences.py",
+        "tests/test_ai_native_human_preferences.py",
+        "src/agent_environment_lab/ai_native/command_surface_ui.py",
+        "tests/test_ai_native_command_surface_ui.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/command_surface_ui.py",
+        "tests/test_ai_native_command_surface_ui.py"
+      ]
+    }
+  ]
+}

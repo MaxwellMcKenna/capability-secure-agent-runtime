@@ -1,0 +1,31 @@
+# DS-314: policy lattice engine
+
+You are implementing one bounded slice of the AI-native substrate.
+
+Wave: Authority-Native Security Kernel, DS-311 To DS-320
+Wave goal: make security emerge from object authority and proof, not UI permission dialogs.
+Question this task helps answer: can authority be reasoned about, attenuated, revoked, and audited across all substrate actions?
+
+Important boundaries:
+- Do not ask for or depend on strategy, Ralph review, roadmap, or private vision docs.
+- Use only the files supplied by the manifest as context.
+- Modify only the allowed output files below; the runner will reject anything else.
+- Keep it deterministic and stdlib-only unless an existing imported local module already provides the behavior.
+- Prefer small, typed dataclasses/functions that compose with existing `agent_environment_lab.ai_native` modules.
+- Add focused tests that prove the behavior and fail closed for risky authority, policy, or side-effect cases.
+- Do not weaken, delete, or skip existing tests.
+
+Allowed output files:
+- `src/agent_environment_lab/ai_native/policy_lattice_engine.py`
+- `tests/test_ai_native_policy_lattice_engine.py`
+
+Task requirements:
+- Combine allow, deny, require-proof, require-approval, rate-limit, quarantine, and emergency-stop policies deterministically.
+
+Implementation shape:
+- Create a narrow module for the capability unless this task explicitly targets docs or TypeScript.
+- Model state transitions explicitly enough that later waves can inspect, replay, or verify them.
+- Where authority, money, side effects, memory, or cross-peer communication appear, require explicit policy/capability/proof inputs.
+- Tests should exercise success, denial/failure, serialization where relevant, and one edge case.
+
+Done means `./verify.sh` passes after this task.

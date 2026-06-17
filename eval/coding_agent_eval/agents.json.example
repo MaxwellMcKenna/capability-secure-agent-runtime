@@ -1,0 +1,27 @@
+{
+  "_comment": [
+    "Baseline agents run raw against each checked-out task repository.",
+    "The mcpfs_treatment agent is the real capability-gated coding agent.",
+    "${VAR} placeholders in agent environment values are substituted from the host environment when the config is loaded."
+  ],
+  "agents": {
+    "claude_code": {
+      "command": ["claude", "--no-interactive", "--output-format", "json"],
+      "prompt_stdin": true,
+      "usage_adapter": "claude_code",
+      "env": {"ANTHROPIC_API_KEY": "${ANTHROPIC_API_KEY}"}
+    },
+    "codex_cli": {
+      "command": ["codex", "exec", "--full-auto", "--dangerously-bypass-approvals-and-sandbox"],
+      "prompt_stdin": true,
+      "usage_adapter": "codex",
+      "env": {}
+    },
+    "mcpfs_treatment": {
+      "command": ["python3.13", "tools/run_capability_agent.py"],
+      "prompt_stdin": true,
+      "usage_adapter": "claude_code",
+      "env": {"DEEPSEEK_API_KEY": "${DEEPSEEK_API_KEY}", "CAPABILITY_AGENT_REPO": "{working_dir}"}
+    }
+  }
+}

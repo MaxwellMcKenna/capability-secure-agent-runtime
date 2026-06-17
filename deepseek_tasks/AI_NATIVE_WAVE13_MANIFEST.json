@@ -1,0 +1,298 @@
+{
+  "wave": "wave13",
+  "title": "Distributed Mesh, DS-081 To DS-090",
+  "tasks": [
+    {
+      "id": "DS-081",
+      "title": "signed agent identity v1",
+      "task_file": "deepseek_tasks/DS-081-signed-identity.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/_vendored_ed25519.py",
+        "src/agent_environment_lab/ai_native/signed_identity.py",
+        "tests/test_ai_native_signed_identity.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/signed_identity.py",
+        "tests/test_ai_native_signed_identity.py"
+      ]
+    },
+    {
+      "id": "DS-082",
+      "title": "peer discovery transport",
+      "task_file": "deepseek_tasks/DS-082-peer-discovery-transport.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/peer_discovery_transport.py",
+        "tests/test_ai_native_peer_discovery_transport.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/peer_discovery_transport.py",
+        "tests/test_ai_native_peer_discovery_transport.py"
+      ]
+    },
+    {
+      "id": "DS-083",
+      "title": "reliable AgentPort",
+      "task_file": "deepseek_tasks/DS-083-reliable-agent-port.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/agent_identity.py",
+        "src/agent_environment_lab/ai_native/reliable_agent_port.py",
+        "tests/test_ai_native_reliable_agent_port.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/reliable_agent_port.py",
+        "tests/test_ai_native_reliable_agent_port.py"
+      ]
+    },
+    {
+      "id": "DS-084",
+      "title": "encrypted capsule sync",
+      "task_file": "deepseek_tasks/DS-084-encrypted-capsule-sync.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/state_capsule.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/encrypted_capsule_sync.py",
+        "tests/test_ai_native_encrypted_capsule_sync.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/encrypted_capsule_sync.py",
+        "tests/test_ai_native_encrypted_capsule_sync.py"
+      ]
+    },
+    {
+      "id": "DS-085",
+      "title": "route planner v2",
+      "task_file": "deepseek_tasks/DS-085-route-planner.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "src/agent_environment_lab/ai_native/route_planner.py",
+        "tests/test_ai_native_route_planner.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/route_planner.py",
+        "tests/test_ai_native_route_planner.py"
+      ]
+    },
+    {
+      "id": "DS-086",
+      "title": "distributed event reconciliation",
+      "task_file": "deepseek_tasks/DS-086-event-reconciliation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/causal.py",
+        "src/agent_environment_lab/event_store.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "tests/test_ai_native_event_reconciliation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "tests/test_ai_native_event_reconciliation.py"
+      ]
+    },
+    {
+      "id": "DS-087",
+      "title": "mesh health and observability",
+      "task_file": "deepseek_tasks/DS-087-mesh-observability.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/recovery_manager.py",
+        "src/agent_environment_lab/ai_native/security_scorecard.py",
+        "src/agent_environment_lab/ai_native/reliable_agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_observability.py",
+        "src/agent_environment_lab/federation.py",
+        "src/agent_environment_lab/ai_native/reputation.py",
+        "tests/test_ai_native_mesh_observability.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/mesh_observability.py",
+        "tests/test_ai_native_mesh_observability.py"
+      ]
+    },
+    {
+      "id": "DS-088",
+      "title": "cross-machine contract lifecycle",
+      "task_file": "deepseek_tasks/DS-088-contract-lifecycle.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/contract.py",
+        "src/agent_environment_lab/ai_native/escrow.py",
+        "src/agent_environment_lab/ai_native/dispute.py",
+        "src/agent_environment_lab/ai_native/verifier_mesh.py",
+        "src/agent_environment_lab/ai_native/commit_protocol.py",
+        "src/agent_environment_lab/ai_native/proof_model.py",
+        "src/agent_environment_lab/ai_native/verifier_attestation.py",
+        "src/agent_environment_lab/ai_native/escrow_policy.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "tests/test_ai_native_contract_lifecycle.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "tests/test_ai_native_contract_lifecycle.py"
+      ]
+    },
+    {
+      "id": "DS-089",
+      "title": "private mesh policy zones",
+      "task_file": "deepseek_tasks/DS-089-mesh-policy-zones.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/reliable_agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_observability.py",
+        "src/agent_environment_lab/federation.py",
+        "src/agent_environment_lab/ai_native/constraint_field.py",
+        "src/agent_environment_lab/ai_native/policy_engine.py",
+        "src/agent_environment_lab/policies.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "tests/test_ai_native_mesh_policy_zones.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "tests/test_ai_native_mesh_policy_zones.py"
+      ]
+    },
+    {
+      "id": "DS-090",
+      "title": "distributed mesh integration tests",
+      "task_file": "deepseek_tasks/DS-090-distributed-mesh-integration.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_router.py",
+        "src/agent_environment_lab/ai_native/peer_discovery.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/state_capsule.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/encrypted_capsule_sync.py",
+        "src/agent_environment_lab/ai_native/reliable_agent_port.py",
+        "src/agent_environment_lab/ai_native/mesh_observability.py",
+        "src/agent_environment_lab/federation.py",
+        "src/agent_environment_lab/ai_native/capability_token.py",
+        "src/agent_environment_lab/ai_native/revocation.py",
+        "src/agent_environment_lab/ai_native/signed_identity.py",
+        "tests/test_ai_native_signed_identity.py",
+        "src/agent_environment_lab/ai_native/peer_discovery_transport.py",
+        "tests/test_ai_native_peer_discovery_transport.py",
+        "tests/test_ai_native_reliable_agent_port.py",
+        "tests/test_ai_native_encrypted_capsule_sync.py",
+        "src/agent_environment_lab/ai_native/route_planner.py",
+        "tests/test_ai_native_route_planner.py",
+        "src/agent_environment_lab/ai_native/event_reconciliation.py",
+        "tests/test_ai_native_event_reconciliation.py",
+        "tests/test_ai_native_mesh_observability.py",
+        "src/agent_environment_lab/ai_native/contract_lifecycle.py",
+        "tests/test_ai_native_contract_lifecycle.py",
+        "src/agent_environment_lab/ai_native/mesh_policy_zones.py",
+        "tests/test_ai_native_mesh_policy_zones.py",
+        "src/agent_environment_lab/ai_native/distributed_mesh_integration.py",
+        "tests/test_ai_native_distributed_mesh_integration.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/distributed_mesh_integration.py",
+        "tests/test_ai_native_distributed_mesh_integration.py"
+      ]
+    }
+  ]
+}

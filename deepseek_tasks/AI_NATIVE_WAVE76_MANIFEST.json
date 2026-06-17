@@ -1,0 +1,302 @@
+{
+  "wave": "wave76",
+  "title": "Substrate-Native Model Deployment, DS-711 To DS-720",
+  "tasks": [
+    {
+      "id": "DS-711",
+      "title": "customer-facing migration tools",
+      "task_file": "deepseek_tasks/DS-711-customer-facing-migration-tools.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/governance_cli.py",
+        "src/agent_environment_lab/__main__.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/customer_facing_migration_tools.py",
+        "tests/test_ai_native_customer_facing_migration_tools.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/customer_facing_migration_tools.py",
+        "tests/test_ai_native_customer_facing_migration_tools.py"
+      ]
+    },
+    {
+      "id": "DS-712",
+      "title": "cost dashboard for customers",
+      "task_file": "deepseek_tasks/DS-712-cost-dashboard-for-customers.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/cost_dashboard_for_customers.py",
+        "tests/test_ai_native_cost_dashboard_for_customers.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/cost_dashboard_for_customers.py",
+        "tests/test_ai_native_cost_dashboard_for_customers.py"
+      ]
+    },
+    {
+      "id": "DS-713",
+      "title": "quality monitoring",
+      "task_file": "deepseek_tasks/DS-713-quality-monitoring.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/quality_monitoring.py",
+        "tests/test_ai_native_quality_monitoring.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/quality_monitoring.py",
+        "tests/test_ai_native_quality_monitoring.py"
+      ]
+    },
+    {
+      "id": "DS-714",
+      "title": "model versioning",
+      "task_file": "deepseek_tasks/DS-714-model-versioning.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/model_versioning.py",
+        "tests/test_ai_native_model_versioning.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/model_versioning.py",
+        "tests/test_ai_native_model_versioning.py"
+      ]
+    },
+    {
+      "id": "DS-715",
+      "title": "rollback support",
+      "task_file": "deepseek_tasks/DS-715-rollback-support.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/belief.py",
+        "src/agent_environment_lab/ai_native/goal.py",
+        "src/agent_environment_lab/ai_native/causal.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/rollback_support.py",
+        "tests/test_ai_native_rollback_support.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/rollback_support.py",
+        "tests/test_ai_native_rollback_support.py"
+      ]
+    },
+    {
+      "id": "DS-716",
+      "title": "training-data flywheel closure",
+      "task_file": "deepseek_tasks/DS-716-training-data-flywheel-closure.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/training_data_flywheel_closure.py",
+        "tests/test_ai_native_training_data_flywheel_closure.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/training_data_flywheel_closure.py",
+        "tests/test_ai_native_training_data_flywheel_closure.py"
+      ]
+    },
+    {
+      "id": "DS-717",
+      "title": "model improvement cycle",
+      "task_file": "deepseek_tasks/DS-717-model-improvement-cycle.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/model_improvement_cycle.py",
+        "tests/test_ai_native_model_improvement_cycle.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/model_improvement_cycle.py",
+        "tests/test_ai_native_model_improvement_cycle.py"
+      ]
+    },
+    {
+      "id": "DS-718",
+      "title": "community contributions",
+      "task_file": "deepseek_tasks/DS-718-community-contributions.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/community_contributions.py",
+        "tests/test_ai_native_community_contributions.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/community_contributions.py",
+        "tests/test_ai_native_community_contributions.py"
+      ]
+    },
+    {
+      "id": "DS-719",
+      "title": "deployment conformance",
+      "task_file": "deepseek_tasks/DS-719-deployment-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/customer_facing_migration_tools.py",
+        "tests/test_ai_native_customer_facing_migration_tools.py",
+        "src/agent_environment_lab/ai_native/cost_dashboard_for_customers.py",
+        "tests/test_ai_native_cost_dashboard_for_customers.py",
+        "src/agent_environment_lab/ai_native/quality_monitoring.py",
+        "tests/test_ai_native_quality_monitoring.py",
+        "src/agent_environment_lab/ai_native/model_versioning.py",
+        "tests/test_ai_native_model_versioning.py",
+        "src/agent_environment_lab/ai_native/rollback_support.py",
+        "tests/test_ai_native_rollback_support.py",
+        "src/agent_environment_lab/ai_native/training_data_flywheel_closure.py",
+        "tests/test_ai_native_training_data_flywheel_closure.py",
+        "src/agent_environment_lab/ai_native/model_improvement_cycle.py",
+        "tests/test_ai_native_model_improvement_cycle.py",
+        "src/agent_environment_lab/ai_native/community_contributions.py",
+        "tests/test_ai_native_community_contributions.py",
+        "src/agent_environment_lab/ai_native/deployment_conformance.py",
+        "tests/test_ai_native_deployment_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/deployment_conformance.py",
+        "tests/test_ai_native_deployment_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-720",
+      "title": "WAVE_76 Ralph review and M6 acceptance",
+      "task_file": "deepseek_tasks/DS-720-wave-76-ralph-review-and-m6-acceptance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/instrument_promotion.py",
+        "src/agent_environment_lab/ai_native/instrument_rollback.py",
+        "src/agent_environment_lab/ai_native/agent_execution_actor.py",
+        "src/agent_environment_lab/ai_native/end_to_end_mission_suite.py",
+        "src/agent_environment_lab/ai_native/customer_facing_migration_tools.py",
+        "tests/test_ai_native_customer_facing_migration_tools.py",
+        "src/agent_environment_lab/ai_native/cost_dashboard_for_customers.py",
+        "tests/test_ai_native_cost_dashboard_for_customers.py",
+        "src/agent_environment_lab/ai_native/quality_monitoring.py",
+        "tests/test_ai_native_quality_monitoring.py",
+        "src/agent_environment_lab/ai_native/model_versioning.py",
+        "tests/test_ai_native_model_versioning.py",
+        "src/agent_environment_lab/ai_native/rollback_support.py",
+        "tests/test_ai_native_rollback_support.py",
+        "src/agent_environment_lab/ai_native/training_data_flywheel_closure.py",
+        "tests/test_ai_native_training_data_flywheel_closure.py",
+        "src/agent_environment_lab/ai_native/model_improvement_cycle.py",
+        "tests/test_ai_native_model_improvement_cycle.py",
+        "src/agent_environment_lab/ai_native/community_contributions.py",
+        "tests/test_ai_native_community_contributions.py",
+        "src/agent_environment_lab/ai_native/deployment_conformance.py",
+        "tests/test_ai_native_deployment_conformance.py",
+        "tests/test_ai_native_m6_acceptance_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_76_RALPH_REVIEW.md",
+        "docs/reviews/M6_ACCEPTANCE_RALPH_REVIEW.md",
+        "tests/test_ai_native_m6_acceptance_review.py"
+      ]
+    }
+  ]
+}

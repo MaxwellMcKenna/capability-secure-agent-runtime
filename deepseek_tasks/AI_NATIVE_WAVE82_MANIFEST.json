@@ -1,0 +1,305 @@
+{
+  "wave": "wave82",
+  "title": "Substrate-Native Communication, DS-771 To DS-780",
+  "tasks": [
+    {
+      "id": "DS-771",
+      "title": "comms intent envelope",
+      "task_file": "deepseek_tasks/DS-771-comms-intent-envelope.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/intent_scheduler.py",
+        "src/agent_environment_lab/ai_native/comms_intent_envelope.py",
+        "tests/test_ai_native_comms_intent_envelope.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/comms_intent_envelope.py",
+        "tests/test_ai_native_comms_intent_envelope.py"
+      ]
+    },
+    {
+      "id": "DS-772",
+      "title": "comms threading",
+      "task_file": "deepseek_tasks/DS-772-comms-threading.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/causal.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/compliance_exports.py",
+        "src/agent_environment_lab/ai_native/comms_threading.py",
+        "tests/test_ai_native_comms_threading.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/comms_threading.py",
+        "tests/test_ai_native_comms_threading.py"
+      ]
+    },
+    {
+      "id": "DS-773",
+      "title": "comms capability scope",
+      "task_file": "deepseek_tasks/DS-773-comms-capability-scope.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/capability_wallet.py",
+        "src/agent_environment_lab/ai_native/capability_graph.py",
+        "src/agent_environment_lab/capabilities.py",
+        "src/agent_environment_lab/ai_native/comms_capability_scope.py",
+        "tests/test_ai_native_comms_capability_scope.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/comms_capability_scope.py",
+        "tests/test_ai_native_comms_capability_scope.py"
+      ]
+    },
+    {
+      "id": "DS-774",
+      "title": "comms client",
+      "task_file": "deepseek_tasks/DS-774-comms-client.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/governance_cli.py",
+        "src/agent_environment_lab/__main__.py",
+        "src/agent_environment_lab/ai_native/comms_intent_envelope.py",
+        "tests/test_ai_native_comms_intent_envelope.py",
+        "src/agent_environment_lab/ai_native/comms_threading.py",
+        "tests/test_ai_native_comms_threading.py",
+        "src/agent_environment_lab/ai_native/comms_capability_scope.py",
+        "tests/test_ai_native_comms_capability_scope.py",
+        "src/agent_environment_lab/ai_native/comms_client.py",
+        "tests/test_ai_native_comms_client.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/comms_client.py",
+        "tests/test_ai_native_comms_client.py"
+      ]
+    },
+    {
+      "id": "DS-775",
+      "title": "comms-old-world bridge",
+      "task_file": "deepseek_tasks/DS-775-comms-old-world-bridge.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/comms_old_world_bridge.py",
+        "tests/test_ai_native_comms_old_world_bridge.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/comms_old_world_bridge.py",
+        "tests/test_ai_native_comms_old_world_bridge.py"
+      ]
+    },
+    {
+      "id": "DS-776",
+      "title": "comms attachment via capsule",
+      "task_file": "deepseek_tasks/DS-776-comms-attachment-via-capsule.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/state_capsule.py",
+        "src/agent_environment_lab/ai_native/capsule_sync.py",
+        "src/agent_environment_lab/ai_native/encrypted_capsule_sync.py",
+        "src/agent_environment_lab/ai_native/comms_attachment_via_capsule.py",
+        "tests/test_ai_native_comms_attachment_via_capsule.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/comms_attachment_via_capsule.py",
+        "tests/test_ai_native_comms_attachment_via_capsule.py"
+      ]
+    },
+    {
+      "id": "DS-777",
+      "title": "comms search",
+      "task_file": "deepseek_tasks/DS-777-comms-search.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/causal.py",
+        "src/agent_environment_lab/ai_native/comms_search.py",
+        "tests/test_ai_native_comms_search.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/comms_search.py",
+        "tests/test_ai_native_comms_search.py"
+      ]
+    },
+    {
+      "id": "DS-778",
+      "title": "comms docs",
+      "task_file": "deepseek_tasks/DS-778-comms-docs.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/comms_intent_envelope.py",
+        "tests/test_ai_native_comms_intent_envelope.py",
+        "src/agent_environment_lab/ai_native/comms_threading.py",
+        "tests/test_ai_native_comms_threading.py",
+        "src/agent_environment_lab/ai_native/comms_capability_scope.py",
+        "tests/test_ai_native_comms_capability_scope.py",
+        "src/agent_environment_lab/ai_native/comms_client.py",
+        "tests/test_ai_native_comms_client.py",
+        "src/agent_environment_lab/ai_native/comms_old_world_bridge.py",
+        "tests/test_ai_native_comms_old_world_bridge.py",
+        "src/agent_environment_lab/ai_native/comms_attachment_via_capsule.py",
+        "tests/test_ai_native_comms_attachment_via_capsule.py",
+        "src/agent_environment_lab/ai_native/comms_search.py",
+        "tests/test_ai_native_comms_search.py",
+        "tests/test_substrate_comms_docs.py"
+      ],
+      "output_files": [
+        "docs/SUBSTRATE_COMMS.md",
+        "tests/test_substrate_comms_docs.py"
+      ]
+    },
+    {
+      "id": "DS-779",
+      "title": "comms conformance",
+      "task_file": "deepseek_tasks/DS-779-comms-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/comms_intent_envelope.py",
+        "tests/test_ai_native_comms_intent_envelope.py",
+        "src/agent_environment_lab/ai_native/comms_threading.py",
+        "tests/test_ai_native_comms_threading.py",
+        "src/agent_environment_lab/ai_native/comms_capability_scope.py",
+        "tests/test_ai_native_comms_capability_scope.py",
+        "src/agent_environment_lab/ai_native/comms_client.py",
+        "tests/test_ai_native_comms_client.py",
+        "src/agent_environment_lab/ai_native/comms_old_world_bridge.py",
+        "tests/test_ai_native_comms_old_world_bridge.py",
+        "src/agent_environment_lab/ai_native/comms_attachment_via_capsule.py",
+        "tests/test_ai_native_comms_attachment_via_capsule.py",
+        "src/agent_environment_lab/ai_native/comms_search.py",
+        "tests/test_ai_native_comms_search.py",
+        "tests/test_substrate_comms_docs.py",
+        "src/agent_environment_lab/ai_native/comms_conformance.py",
+        "tests/test_ai_native_comms_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/comms_conformance.py",
+        "tests/test_ai_native_comms_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-780",
+      "title": "WAVE_82 Ralph review",
+      "task_file": "deepseek_tasks/DS-780-wave-82-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/agent_port.py",
+        "src/agent_environment_lab/ai_native/agent_port_http.py",
+        "src/agent_environment_lab/ai_native/intent_cell.py",
+        "src/agent_environment_lab/ai_native/capsule_transfer.py",
+        "src/agent_environment_lab/ai_native/comms_intent_envelope.py",
+        "tests/test_ai_native_comms_intent_envelope.py",
+        "src/agent_environment_lab/ai_native/comms_threading.py",
+        "tests/test_ai_native_comms_threading.py",
+        "src/agent_environment_lab/ai_native/comms_capability_scope.py",
+        "tests/test_ai_native_comms_capability_scope.py",
+        "src/agent_environment_lab/ai_native/comms_client.py",
+        "tests/test_ai_native_comms_client.py",
+        "src/agent_environment_lab/ai_native/comms_old_world_bridge.py",
+        "tests/test_ai_native_comms_old_world_bridge.py",
+        "src/agent_environment_lab/ai_native/comms_attachment_via_capsule.py",
+        "tests/test_ai_native_comms_attachment_via_capsule.py",
+        "src/agent_environment_lab/ai_native/comms_search.py",
+        "tests/test_ai_native_comms_search.py",
+        "tests/test_substrate_comms_docs.py",
+        "src/agent_environment_lab/ai_native/comms_conformance.py",
+        "tests/test_ai_native_comms_conformance.py",
+        "tests/test_ai_native_wave82_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_82_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave82_review.py"
+      ]
+    }
+  ]
+}

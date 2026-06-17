@@ -1,0 +1,275 @@
+{
+  "wave": "wave73",
+  "title": "Fine-Tuning Pipeline, DS-681 To DS-690",
+  "tasks": [
+    {
+      "id": "DS-681",
+      "title": "base model selection",
+      "task_file": "deepseek_tasks/DS-681-base-model-selection.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/base_model_selection.py",
+        "tests/test_ai_native_base_model_selection.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/base_model_selection.py",
+        "tests/test_ai_native_base_model_selection.py"
+      ]
+    },
+    {
+      "id": "DS-682",
+      "title": "dataset preparation",
+      "task_file": "deepseek_tasks/DS-682-dataset-preparation.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/dataset_preparation.py",
+        "tests/test_ai_native_dataset_preparation.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/dataset_preparation.py",
+        "tests/test_ai_native_dataset_preparation.py"
+      ]
+    },
+    {
+      "id": "DS-683",
+      "title": "LoRA configuration",
+      "task_file": "deepseek_tasks/DS-683-lora-configuration.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/lora_configuration.py",
+        "tests/test_ai_native_lora_configuration.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/lora_configuration.py",
+        "tests/test_ai_native_lora_configuration.py"
+      ]
+    },
+    {
+      "id": "DS-684",
+      "title": "full fine-tune option",
+      "task_file": "deepseek_tasks/DS-684-full-fine-tune-option.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/full_fine_tune_option.py",
+        "tests/test_ai_native_full_fine_tune_option.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/full_fine_tune_option.py",
+        "tests/test_ai_native_full_fine_tune_option.py"
+      ]
+    },
+    {
+      "id": "DS-685",
+      "title": "training infrastructure",
+      "task_file": "deepseek_tasks/DS-685-training-infrastructure.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/training_infrastructure.py",
+        "tests/test_ai_native_training_infrastructure.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/training_infrastructure.py",
+        "tests/test_ai_native_training_infrastructure.py"
+      ]
+    },
+    {
+      "id": "DS-686",
+      "title": "training monitoring",
+      "task_file": "deepseek_tasks/DS-686-training-monitoring.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/training_monitoring.py",
+        "tests/test_ai_native_training_monitoring.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/training_monitoring.py",
+        "tests/test_ai_native_training_monitoring.py"
+      ]
+    },
+    {
+      "id": "DS-687",
+      "title": "checkpoint management",
+      "task_file": "deepseek_tasks/DS-687-checkpoint-management.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/sensitivity.py",
+        "src/agent_environment_lab/ai_native/privacy_policy.py",
+        "src/agent_environment_lab/ai_native/data_flow_labels.py",
+        "src/agent_environment_lab/ai_native/meta_cognitive.py",
+        "src/agent_environment_lab/ai_native/mcpfs_meta.py",
+        "src/agent_environment_lab/ai_native/checkpoint_management.py",
+        "tests/test_ai_native_checkpoint_management.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/checkpoint_management.py",
+        "tests/test_ai_native_checkpoint_management.py"
+      ]
+    },
+    {
+      "id": "DS-688",
+      "title": "training cost tracking",
+      "task_file": "deepseek_tasks/DS-688-training-cost-tracking.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/training_cost_tracking.py",
+        "tests/test_ai_native_training_cost_tracking.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/training_cost_tracking.py",
+        "tests/test_ai_native_training_cost_tracking.py"
+      ]
+    },
+    {
+      "id": "DS-689",
+      "title": "training conformance",
+      "task_file": "deepseek_tasks/DS-689-training-conformance.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/schema_conformance.py",
+        "src/agent_environment_lab/ai_native/conformance_runner.py",
+        "src/agent_environment_lab/ai_native/public_protocol_specs.py",
+        "src/agent_environment_lab/ai_native/observability_export_api.py",
+        "src/agent_environment_lab/ai_native/base_model_selection.py",
+        "tests/test_ai_native_base_model_selection.py",
+        "src/agent_environment_lab/ai_native/dataset_preparation.py",
+        "tests/test_ai_native_dataset_preparation.py",
+        "src/agent_environment_lab/ai_native/lora_configuration.py",
+        "tests/test_ai_native_lora_configuration.py",
+        "src/agent_environment_lab/ai_native/full_fine_tune_option.py",
+        "tests/test_ai_native_full_fine_tune_option.py",
+        "src/agent_environment_lab/ai_native/training_infrastructure.py",
+        "tests/test_ai_native_training_infrastructure.py",
+        "src/agent_environment_lab/ai_native/training_monitoring.py",
+        "tests/test_ai_native_training_monitoring.py",
+        "src/agent_environment_lab/ai_native/checkpoint_management.py",
+        "tests/test_ai_native_checkpoint_management.py",
+        "src/agent_environment_lab/ai_native/training_cost_tracking.py",
+        "tests/test_ai_native_training_cost_tracking.py",
+        "src/agent_environment_lab/ai_native/training_conformance.py",
+        "tests/test_ai_native_training_conformance.py"
+      ],
+      "output_files": [
+        "src/agent_environment_lab/ai_native/training_conformance.py",
+        "tests/test_ai_native_training_conformance.py"
+      ]
+    },
+    {
+      "id": "DS-690",
+      "title": "WAVE_73 Ralph review",
+      "task_file": "deepseek_tasks/DS-690-wave-73-ralph-review.md",
+      "max_output_tokens": 32000,
+      "files": [
+        "src/agent_environment_lab/ai_native/__init__.py",
+        "src/agent_environment_lab/ai_native/schemas.py",
+        "src/agent_environment_lab/ai_native/object_ref.py",
+        "src/agent_environment_lab/ai_native/protocol_envelope.py",
+        "src/agent_environment_lab/ai_native/event_envelope.py",
+        "src/agent_environment_lab/ai_native/causal_ledger.py",
+        "src/agent_environment_lab/ai_native/observability.py",
+        "src/agent_environment_lab/ai_native/eval_harness.py",
+        "src/agent_environment_lab/ai_native/base_model_selection.py",
+        "tests/test_ai_native_base_model_selection.py",
+        "src/agent_environment_lab/ai_native/dataset_preparation.py",
+        "tests/test_ai_native_dataset_preparation.py",
+        "src/agent_environment_lab/ai_native/lora_configuration.py",
+        "tests/test_ai_native_lora_configuration.py",
+        "src/agent_environment_lab/ai_native/full_fine_tune_option.py",
+        "tests/test_ai_native_full_fine_tune_option.py",
+        "src/agent_environment_lab/ai_native/training_infrastructure.py",
+        "tests/test_ai_native_training_infrastructure.py",
+        "src/agent_environment_lab/ai_native/training_monitoring.py",
+        "tests/test_ai_native_training_monitoring.py",
+        "src/agent_environment_lab/ai_native/checkpoint_management.py",
+        "tests/test_ai_native_checkpoint_management.py",
+        "src/agent_environment_lab/ai_native/training_cost_tracking.py",
+        "tests/test_ai_native_training_cost_tracking.py",
+        "src/agent_environment_lab/ai_native/training_conformance.py",
+        "tests/test_ai_native_training_conformance.py",
+        "tests/test_ai_native_wave73_review.py"
+      ],
+      "output_files": [
+        "docs/reviews/WAVE_73_RALPH_REVIEW.md",
+        "tests/test_ai_native_wave73_review.py"
+      ]
+    }
+  ]
+}

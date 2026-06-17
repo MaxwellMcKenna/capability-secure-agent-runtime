@@ -1,0 +1,28 @@
+{
+  "key_hex": "00112233445566778899aabbccddeeff102132435465768798a9babbdcddedef",
+  "token": {
+    "adapter": "fixture",
+    "alg": "HS256",
+    "allowed_actions": [
+      "send_reply"
+    ],
+    "aud": null,
+    "caveats": [
+      "require_param:reviewed=true",
+      "expires:2035-01-01T00:00:00Z"
+    ],
+    "expires_at": "2035-01-02T00:00:00Z",
+    "granted_capabilities": [
+      "triage:send_external"
+    ],
+    "iss": null,
+    "kid": null,
+    "parent_id": null,
+    "signature": "88d0cd7a8f709c4216ae82da0970cdd94ccd9a4b1a153428dc014228ff7f6b05",
+    "subject": "agent:cross-lang-python",
+    "target_ids": [
+      "msg_cross"
+    ],
+    "token_id": "cap_py_cross_0001"
+  }
+}
